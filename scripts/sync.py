@@ -1,10 +1,33 @@
 """Classify pinned discovery inputs; never edits canonical rules or dist/."""
 import argparse
-import json
-from pathlib import Path
+import hashlib
 import urllib.request
+from pathlib import Path
 
-from common import ARTIFACTS, ROOT, archives, canonical, covered, discovery_entries, load, local_path, need, normalize, parse_dlc, sha, write_json
+from common import (
+    ARTIFACTS,
+    ROOT,
+    archives,
+    canonical,
+    covered,
+    discovery_entries,
+    load,
+    local_path,
+    need,
+    output_path,
+    parse_dlc,
+    write_json,
+)
+
+
+def identify(row):
+    # A user instruction can overlap an official supplement or the full SRS.
+    return (row["type"], row["value"], row["direction"], row.get("origin", ""),
+            row.get("status") == "user-requested")
+
+
+def discovery_key(row):
+    return row["artifact"], row["upstream"], row["type"], row["value"]
 
 
 def report(root=ROOT, previous=None):
@@ -31,27 +54,28 @@ def report(root=ROOT, previous=None):
     for row in discovery_entries(root):
         output["discovery"].append({**row, "upstream": row["sources"][0]["reference"], "selected": row["id"] in policy.get("selected_pending", []), "classification": "ALREADY_COVERED" if covered(row, selected[row["artifact"]]) else "ADD_CANDIDATE"})
     if previous:
-        old = load(previous)
+        old = load(previous, limit=32_000_000)
         need(old.get("schema") in (1, 2) and "discovery" in old and "canonical" in old, "Invalid previous sync report")
-        key = lambda r: (r["artifact"], r["upstream"], r["type"], r["value"])
-        current_keys = {key(r) for r in output["discovery"]}
-        output["removed_upstream"] = [{**r, "classification": "REMOVED_UPSTREAM"} for r in old["discovery"] if key(r) not in current_keys]
+        current_keys = {discovery_key(r) for r in output["discovery"]}
+        output["removed_upstream"] = [{**r, "classification": "REMOVED_UPSTREAM"} for r in old["discovery"] if discovery_key(r) not in current_keys]
         for artifact, rows in output["canonical"].items():
-            identify = lambda r: (r["type"], r["value"], r["direction"])
             before = {identify(r): r for r in old["canonical"].get(artifact, [])}
             after = {identify(r): r for r in rows}
             output["canonical_diff"][artifact] = {"added": [after[k] for k in sorted(after.keys() - before.keys())], "removed": [before[k] for k in sorted(before.keys() - after.keys())], "changed": [{"before": before[k], "after": after[k]} for k in sorted(before.keys() & after.keys()) if before[k] != after[k]]}
         for artifact in ("openai", "anthropic"):
-            identify = lambda r: (r["type"], r["value"], r["direction"])
             before = {identify(r): r for r in old.get("baseline_rules", {}).get(artifact, [])}
             after = {identify(r): r for r in output["baseline_rules"][artifact]}
             output["baseline_diff"][artifact] = {"before_input": old.get("baselines", {}).get(artifact), "after_input": output["baselines"][artifact], "added": [after[k] for k in sorted(after.keys() - before.keys())], "removed": [before[k] for k in sorted(before.keys() - after.keys())], "changed": [{"before": before[k], "after": after[k]} for k in sorted(before.keys() & after.keys()) if before[k] != after[k]]}
         for artifact in ARTIFACTS:
-            identify = lambda r: (r["type"], r["value"], r["direction"])
             before = {identify(r): r for r in old.get("supplements", old["canonical"]).get(artifact, [])}
             after = {identify(r): r for r in output["supplements"][artifact]}
             output["supplement_diff"][artifact] = {"added": [after[k] for k in sorted(after.keys() - before.keys())], "removed": [before[k] for k in sorted(before.keys() - after.keys())], "changed": [{"before": before[k], "after": after[k]} for k in sorted(before.keys() & after.keys()) if before[k] != after[k]]}
-        output["changed_upstream_hashes"] = {k: {"before": old.get("upstream_hashes", {}).get(k), "after": v} for k, v in output["upstream_hashes"].items() if old.get("upstream_hashes", {}).get(k) != v}
+        prior = old.get("upstream_hashes", {})
+        current = output["upstream_hashes"]
+        output["changed_upstream_hashes"] = {
+            k: {"before": prior.get(k), "after": current.get(k)}
+            for k in prior.keys() | current.keys() if prior.get(k) != current.get(k)
+        }
     return output
 
 
@@ -61,19 +85,25 @@ def main():
     p.add_argument("--previous", type=Path)
     p.add_argument("--fetch", action="store_true", help="Restore missing pinned archives only; never update hashes")
     a = p.parse_args()
+    a.output = output_path(a.output)
+    need(a.previous is None or a.previous.resolve() != a.output, "Cannot replace the previous sync report")
     if a.fetch:
         for entry in load(ROOT / "sources/upstreams.yaml")["archives"]:
             path = local_path(ROOT, entry["path"])
+            need(path.is_relative_to(ROOT / "sources"), "Fetch target outside sources")
             if path.exists():
                 continue
-            need(entry["kind"] not in {"official", "official-source-record"}, "Structured facts/source records must be restored from Git, not overwritten with HTML")
+            need(entry["kind"] in {"srs-baseline", "dlc", "license", "public-suffix-list", "voice-json",
+                                   "network-registry", "routing-observation", "repository-history"},
+                 "Structured facts and review records must be restored from Git")
             need(entry["url"].startswith("https://"), "HTTPS required")
             with urllib.request.urlopen(entry["url"], timeout=30) as response:
+                need(response.geturl().startswith("https://"), "Insecure archive redirect")
                 content = response.read(2_000_001)
-            import hashlib
             need(len(content) <= 2_000_000 and hashlib.sha256(content).hexdigest() == entry["sha256"], "Downloaded archive hash mismatch")
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(content)
+            with path.open("xb") as target:
+                target.write(content)
     a.output.parent.mkdir(parents=True, exist_ok=True)
     write_json(a.output, report(previous=a.previous))
     print(f"Discovery report: {a.output}")

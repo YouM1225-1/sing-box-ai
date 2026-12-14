@@ -5,10 +5,13 @@ import datetime as dt
 import hashlib
 import ipaddress
 import json
-from pathlib import Path
+import os
 import re
 import subprocess
+import sys
 import tempfile
+from functools import lru_cache
+from pathlib import Path
 
 import yaml
 
@@ -31,7 +34,7 @@ def need(condition, message):
         raise Invalid(message)
 
 
-class UniqueLoader(yaml.SafeLoader):
+class UniqueLoader(getattr(yaml, "CSafeLoader", yaml.SafeLoader)):
     def construct_mapping(self, node, deep=False):
         keys = [self.construct_object(k, deep=deep) for k, _ in node.value]
         need(all(isinstance(k, str) for k in keys), "YAML keys must be strings")
@@ -39,15 +42,58 @@ class UniqueLoader(yaml.SafeLoader):
         return super().construct_mapping(node, deep)
 
 
-def load(path):
+def unique_object(pairs):
+    obj = dict(pairs)
+    need(len(obj) == len(pairs), "Duplicate JSON key")
+    return obj
+
+
+def invalid_constant(value):
+    raise Invalid(f"Non-finite JSON value: {value}")
+
+
+def load(path, *, limit=2_000_000):
     path = Path(path)
-    need(path.is_file() and path.stat().st_size <= 2_000_000, f"Missing/oversize input: {path}")
+    need(path.is_file() and not path.is_symlink() and path.stat().st_size <= limit, f"Missing/oversize/linked input: {path}")
     with path.open(encoding="utf-8") as f:
+        if path.suffix == ".json":
+            try:
+                return json.load(f, object_pairs_hook=unique_object, parse_constant=invalid_constant)
+            except json.JSONDecodeError as exc:
+                raise Invalid(f"Invalid JSON: {path}: {exc}") from exc
         return yaml.load(f, Loader=UniqueLoader)
 
 
 def write_json(path, value):
-    Path(path).write_text(json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n")
+    data = json.dumps(value, ensure_ascii=False, allow_nan=False, sort_keys=True, indent=2) + "\n"
+    write_text_atomic(path, data)
+
+
+def write_text_atomic(path, data):
+    path = Path(path)
+    need(not path.is_symlink(), f"Refusing to overwrite symlink: {path}")
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
+        try:
+            tmp.write(data.encode("utf-8"))
+            tmp.close()
+            os.replace(tmp.name, path)
+        finally:
+            Path(tmp.name).unlink(missing_ok=True)
+
+
+def output_path(path, root=ROOT):
+    """Batch commands may not modify their inputs, published output or archives."""
+    path = Path(path)
+    need(not path.is_symlink(), "Symlink output is not allowed")
+    path = path.resolve()
+    root = root.resolve()
+    if path.is_relative_to(root):
+        parts = path.relative_to(root).parts
+        need(parts and parts[0].lower() not in {
+            "sources", "scripts", "tests", "dist", "artifacts", "docs", ".git", ".tools",
+            "tools.lock.json", "requirements.txt", "version",
+        }, f"Protected output path: {path}")
+    return path
 
 
 def sha(path):
@@ -56,10 +102,9 @@ def sha(path):
 
 def local_path(root, value):
     need(isinstance(value, str) and value and not Path(value).is_absolute(), "Expected a repository-relative path")
-    path = (root / value).resolve()
-    need(path.is_relative_to(root.resolve()), f"Path escapes repository: {value}")
-    need(not (root / value).is_symlink(), f"Symlink input is not allowed: {value}")
-    return path
+    path = root / value
+    need(".." not in Path(value).parts and path.resolve() == root.resolve() / value, f"Path escapes repository or follows a symlink: {value}")
+    return path.resolve()
 
 
 def date(value):
@@ -74,16 +119,21 @@ def today():
     return dt.datetime.now(dt.timezone.utc).date()
 
 
+@lru_cache(maxsize=8192)
+def network_for(value):
+    try:
+        return ipaddress.ip_network(value)
+    except ValueError as exc:
+        raise Invalid(str(exc)) from exc
+
+
 def normalize(typ, value):
     need(isinstance(value, str) and value and value == value.strip(), "Empty or whitespace-padded value")
     if typ == "domain_keyword":
         need(re.fullmatch(r"[A-Za-z0-9-]+", value), "Invalid literal domain keyword")
         return value.lower()
     if typ in {"ip_cidr", "source_ip_cidr"}:
-        try:
-            net = ipaddress.ip_network(value, strict=False)
-        except ValueError as e:
-            raise Invalid(str(e)) from e
+        net = network_for(value)
         need(net.prefixlen != 0, "Default-route CIDR is forbidden")
         return str(net)
     if typ == "domain_regex":
@@ -128,7 +178,7 @@ def input_files(root):
     paths = [root / "VERSION", root / "tools.lock.json", root / "requirements.txt"]
     for folder in ("sources", "scripts", "tests"):
         paths += [p for p in (root / folder).rglob("*") if p.is_file() and "__pycache__" not in p.parts and not p.name.endswith(".pyc")]
-    return {str(p.relative_to(root)): sha(p) for p in sorted(paths)}
+    return {str(p.relative_to(root)): sha(local_path(root, str(p.relative_to(root)))) for p in sorted(paths)}
 
 
 def parse_dlc(text):
@@ -167,7 +217,7 @@ def covered(candidate, rows):
             elif child == parent or child.endswith("." + parent):
                 return True
         if typ in {"ip_cidr", "source_ip_cidr"} and row["type"] == typ:
-            child, parent = ipaddress.ip_network(value), ipaddress.ip_network(row["value"])
+            child, parent = network_for(value), network_for(row["value"])
             if child.version == parent.version and child.subnet_of(parent):
                 return True
     return False
@@ -217,7 +267,8 @@ def baseline_inputs(root, registry):
         for artifact in ("openai", "anthropic"):
             item, sidecar = registry["geosite-" + artifact], registry["dlc-" + artifact]
             need(item["kind"] == "srs-baseline" and item.get("role") == "baseline" and item.get("artifact") == artifact, "SRS must be the declared product baseline")
-            need(sidecar["kind"] == "dlc" and sidecar.get("role") == "crosscheck", "DLC must be a provenance crosscheck")
+            need(sidecar["kind"] == "dlc" and sidecar.get("role") == "crosscheck" and sidecar.get("artifact") == artifact, "DLC must be a provenance crosscheck")
+            need(sidecar.get("commit") and sidecar["url"] == f"https://raw.githubusercontent.com/v2fly/domain-list-community/{sidecar['commit']}/data/{artifact}", "Unpinned DLC product")
             need(item.get("commit") and item["url"] == f"https://raw.githubusercontent.com/SagerNet/sing-geosite/{item['commit']}/geosite-{artifact}.srs", "Baseline must be pinned SagerNet product SRS")
             commits.add(item["commit"])
             source = local_path(root, item["path"])
@@ -243,6 +294,7 @@ def baseline_inputs(root, registry):
             rows[artifact] = baseline
             metadata[artifact] = {"repo": "SagerNet/sing-geosite", "ref": item["commit"], "path": item["path"], "sha256": item["sha256"], "input_binary_version": version, "semantic_sha256": hashlib.sha256(json.dumps(key, sort_keys=True).encode()).hexdigest(), "crosscheck": {"path": sidecar["path"], "sha256": sidecar["sha256"], "ref": sidecar["commit"], "equivalent": True}}
     need(len(commits) == 1, "Product baselines must come from the same SagerNet commit")
+    need(registry["dlc-openai"]["commit"] == registry["dlc-anthropic"]["commit"], "DLC inputs must share a commit")
     return rows, metadata
 
 
@@ -400,6 +452,50 @@ def requested_coverage(entry, artifact, registry, root, as_of):
     need(entry["type"] == "ip_cidr" or entry["shared_dependency"], "Requested coverage shared dependency mismatch")
 
 
+def check_fact_record(ident, facts, record):
+    """Require endpoint evidence, including wildcard scope and IP direction."""
+    values = {r["value"] for r in record["facts"]}
+    for fact in facts:
+        typ, value = fact["type"], fact["value"]
+        if typ == "domain":
+            supported = value in values or "wss://" + value in values or "wss://" + value + "/" in values
+        elif typ == "domain_suffix":
+            if value.startswith("."):
+                supported = "*" + value in values
+            elif ident == "claude-identity":
+                supported = value == "withpersona.com" and value in values
+            else:
+                supported = {value, "*." + value} <= values
+        elif typ == "domain_regex":
+            supported = value == r"^[^.]+-review\.googlesource\.com$" and "*-review.googlesource.com" in values
+        else:
+            scope = {"ip_cidr": "Inbound IP addresses", "source_ip_cidr": "Outbound IP addresses"}.get(typ)
+            supported = scope and any(r["value"] == value and r.get("scope") == scope for r in record["facts"])
+        need(supported, f"Official fact missing from source record: {ident} {value}")
+
+
+def voice_prefixes(voice):
+    need(isinstance(voice, dict) and set(voice) == {"creationTime", "prefixes"} and
+         isinstance(voice["prefixes"], list) and voice["prefixes"], "Invalid/empty Voice JSON")
+    try:
+        created = dt.datetime.fromisoformat(voice["creationTime"].replace("Z", "+00:00"))
+    except (ValueError, TypeError, AttributeError) as exc:
+        raise Invalid("Invalid Voice creationTime") from exc
+    need(created.tzinfo is not None, "Missing Voice time zone")
+    values = set()
+    for prefix in voice["prefixes"]:
+        need(isinstance(prefix, dict) and set(prefix) in ({"ipv4Prefix"}, {"ipv6Prefix"}), "Unknown Voice JSON prefix field")
+        key, value = next(iter(prefix.items()))
+        need(isinstance(value, str), "Invalid Voice IP")
+        net = network_for(value)
+        need(net.version == (4 if key == "ipv4Prefix" else 6), "Voice IP family mismatch")
+        need(str(net) == value and net.is_global and not net.is_multicast and net.prefixlen == net.max_prefixlen,
+             f"Voice requires a global host prefix; review scope change: {value}")
+        need(value not in values, f"Duplicate Voice prefix: {value}")
+        values.add(value)
+    return sorted(values)
+
+
 def canonical(root=ROOT, mode="candidate", as_of=None):
     need(mode in {"candidate", "release"}, "Unknown build mode")
     policy = load(root / "sources/policy.yaml")
@@ -414,11 +510,11 @@ def canonical(root=ROOT, mode="candidate", as_of=None):
     registry = archives(root)
     baselines, baseline_info = baseline_inputs(root, registry)
     policy = {**policy, "baseline_inputs": baseline_info}
-    facts = {}
+    facts, indexed_facts = {}, {}
     for ident, item in registry.items():
         if item["kind"] == "official":
             doc = load(local_path(root, item["path"]))
-            need(doc.get("schema") == 1 and doc.get("facts") and doc.get("url") == item["url"], "Invalid official snapshot")
+            need(doc.get("schema") == 1 and doc.get("id") == ident and doc.get("facts") and doc.get("url") == item["url"], "Invalid official snapshot")
             raw = registry.get(doc.get("raw_reference"), {})
             need(raw.get("sha256") and doc.get("raw_sha256") == raw["sha256"] and doc.get("locators"), "Official facts lack archived source provenance")
             if ident == "openai-voice":
@@ -430,6 +526,18 @@ def canonical(root=ROOT, mode="candidate", as_of=None):
                 response_hash = record.get("original_response", {}).get("sha256", "")
                 need(re.fullmatch(r"[0-9a-f]{64}", response_hash) and response_hash == doc.get("original_response_sha256") == raw.get("original_response_sha256"), "Original response provenance mismatch")
                 need(record.get("retrieved_at") and record.get("extraction_method") and record.get("facts") and all(r.get("value") and r.get("locator") for r in record["facts"]), "Source record lacks retrieval/fact locators")
+                check_fact_record(ident, doc["facts"], record)
+            need(item.get("raw_reference") == doc.get("raw_reference"), "Official registry raw reference mismatch")
+            for fact in doc["facts"]:
+                product = fact["artifact"]
+                typ = fact["type"]
+                need(product in ARTIFACTS and (typ == "source_ip_cidr") == (product == "anthropic-ip")
+                     and fact["direction"] == ("source" if product == "anthropic-ip" else "destination"),
+                     "Official fact direction mismatch")
+                need(fact["status"] in {"required", "feature-required", "optional"}, "Invalid official fact status")
+                key = (ident, product, typ, normalize(typ, fact["value"]))
+                need(key not in indexed_facts, "Duplicate official fact")
+                indexed_facts[key] = fact
             facts[ident] = doc["facts"]
     psl, icann_psl = set(), set()
     private_section = False
@@ -451,6 +559,18 @@ def canonical(root=ROOT, mode="candidate", as_of=None):
         entries = [(r, True) for r in rows]
         entries += [({k: v for k, v in r.items() if k not in {"id", "artifact"}}, r["id"] in chosen) for r in pending if r["artifact"] == artifact]
         selected = list(baselines.get(artifact, []))
+        for row in selected:
+            if row["type"] in {"domain", "domain_suffix"}:
+                host = row["value"].lstrip(".")
+                need(public_suffix(host, icann_psl) != host, f"Public suffix in baseline: {host}")
+                if public_suffix(host, psl) == host:
+                    exceptions = policy.get("baseline_private_suffixes", {}).get(artifact, [])
+                    need(host in exceptions, f"Unreviewed private suffix in baseline: {host}")
+            elif row["type"] == "domain_regex":
+                need(row["value"] in policy.get("baseline_regex", {}).get(artifact, []), "Unreviewed baseline regex")
+        for row in pending:
+            if row["artifact"] == artifact:
+                need(not covered(row, selected), f"Baseline incorporates pending scope: {row['value']}")
         for entry, include in entries:
             need(isinstance(entry, dict) and COMMON_FIELDS - {"features"} <= entry.keys(), "Missing canonical fields")
             need(set(entry) <= COMMON_FIELDS | REVIEW_FIELDS, "Unknown canonical field")
@@ -480,8 +600,10 @@ def canonical(root=ROOT, mode="candidate", as_of=None):
             for source in entry["sources"]:
                 ref = source.get("reference")
                 need(ref in registry and source.get("kind") == registry[ref]["kind"], "Unknown/mismatched provenance")
-                if source["kind"] == "official":
-                    official_matches += [f for f in facts[ref] if f["artifact"] == artifact and f["type"] == typ and normalize(typ, f["value"]) == value and f["direction"] == direction]
+                if source["kind"] == "official" and status in {"required", "feature-required", "optional"}:
+                    fact = indexed_facts.get((ref, artifact, typ, value))
+                    need(fact is not None, f"No matching official fact: {value}")
+                    official_matches.append(fact)
             if status in {"required", "feature-required", "optional"}:
                 need(any(f["status"] == status and set(entry["product"]) <= set(f["product"]) and f["shared_dependency"] == entry["shared_dependency"] and set(f.get("features", [])) == set(entry.get("features", [])) for f in official_matches), f"No matching official fact: {value}")
             elif status == "user-requested":
@@ -501,33 +623,44 @@ def canonical(root=ROOT, mode="candidate", as_of=None):
         result[artifact] = selected
     need(set(enabled) <= optional_seen, "Unknown optional selection")
     # A mandatory fact may be supplied by the full SRS or by an approved supplement.
-    for rows in facts.values():
+    for ident, rows in facts.items():
+        if ident == "openai-voice":
+            continue  # Exact three-way comparison below, without subnet inference.
         for fact in rows:
             if fact["status"] in {"required", "feature-required"}:
                 value = {"type": fact["type"], "value": normalize(fact["type"], fact["value"])}
                 eligible = [r for r in result[fact["artifact"]] if r["origin"] == "baseline" or set(fact["product"]) <= set(r["product"])]
                 need(covered(value, eligible), f"Missing official baseline: {fact['value']}")
-    voice = load(local_path(root, registry["voice-raw"]["path"]))
-    need(set(voice) == {"creationTime", "prefixes"} and voice["prefixes"], "Invalid/empty Voice JSON")
-    voice_values = []
-    for prefix in voice["prefixes"]:
-        need(set(prefix) in ({"ipv4Prefix"}, {"ipv6Prefix"}), "Unknown Voice JSON prefix field")
-        key, value = next(iter(prefix.items()))
-        net = ipaddress.ip_network(value)
-        need(net.version == (4 if key == "ipv4Prefix" else 6), "Voice IP family mismatch")
-        voice_values.append(str(net))
+    raw = registry["voice-raw"]
+    path = local_path(root, raw["path"])
+    metadata = load(local_path(root, raw["metadata_path"]))
+    need(metadata.get("url") == raw["url"] == "https://openai.com/chatgpt-voice.json"
+         and metadata.get("status") == 200 and metadata.get("size") == path.stat().st_size
+         and metadata.get("sha256") == raw["sha256"], "Voice metadata does not describe raw response")
+    voice_values = voice_prefixes(load(path))
+    need(all(f["type"] == "ip_cidr" and f["artifact"] == "openai" and f["status"] == "feature-required"
+             and f["features"] == ["chatgpt-voice"] for f in facts["openai-voice"]), "Invalid Voice fact scope")
     actual_voice = [r["value"] for r in result["openai"] if r["type"] == "ip_cidr" and "chatgpt-voice" in r.get("features", [])]
-    need(sorted(actual_voice) == sorted(voice_values), "Voice JSON and canonical differ")
+    need(sorted(actual_voice) == voice_values == sorted(f["value"] for f in facts["openai-voice"]), "Voice JSON, facts and canonical differ")
     return result, policy, normalization
 
 
 def source_document(rows):
     rule = {}
     unique = [{"type": typ, "value": value} for typ, value in sorted({(r["type"], r["value"]) for r in rows})]
-    for row in unique:
-        if covered(row, [other for other in unique if other != row]):
+    hosts = [r for r in unique if r["type"] not in {"ip_cidr", "source_ip_cidr"}]
+    for row in hosts:
+        if covered(row, [other for other in hosts if other != row]):
             continue
         rule.setdefault(row["type"], set()).add(row["value"])
+    # Discard contained ranges only. Adjacent Voice hosts must stay explicit.
+    for typ in ("ip_cidr", "source_ip_cidr"):
+        nets = {network_for(r["value"]) for r in unique if r["type"] == typ}
+        lengths = {(net.version, net.prefixlen) for net in nets}
+        for net in nets:
+            if not any(net.supernet(new_prefix=length) in nets for family, length in lengths
+                       if family == net.version and length < net.prefixlen):
+                rule.setdefault(typ, set()).add(str(net))
     return {"version": 2, "rules": [{k: sorted(v) for k, v in sorted(rule.items())}]}
 
 
@@ -558,17 +691,21 @@ def semantic_key(document):
 
 def compiler(root=ROOT, binary=None):
     binary = Path(binary or root / ".tools/sing-box").resolve()
-    lock = load(root / "tools.lock.json")["sing_box"]
+    tools = load(root / "tools.lock.json")
+    dependency = "pyyaml_python39_version" if sys.version_info[:2] == (3, 9) else "pyyaml_version"
+    need(yaml.__version__ == tools[dependency], "PyYAML version mismatch; install the locked requirements")
+    lock = tools["sing_box"]
     need(binary.is_file(), "Compiler missing; run python3 scripts/bootstrap.py")
     digest = sha(binary)
     matches = [p for p, data in lock["platforms"].items() if data["binary_sha256"] == digest]
     need(len(matches) == 1, "Compiler binary is not hash-pinned")
-    version = subprocess.run([str(binary), "version"], check=True, capture_output=True, text=True).stdout.splitlines()[0]
-    need(version == "sing-box version " + lock["version"], "Compiler version mismatch")
+    version = run([binary, "version"]).stdout.splitlines()
+    need(version and version[0] == "sing-box version " + lock["version"], "Compiler version mismatch")
+    need("Revision: " + lock["commit"] in version, "Compiler revision mismatch")
     return binary, {"version": lock["version"], "commit": lock["commit"], "platform": matches[0], "sha256": digest}
 
 
 def run(args, **kwargs):
-    completed = subprocess.run([str(a) for a in args], capture_output=True, text=True, **kwargs)
+    completed = subprocess.run([str(a) for a in args], capture_output=True, text=True, check=False, **kwargs)
     need(completed.returncode == 0, f"Command failed: {args[0]}\n{completed.stderr[-4000:]}")
     return completed

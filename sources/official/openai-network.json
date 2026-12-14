@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "openai-network",
   "url": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
-  "retrieved_at": "2026-10-19T05:48:41.729639+00:00",
+  "retrieved_at": "2026-12-14T08:26:45.347895+00:00",
   "method": "Reviewed structured facts from official web page",
-  "page_updated": "3 days ago",
+  "page_updated": "2 days ago",
   "facts": [
     {
       "artifact": "openai",
@@ -424,14 +424,14 @@
     }
   ],
   "raw_reference": "openai-network-source",
-  "raw_sha256": "2bbac7b0333c9719c91367c7b16c7efdb7a9cda12f132e167b7e6843757c0a91",
+  "raw_sha256": "0d958c5f95258d24604ef3131e6d9d1cf217de0fdccebf3e908a7a621597c153",
   "locators": [
-    "L14-L77: main allowlist (31 entries)",
-    "L78-L87: ChatGPT and Codex WebSocket requirements",
-    "L121-L123: Voice destinations and ports",
-    "L124-L140: iOS diagnostic App Attest URL only"
+    "OpenAI/ChatGPT domains to allowlist, items 1–31",
+    "WebSocket requirements for ChatGPT and Codex",
+    "ChatGPT Voice firewall settings",
+    "iOS App Attest diagnostic URL"
   ],
-  "last_reviewed_at": "2026-10-19T05:50:04.956059+00:00",
+  "last_reviewed_at": "2026-12-14T08:30:08.526025+00:00",
   "page_updated_absolute": null,
-  "original_response_sha256": "ddefebe5e3bed0d9caf064c1327ce491a7d835f190bfc5d66856593696fe168d"
+  "original_response_sha256": "fbe1eaf5a238b29c94827b23b1a46b72834bcd293cb038d82e588582a91eeaf6"
 }

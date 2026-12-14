@@ -19,7 +19,7 @@ import (
 
 type Case struct {
 	Name, File, Source, Destination, Domain, FQDN string
-	Want                                      bool
+	Want                                          bool
 }
 
 func check(err error) {

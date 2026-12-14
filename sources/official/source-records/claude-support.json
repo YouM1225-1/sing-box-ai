@@ -3,30 +3,31 @@
   "id": "claude-support-source",
   "kind": "official-source-record",
   "url": "https://support.claude.com/en/",
-  "retrieved_at": "2026-10-09T04:35:26.425156+00:00",
+  "retrieved_at": "2026-12-14T08:26:44.809347+00:00",
   "extraction_method": "Inspected first-party Claude support HTML resource attributes and embedded messenger configuration, then followed its widget loader. Only endpoint facts and locators are redistributed; raw bodies remain in the local review cache.",
   "original_response": {
-    "sha256": "3ea41d6879982111f8b48e5cb843798e65bc19f2c13d3bcbac12064820e249e2",
+    "sha256": "237bb90ea8787ebd30b413b10be094168d0131067cfea739e307e8bda2a8783c",
     "content_format": "https-html",
     "is_original_html": true,
-    "bytes": 201613,
+    "bytes": 209369,
     "http_status": 200,
     "final_url": "https://support.claude.com/en/"
   },
   "supporting_responses": [
     {
       "url": "https://widget.intercom.io/widget/lupk8zyo",
-      "final_url": "https://widget.intercom.io/widget/lupk8zyo",
-      "http_status": 200,
-      "retrieved_at_utc": "2026-10-09T04:35:27.238604+00:00",
+      "retrieved_at": "2026-12-14T08:28:07.149595+00:00",
+      "sha256": "a83ccb7cbf8954cccb8d9900a62bb8d8495b8f5300ad6a4dfa3f4004d27cf23e",
+      "bytes": 1955,
       "response_content_encoding": "gzip",
-      "response_content_type": "application/javascript; charset=UTF-8",
-      "transport_bytes": 1946,
-      "transport_sha256": "c5b9ae0c05af979e9b498d4e176bbc15e60dcda66a9440fa5028e19ba915990e",
-      "saved_bytes": 4235,
-      "saved_sha256": "470f1a8726f62be881da6ea3f5e1c757d99c91e7f278a7cf33361a99f91ef9af",
-      "saved_representation": "HTTP body after gzip content decoding when applicable; no further normalization",
-      "artifact": "widget.js"
+      "saved_bytes": 4171,
+      "saved_sha256": "6ab7e35234b917cb479757fd115e22be34a702e9b1910dcffe587532ea52bec3"
+    },
+    {
+      "url": "https://support.claude.com/en/",
+      "retrieved_at": "2026-12-14T08:28:06.748291+00:00",
+      "sha256": "f67e0ecfe0d38e8dcfc86a3a268c3ca90c53bac08aba3031807faf0113a0d60f",
+      "bytes": 209369
     }
   ],
   "page_updated_literal": null,
@@ -34,12 +35,12 @@
   "full_page_redistributed": false,
   "facts": [
     {
-      "value": "api-iam.intercom.io",
+      "value": "lupk8zyo.messenger.intercom-chat.com",
       "locator": "script#__NEXT_DATA__ JSON $.props.pageProps.app.apiBase",
       "source_url": "https://support.claude.com/en/",
       "scope": "Optional Claude help-center resources or messenger configuration; not a chat/API requirement",
       "evidence_kind": "static-html-reference",
-      "source_sha256": "3ea41d6879982111f8b48e5cb843798e65bc19f2c13d3bcbac12064820e249e2"
+      "source_sha256": "237bb90ea8787ebd30b413b10be094168d0131067cfea739e307e8bda2a8783c"
     },
     {
       "value": "widget.intercom.io",
@@ -47,7 +48,7 @@
       "source_url": "https://support.claude.com/en/",
       "scope": "Optional Claude help-center resources or messenger configuration; not a chat/API requirement",
       "evidence_kind": "static-html-reference",
-      "source_sha256": "3ea41d6879982111f8b48e5cb843798e65bc19f2c13d3bcbac12064820e249e2"
+      "source_sha256": "237bb90ea8787ebd30b413b10be094168d0131067cfea739e307e8bda2a8783c"
     },
     {
       "value": "downloads.intercomcdn.com",
@@ -55,7 +56,7 @@
       "source_url": "https://support.claude.com/en/",
       "scope": "Optional Claude help-center resources or messenger configuration; not a chat/API requirement",
       "evidence_kind": "static-html-reference",
-      "source_sha256": "3ea41d6879982111f8b48e5cb843798e65bc19f2c13d3bcbac12064820e249e2"
+      "source_sha256": "237bb90ea8787ebd30b413b10be094168d0131067cfea739e307e8bda2a8783c"
     },
     {
       "value": "static.intercomassets.com",
@@ -63,15 +64,15 @@
       "source_url": "https://support.claude.com/en/",
       "scope": "Optional Claude help-center resources or messenger configuration; not a chat/API requirement",
       "evidence_kind": "static-html-reference",
-      "source_sha256": "3ea41d6879982111f8b48e5cb843798e65bc19f2c13d3bcbac12064820e249e2"
+      "source_sha256": "237bb90ea8787ebd30b413b10be094168d0131067cfea739e307e8bda2a8783c"
     },
     {
       "value": "js.intercomcdn.com",
-      "locator": "JavaScript variable d=\"https://js.intercomcdn.com/\"; used as prefix when constructing dynamically injected script src",
+      "locator": "Widget loader, https://js.intercomcdn.com/ script prefix",
       "source_url": "https://widget.intercom.io/widget/lupk8zyo",
       "scope": "Optional Claude help-center resources or messenger configuration; not a chat/API requirement",
       "evidence_kind": "linked-widget-loader",
-      "source_sha256": "470f1a8726f62be881da6ea3f5e1c757d99c91e7f278a7cf33361a99f91ef9af"
+      "source_sha256": "6ab7e35234b917cb479757fd115e22be34a702e9b1910dcffe587532ea52bec3"
     }
   ],
   "boundary": "Static public-page and script evidence, not authenticated runtime traffic, login success, or proof that every host is contacted in every session. Optional is the repository selection policy for support functionality.",

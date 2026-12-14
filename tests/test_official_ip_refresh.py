@@ -1,14 +1,12 @@
 """Official November IP snapshots retain exact coverage and traffic direction."""
 import copy
 import ipaddress
-from pathlib import Path
-import shutil
 import sys
-import tempfile
 import unittest
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from common import ROOT, canonical, load, semantic_key, source_document
+from common import ROOT, load, semantic_key, sha, source_document
 from validate import reference_match
 
 
@@ -16,22 +14,19 @@ class OfficialIPRefreshTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         # This test describes v0.1.12's IP-only delta, not later domain additions.
-        with tempfile.TemporaryDirectory() as scratch:
-            root = Path(scratch)
-            shutil.copytree(ROOT / "sources", root / "sources")
-            shutil.copyfile(ROOT / "tests/fixtures/anthropic-v0.1.12.yaml", root / "sources/anthropic.yaml")
-            shutil.copyfile(ROOT / "tools.lock.json", root / "tools.lock.json")
-            (root / ".tools").mkdir()
-            (root / ".tools/sing-box").symlink_to(ROOT / ".tools/sing-box")
-            cls.selected = canonical(root, "candidate")[0]
+        cls.manifest = load(ROOT / "artifacts/v0.1.12/manifest.json")
+        cls.selected = cls.manifest["provenance"]
 
     def test_all_423_official_voice_hosts_and_only_the_official_delta(self):
-        raw = load(ROOT / "sources/official/chatgpt-voice.json")
+        snapshot = ROOT / "docs/evidence/release-v0.1.12/chatgpt-voice.json"
+        self.assertEqual(sha(snapshot), self.manifest["inputs"]["sources/official/chatgpt-voice.json"])
+        raw = load(snapshot)
         addresses = [row["ipv4Prefix"] for row in raw["prefixes"]]
         self.assertEqual(len(addresses), 423)
         self.assertEqual(len(set(addresses)), 423)
         self.assertTrue(all(ipaddress.ip_network(value).prefixlen == 32 for value in addresses))
         for artifact, rows in self.selected.items():
+            self.assertEqual(source_document(rows), load(ROOT / "artifacts/v0.1.12" / (artifact + ".json")))
             expected = copy.deepcopy(load(ROOT / "artifacts/v0.1.11" / (artifact + ".json")))
             rule = expected["rules"][0]
             if artifact == "openai":

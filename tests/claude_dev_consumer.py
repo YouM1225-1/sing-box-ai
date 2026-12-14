@@ -3,14 +3,14 @@ import argparse
 import hashlib
 import http.server
 import json
-from pathlib import Path
 import socket
 import sys
+from pathlib import Path
 
-from consumer_durability import Harness, QTYPES, ROOT, serve, sha, write
+from consumer_durability import QTYPES, ROOT, Harness, serve, sha, write
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from common import compiler
+from common import compiler, load, need
 
 
 def main():
@@ -21,10 +21,17 @@ def main():
     args = parser.parse_args()
     binary, identity = compiler()
     args.binary = str(binary)
-    harness = Harness(args)
+    source = args.candidate / "anthropic.json"
+    if args.candidate.resolve() == (ROOT / "dist").resolve():
+        source = ROOT / "artifacts" / ("v" + (ROOT / "VERSION").read_text().strip()) / "anthropic.json"
+    rule = load(source)["rules"][0]
+    keyword = "claude" in rule.get("domain_keyword", [])
+    need(keyword or "claude.dev" in rule.get("domain_suffix", []), "Candidate lacks claude.dev coverage")
     positives = ["claude.dev", "a.claude.dev", "a.b.claude.dev"]
-    negatives = ["notclaude.dev", "claude.dev.invalid", "a.claude.dev.invalid", "claude-dev.invalid"]
+    keyword_only = ["notclaude.dev", "claude.dev.invalid", "a.claude.dev.invalid", "claude-dev.invalid"]
+    negatives = ["clau-de.dev", "clau.de.invalid", "clau-de.dev.invalid", "unrelated.invalid"]
     body = (args.candidate / "anthropic.srs").read_bytes()
+    harness = Harness(args)
     requests = []
     cleanup = []
     passed = False
@@ -32,8 +39,8 @@ def main():
 
     def probe(label, cfg, selected):
         with harness.running(label, cfg) as log:
-            for host in positives + negatives:
-                matched = selected and host in positives
+            for host in positives + keyword_only + negatives:
+                matched = selected and (host in positives or keyword and host in keyword_only)
                 for qt in QTYPES:
                     suppressed = qt == 65 or matched and qt == 28
                     resolver = None if suppressed else "dns_proxy" if matched else "dns_direct"

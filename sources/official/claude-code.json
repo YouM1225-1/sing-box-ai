@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "claude-code",
   "url": "https://code.claude.com/docs/en/network-config",
-  "retrieved_at": "2026-09-27T14:42:15.034785+00:00",
+  "retrieved_at": "2026-12-14T08:26:44.866508+00:00",
   "method": "Reviewed structured facts from official web page",
   "page_updated": null,
   "facts": [
@@ -228,16 +228,194 @@
       "direction": "destination",
       "status": "optional",
       "shared_dependency": true
+    },
+    {
+      "artifact": "anthropic",
+      "value": "cdnjs.cloudflare.com",
+      "type": "domain",
+      "product": [
+        "claude-desktop",
+        "claude-artifacts"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-artifacts"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "cdn.jsdelivr.net",
+      "type": "domain",
+      "product": [
+        "claude-desktop",
+        "claude-artifacts"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-artifacts"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "cdn.tailwindcss.com",
+      "type": "domain",
+      "product": [
+        "claude-desktop",
+        "claude-artifacts"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-artifacts"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "code.jquery.com",
+      "type": "domain",
+      "product": [
+        "claude-desktop",
+        "claude-artifacts"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-artifacts"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "unpkg.com",
+      "type": "domain",
+      "product": [
+        "claude-desktop",
+        "claude-artifacts"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-artifacts"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "fonts.googleapis.com",
+      "type": "domain",
+      "product": [
+        "claude-desktop",
+        "claude-artifacts"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "anthropic",
+      "value": "fonts.gstatic.com",
+      "type": "domain",
+      "product": [
+        "claude-desktop",
+        "claude-artifacts"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "anthropic",
+      "value": "cdn.plot.ly",
+      "type": "domain",
+      "product": [
+        "claude-desktop",
+        "claude-artifacts"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-artifacts"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "challenges.cloudflare.com",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "anthropic",
+      "value": "hcaptcha.com",
+      "type": "domain_suffix",
+      "product": [
+        "claude-web",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "anthropic",
+      "value": "sso.claude.com",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": "code.claude.com",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": "api.github.com",
+      "type": "domain",
+      "product": [
+        "claude-code"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
     }
   ],
   "raw_reference": "claude-code-source",
-  "raw_sha256": "83e3a0735cc70e2ffe605a35de5ccdc363a4823dcbb87015100f24bfa1d05c0b",
+  "raw_sha256": "ed1cd07dbf54855b2d270708041d6689ecf6baa6751ac476689b34098ec2ee05",
   "locators": [
-    "Network access requirements: URL / Required for table",
-    "Network access requirements: optional Datadog and Gerrit restrictions",
-    "Desktop and claude.ai: optional fonts and artifact JavaScript hosts"
+    "Network access requirements, CLI URLs",
+    "Third-party hosts for artifact fonts and libraries"
   ],
-  "last_reviewed_at": "2026-09-27T18:16:24.685919+00:00",
+  "last_reviewed_at": "2026-12-14T08:30:08.526025+00:00",
   "page_updated_absolute": null,
-  "original_response_sha256": "e5cc6eaacb03c08e11dbcc9b440cd19e8ea869858ddb0bbbf23df2799a172f64"
+  "original_response_sha256": "3a7a406a8698e40ecf18e8a5bbc4e26cd536e5c040a8bf1e8b330a48fb1b5e72"
 }

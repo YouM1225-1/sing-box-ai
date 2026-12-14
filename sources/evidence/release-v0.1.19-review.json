@@ -1,0 +1,33 @@
+{
+  "artifacts": {
+    "anthropic-ip.srs": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+    "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+    "openai.srs": "b91453da63896f107a7a8f88f3f3ae24fedf04a0383013c5270be24854ddc704"
+  },
+  "conclusion": "核对 v0.1.18 到本批的完整语义差异。Voice 精确同步 859 个官方地址。Claude 目的新增两个精确名称，来源集与网络边界不变。仅将可追溯的有限域名回补至静态导出。未证实的社区扩展留在更新审查记录，不进入基线。",
+  "evidence": [
+    {
+      "path": "artifacts/v0.1.19-rc.1/SHA256SUMS",
+      "sha256": "3cfd17f6960bb01ebe485129471b888616f3441d9100ab2c3ae14a80540a05ec"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.19/review.json",
+      "sha256": "d766676d6467d96a39f882ef77c9d2675c35c4baf8163ad7e813d9d2c16aef4f"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.19/before.json",
+      "sha256": "5017eb15a8f8fa8f0729896f646e7fc3d3a04d7ff31fd0c35225d6f786093c96"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.19/after.json",
+      "sha256": "6753743a9f6b0b18e911f9dc56f1c728e36da07be550962a9b1caf9dd08b9409"
+    }
+  ],
+  "kind": "semantic-diff-review",
+  "project_version": "0.1.19",
+  "reviewed_on": "2026-12-14",
+  "schema": 1,
+  "scope": "artifact-publication",
+  "status": "approved",
+  "unresolved_conflicts": []
+}

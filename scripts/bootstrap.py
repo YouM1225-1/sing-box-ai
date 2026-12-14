@@ -1,7 +1,6 @@
 """Download only a hash-pinned official compiler into this checkout."""
 import hashlib
 import io
-from pathlib import Path
 import platform
 import tarfile
 import urllib.request

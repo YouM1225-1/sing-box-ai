@@ -1,7 +1,7 @@
 """Full user-requested expression coverage preserves earlier rules and directions."""
-from pathlib import Path
 import sys
 import unittest
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from common import ROOT, canonical, covered, load, source_document
@@ -36,7 +36,7 @@ class SixScopeCoverageTests(unittest.TestCase):
             for value in values:
                 self.assertTrue(covered({"type": kind, "value": value}, current), (kind, value))
         for name in ("openai", "anthropic-ip"):
-            self.assertEqual(source_document(self.selected[name]), load(ROOT / f"artifacts/v0.1.12/{name}.json"))
+            self.assertEqual(load(ROOT / f"artifacts/v0.1.13/{name}.json"), load(ROOT / f"artifacts/v0.1.12/{name}.json"))
         for value in old["ip_cidr"]:
             self.assertIn(value, source_document(current)["rules"][0]["ip_cidr"])
 

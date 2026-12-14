@@ -1,10 +1,11 @@
 """Pinned v0.1.9 Persona coverage preserves the previous release and domain boundaries."""
 import copy
-from pathlib import Path
-import sys
 import shutil
+import sys
 import tempfile
 import unittest
+from pathlib import Path
+
 from fixtures import restore_anthropic_v019
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))

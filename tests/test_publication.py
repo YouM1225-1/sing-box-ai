@@ -1,13 +1,13 @@
 """Publication metadata tests in disposable repositories, never real approvals."""
 import copy
 import datetime as dt
-import json
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
+
 from fixtures import restore_anthropic_v019
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -63,6 +63,12 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.manifest["validated_consumers"], [])
         self.assertEqual(self.manifest["integration_evidence"], [])
 
+    def test_version_two_unifi_and_complete_inputs_are_bound(self):
+        with self.assertRaisesRegex(Invalid, "UniFi release approval"):
+            release_gate(self.root, dict(self.manifest, unifi_export_version=2, unifi_export_sha256="0" * 64))
+        with self.assertRaisesRegex(Invalid, "input set"):
+            release_gate(self.root, dict(self.manifest, inputs={}))
+
     def test_missing_authorization_or_wrong_hash_is_rejected(self):
         for mutate in (lambda r: r.pop("operator_authorization"), lambda r: r["operator_authorization"].update(sha256="0" * 64)):
             with self.subTest(mutate=mutate):
@@ -87,15 +93,14 @@ class PublicationTests(unittest.TestCase):
                     release_gate(self.root, self.manifest)
 
     def test_current_utc_expiry_cannot_borrow_old_review_date(self):
-        with patch("validate.today", return_value=dt.date(2026, 10, 27)):
-            with self.assertRaisesRegex(Invalid, "expired"):
-                release_gate(self.root, self.manifest)
+        with patch("validate.today", return_value=dt.date(2026, 10, 27)), \
+                self.assertRaisesRegex(Invalid, "expired"):
+            release_gate(self.root, self.manifest)
 
     def test_candidate_runtime_claims_and_uncommitted_inputs_are_rejected(self):
         for changes in ({"build_mode": "candidate"}, {"validated_consumers": [{"result": "passed"}]}, {"integration_evidence": [{"result": "passed"}]}, {"deployment_status": "approved"}, {"source_commit": "0" * 40}, {"inputs": {"VERSION": "0" * 64}}):
-            with self.subTest(changes=changes):
-                with self.assertRaises(Invalid):
-                    release_gate(self.root, {**self.manifest, **changes})
+            with self.subTest(changes=changes), self.assertRaises(Invalid):
+                release_gate(self.root, {**self.manifest, **changes})
         for changes in ({"integration_evidence": [{"result": "passed"}]}, {"deployment_status": "approved"}):
             with self.subTest(review_changes=changes):
                 write_json(self.root / "sources/release-review.json", {**self.review, **changes})

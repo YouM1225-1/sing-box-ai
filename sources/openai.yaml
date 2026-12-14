@@ -529,33 +529,7 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 104.211.91.129/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 104.215.182.146/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 104.42.59.252/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -802,19 +776,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 134.138.49.117/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 134.138.49.186/32
   type: ip_cidr
   product:
@@ -906,33 +867,7 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 135.119.116.67/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 135.119.54.176/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 135.119.83.235/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -1011,32 +946,6 @@
   features:
   - chatgpt-voice
 - value: 158.158.104.5/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 158.158.3.124/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 158.158.33.172/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -1283,19 +1192,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 172.196.35.81/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 172.196.41.217/32
   type: ip_cidr
   product:
@@ -1452,19 +1348,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 172.202.199.7/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 172.202.23.232/32
   type: ip_cidr
   product:
@@ -1570,19 +1453,6 @@
   features:
   - chatgpt-voice
 - value: 172.212.186.208/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 172.213.11.68/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -1960,19 +1830,6 @@
   features:
   - chatgpt-voice
 - value: 20.168.16.99/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 20.168.33.182/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -2531,19 +2388,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 20.213.76.4/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 20.214.186.125/32
   type: ip_cidr
   product:
@@ -2791,19 +2635,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 20.221.225.49/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 20.225.138.3/32
   type: ip_cidr
   product:
@@ -2817,33 +2648,7 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 20.225.151.158/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 20.225.156.200/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 20.226.104.46/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -2908,19 +2713,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 20.226.25.167/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 20.226.36.119/32
   type: ip_cidr
   product:
@@ -2960,46 +2752,7 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 20.226.40.52/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 20.226.41.247/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 20.226.42.137/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 20.226.51.38/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -3194,19 +2947,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 20.242.96.40/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 20.245.11.12/32
   type: ip_cidr
   product:
@@ -3260,19 +3000,6 @@
   features:
   - chatgpt-voice
 - value: 20.25.176.169/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 20.25.210.155/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -3351,19 +3078,6 @@
   features:
   - chatgpt-voice
 - value: 20.29.94.5/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 20.37.241.178/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -3494,19 +3208,6 @@
   features:
   - chatgpt-voice
 - value: 20.59.119.195/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 20.59.38.199/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -3844,19 +3545,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 4.151.109.206/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 4.151.125.58/32
   type: ip_cidr
   product:
@@ -3884,19 +3572,6 @@
   features:
   - chatgpt-voice
 - value: 4.151.150.176/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 4.151.157.101/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -4014,19 +3689,6 @@
   features:
   - chatgpt-voice
 - value: 4.197.185.255/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
-- value: 4.201.104.14/32
   type: ip_cidr
   product:
   - chatgpt-voice
@@ -5144,19 +4806,6 @@
   reason: Official ChatGPT Voice destination; IP rule applies to all ports
   features:
   - chatgpt-voice
-- value: 74.248.34.254/32
-  type: ip_cidr
-  product:
-  - chatgpt-voice
-  direction: destination
-  status: feature-required
-  shared_dependency: false
-  sources:
-  - kind: official
-    reference: openai-voice
-  reason: Official ChatGPT Voice destination; IP rule applies to all ports
-  features:
-  - chatgpt-voice
 - value: 74.248.35.102/32
   type: ip_cidr
   product:
@@ -5704,6 +5353,6025 @@
   features:
   - chatgpt-voice
 - value: 9.205.94.184/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 104.211.77.132/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 104.215.185.174/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 104.215.78.209/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 104.42.155.43/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 104.42.63.110/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 104.43.215.119/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 13.68.255.10/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 13.70.126.83/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 13.71.93.12/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 13.75.193.255/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 13.78.136.172/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 13.78.146.221/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 13.78.149.2/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 13.78.40.185/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 130.131.206.175/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 132.196.9.237/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.40.29/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.48.129/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.48.143/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.48.161/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.48.172/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.48.219/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.49.153/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.49.195/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.49.230/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.50.163/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.50.173/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.52.114/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.52.182/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.52.187/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.52.195/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.52.196/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.52.34/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.52.39/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.53.169/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.54.162/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.56.252/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 134.138.58.111/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 135.225.30.117/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 135.234.31.158/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 135.234.31.165/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 138.91.12.232/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 138.91.5.158/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 157.55.172.231/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.101.136/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.124.36/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.35.89/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.43.214/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.44.48/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.50.123/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.7.114/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.7.57/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.72.175/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.72.202/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 158.158.97.224/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.128.34.220/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.128.34.221/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.128.34.224/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.128.34.225/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.132.24.11/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.169.250.133/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.171.96.166/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.172.179.197/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.173.107.158/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.173.112.116/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.174.28.169/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.182.194.192/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.182.215.141/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.182.218.177/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.182.234.92/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.182.242.191/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.184.169.167/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.184.171.201/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.184.99.56/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.185.40.54/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.196.33.118/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.196.33.128/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.196.34.164/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.196.35.221/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.196.43.214/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.196.43.61/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.196.51.41/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.197.201.61/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.198.140.198/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.198.141.82/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.198.153.202/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.198.68.82/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.201.49.197/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.202.13.99/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.202.200.15/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.202.37.233/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.202.74.240/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.204.17.222/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.204.27.21/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.204.27.223/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 172.213.138.180/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 191.232.196.154/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 191.232.233.88/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 191.235.98.189/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 191.239.243.128/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.100.176.238/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.101.89.121/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.102.200.13/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.105.251.137/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.106.100.130/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.106.124.171/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.106.18.184/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.106.91.70/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.106.95.162/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.108.12.222/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.11.154.42/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.11.208.248/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.110.168.101/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.110.74.146/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.192.132/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.196.40/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.199.85/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.202.54/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.206.83/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.206.86/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.210.48/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.211.82/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.113.212.218/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.114.171.199/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.114.238.60/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.118.175.104/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.118.213.80/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.12.189.90/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.12.192.217/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.12.207.71/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.12.234.67/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.120.83.0/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.121.2.57/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.124.184.226/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.124.193.23/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.125.113.188/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.125.122.51/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.125.126.67/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.127.120.244/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.150.138.21/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.150.145.63/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.165.168.31/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.165.191.7/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.165.42.5/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.165.49.209/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.168.155.177/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.168.32.85/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.168.50.80/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.169.19.28/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.169.43.124/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.171.73.212/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.175.112.94/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.194.216.119/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.194.216.186/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.194.222.101/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.195.182.161/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.195.182.251/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.196.192.29/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.196.210.182/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.197.198.64/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.197.236.1/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.197.26.229/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.197.27.170/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.197.31.14/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.198.64.173/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.198.73.189/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.199.179.171/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.199.242.129/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.199.243.45/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.199.248.42/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.199.250.64/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.200.182.97/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.200.215.61/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.200.220.119/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.203.135.202/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.203.161.63/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.203.168.39/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.203.253.103/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.205.234.64/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.206.109.122/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.206.77.238/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.207.201.240/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.208.195.157/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.208.217.90/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.208.229.129/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.208.36.62/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.210.162.43/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.210.209.113/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.211.97.222/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.212.202.65/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.212.25.108/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.212.87.8/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.213.235.219/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.213.240.252/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.213.249.68/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.214.104.72/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.214.150.207/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.214.204.77/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.214.59.74/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.215.184.221/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.215.212.130/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.215.213.37/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.215.249.129/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.215.250.197/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.215.51.40/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.215.66.87/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.218.28.103/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.218.33.35/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.218.33.36/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.218.36.119/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.219.1.167/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.219.10.94/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.219.100.240/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.219.115.125/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.219.21.151/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.219.3.248/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.219.51.88/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.220.212.87/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.222.121.190/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.223.176.41/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.225.60.114/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.225.60.147/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.225.80.254/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.11.145/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.124.254/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.126.241/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.17.32/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.2.101/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.20.90/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.3.47/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.32.129/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.43.135/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.46.7/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.58.166/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.79.66/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.88.108/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.226.90.193/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.230.143.90/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.230.203.236/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.230.54.10/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.235.145.149/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.236.106.138/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.237.159.17/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.237.181.163/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.237.223.82/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.240.192.70/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.240.247.233/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.242.88.209/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.245.11.229/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.246.3.13/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.248.204.134/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.25.140.215/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.25.144.79/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.25.232.108/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.27.32.48/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.29.78.164/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.29.83.156/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.3.97.14/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.37.47.202/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.38.5.158/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.4.36.230/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.41.103.173/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.41.223.46/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.44.48.204/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.46.119.239/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.46.180.229/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.48.96.69/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.50.123.47/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.53.245.54/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.55.173.90/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.57.67.181/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.63.218.125/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.63.57.32/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.65.237.43/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.67.98.144/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.69.180.146/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.69.44.76/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.70.112.76/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.70.66.73/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.70.72.196/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.78.168.55/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.78.240.51/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.80.28.195/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.80.39.1/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.85.245.104/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.89.229.203/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.89.241.218/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.89.54.131/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.9.39.246/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.92.121.243/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.92.18.45/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.92.244.157/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.92.244.176/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.92.245.118/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.94.77.217/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.97.10.7/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.97.113.13/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.97.28.35/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.97.3.92/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.97.4.136/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 20.97.67.8/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 23.100.103.59/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 23.100.36.27/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 23.100.84.202/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 23.101.220.4/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 23.101.222.84/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.150.28.152/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.151.164.142/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.151.166.30/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.151.182.10/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.154.79.100/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.190.156.139/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.193.122.227/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.193.188.169/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.198.120.198/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.201.106.68/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.201.106.74/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.201.217.80/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.201.73.50/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.201.89.247/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.223.117.119/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.228.201.208/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 4.255.183.181/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 40.115.140.113/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 40.124.24.47/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 40.74.72.113/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 40.74.72.150/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 40.80.93.99/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 48.193.42.115/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 48.193.42.165/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 48.193.43.27/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 48.193.46.27/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 48.193.47.255/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.104.228.147/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.105.39.183/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.107.225.155/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.107.227.17/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.11.190.65/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.116.210.160/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.116.24.47/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.116.3.148/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.116.3.174/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.116.81.203/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.124.193.231/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 51.57.168.20/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.140.123.35/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.140.124.30/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.140.192.106/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.141.4.125/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.141.64.228/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.150.160.195/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.150.192.178/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.154.179.138/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.157.77.98/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.161.44.89/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.173.106.93/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.173.14.148/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.173.68.32/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.176.127.161/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.180.153.90/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.187.232.160/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.188.105.61/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.188.70.97/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.189.110.97/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.190.193.191/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.190.199.20/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.225.92.238/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.230.160.227/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.233.237.91/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.234.38.201/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.237.113.253/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.238.209.196/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.241.5.84/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.243.63.233/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.248.40.170/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.253.94.230/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 52.255.236.197/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 57.154.34.112/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 57.154.34.216/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 57.154.36.159/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 57.154.43.65/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 57.154.65.61/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 57.156.64.73/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 68.211.146.249/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 68.221.131.157/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 68.221.142.180/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 68.221.193.248/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 68.221.67.93/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 68.221.70.192/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 70.153.147.7/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 70.153.151.223/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 70.153.184.76/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 70.153.185.177/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 70.153.185.178/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 72.146.30.82/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 72.146.46.71/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.49.195/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.64.2/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.64.218/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.64.238/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.64.3/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.65.165/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.65.198/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.65.43/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.65.58/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.66.182/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.66.187/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.66.189/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.66.229/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.67.132/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.152.68.175/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.159.49.46/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.159.91.163/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.234.73.171/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.234.97.129/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.235.172.182/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.132.250/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.133.172/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.139.136/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.139.85/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.32.176/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.33.152/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.35.125/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.37.11/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.37.119/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.39.132/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.248.99.89/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.249.153.227/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.7.105.213/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.7.105.82/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.7.106.15/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.7.32.105/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.7.32.111/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 74.7.32.190/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.177.52/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.179.105/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.181.129/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.181.198/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.183.194/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.197.223/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.240.84/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.245.172/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.247.42/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 85.211.248.220/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.160.160.218/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.160.161.150/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.160.162.11/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.160.163.160/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.160.165.137/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.158.44/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.24.29/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.250.126/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.250.31/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.251.250/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.251.252/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.27.108/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.27.214/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.31.157/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.31.3/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.88.233/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.89.33/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.91.41/32
+  type: ip_cidr
+  product:
+  - chatgpt-voice
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  sources:
+  - kind: official
+    reference: openai-voice
+  reason: Official ChatGPT Voice destination; IP rule applies to all ports
+  features:
+  - chatgpt-voice
+- value: 9.205.94.185/32
   type: ip_cidr
   product:
   - chatgpt-voice

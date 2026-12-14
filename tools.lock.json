@@ -1,22 +1,23 @@
 {
   "schema": 1,
   "sing_box": {
-    "version": "1.15.0-alpha.9",
-    "commit": "132b38e9caaba1a1959354d518e54d2d08419afe",
-    "sing_module": "v0.9.6-0.20260922013359-4ca3bebe0b8e",
+    "version": "1.15.0-beta.1",
+    "commit": "f2f39e661e5cdc0afa08e5b5a35a2b8a0b736798",
+    "sing_module": "v0.9.7-0.20261206004715-de294b3b5cc2",
     "platforms": {
       "darwin-arm64": {
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-alpha.9/sing-box-1.15.0-alpha.9-darwin-arm64.tar.gz",
-        "archive_sha256": "adf1427dded53696526d90e39392461516709e5d9a7871523d80d4fe9024e871",
-        "binary_sha256": "fcb47f341e6660a35385ceeffc0cebb2daca3fed4d35c729b7d45f7b66555f9a"
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.1/sing-box-1.15.0-beta.1-darwin-arm64.tar.gz",
+        "archive_sha256": "da51a01c62ad80b8c738d0c3213a4e44314fda2709279a81f632fa91eaa02e5b",
+        "binary_sha256": "61f2cd555e2340a9965677962574d040c92312941959916cee75c3db40f5cfee"
       },
       "linux-amd64": {
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-alpha.9/sing-box-1.15.0-alpha.9-linux-amd64.tar.gz",
-        "archive_sha256": "8aede1f5935a856d939c61413677dc2e7e3eb0046efbc22b9a869229e6da279f",
-        "binary_sha256": "fa7785dbf7fa88f5fbb414e4a0aeebb8f51dc3130d74f909c7eed28787d337ec"
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.1/sing-box-1.15.0-beta.1-linux-amd64.tar.gz",
+        "archive_sha256": "de79d0b54d1e633072b97500d914ee22917cbe5cd328b01a1d2a74dc6cc1d686",
+        "binary_sha256": "25e220f3011b780cb7b042d3f975bbac5358e2acadf0f657eb414d3347180645"
       }
     }
   },
-  "go_version": "go1.27.1",
-  "pyyaml_version": "6.0.3"
+  "go_version": "go1.27.5",
+  "pyyaml_version": "6.0.4",
+  "pyyaml_python39_version": "6.0.3"
 }

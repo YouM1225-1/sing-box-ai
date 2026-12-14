@@ -1,22 +1,36 @@
 """Adversarial policy checks; native source/binary tests run in validate.py."""
 import copy
 import datetime as dt
-import json
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 import yaml
 from fixtures import restore_anthropic_v018
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from common import ROOT, Invalid, archives, canonical, covered, date, discovery_entries, load, normalize, public_suffix, review_entry, run, semantic_key, sha, source_document, write_json
+from common import (
+    ROOT,
+    Invalid,
+    archives,
+    canonical,
+    covered,
+    discovery_entries,
+    load,
+    normalize,
+    public_suffix,
+    review_entry,
+    run,
+    semantic_key,
+    sha,
+    source_document,
+    write_json,
+)
 from sync import parse_dlc, report
 from validate import cases_for, reference_match, release_gate
-
 
 CLAUDE_OPTIONAL_HOSTS = {
     "fonts.googleapis.com", "fonts.gstatic.com",
@@ -279,7 +293,7 @@ class PolicyTests(unittest.TestCase):
             with self.subTest(key=key):
                 path = self.root / "sources/openai.yaml"
                 saved = path.read_text()
-                self.change("openai", lambda r: r[0].update({key: value}))
+                self.change("openai", lambda r, key=key, value=value: r[0].update({key: value}))
                 with self.assertRaises(Invalid):
                     canonical(self.root)
                 path.write_text(saved)
@@ -289,7 +303,7 @@ class PolicyTests(unittest.TestCase):
             with self.subTest(value=value):
                 path = self.root / "sources/openai.yaml"
                 saved = path.read_text()
-                self.change("openai", lambda r: r[0].update(value=value))
+                self.change("openai", lambda r, value=value: r[0].update(value=value))
                 with self.assertRaises(Invalid):
                     canonical(self.root)
                 path.write_text(saved)
@@ -391,9 +405,9 @@ class PolicyTests(unittest.TestCase):
 
     def test_legacy_runtime_review_does_not_authorize_publication(self):
         write_json(self.root / "sources/release-review.json", {"schema": 1, "status": "approved", "integration_evidence": [{"result": "passed"}]})
-        with patch("validate.today", return_value=dt.date(2026, 10, 21)):
-            with self.assertRaisesRegex(Invalid, "wrong scope"):
-                release_gate(self.root, {"build_mode": "release"})
+        with patch("validate.today", return_value=dt.date(2026, 10, 21)), \
+                self.assertRaisesRegex(Invalid, "wrong scope"):
+            release_gate(self.root, {"build_mode": "release"})
 
 
 class FormatTests(unittest.TestCase):

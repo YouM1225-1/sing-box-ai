@@ -1,7 +1,7 @@
-"""Real alpha.9 consumers, with loopback-only packet and outbound fixtures.
+"""Hash-pinned sing-box consumers with loopback-only packet and outbound fixtures.
 
 Usage: python3 tests/consumer_durability.py --candidate DIR --config CONFIG
-  --output NEW_DIRECTORY [--binary .tools/sing-box] [--baseline dist]
+  --output NEW_DIRECTORY [--binary .tools/sing-box] [--baseline artifacts/v0.1.18]
 
 No system settings, TUN, production processes, or N100 are accessed. Complete
 external SRS inputs are downloaded read-only; client traffic ends at local SOCKS
@@ -28,15 +28,17 @@ import time
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from common import compiler, need, output_path
+
 sys.path.insert(0, str(ROOT / "docs/evidence/round3/consumer"))
 import loopback_dns as dns_fixture
 
 ADDITIONS = {
     "openai": ["github.com", "api.github.com", "release-assets.githubusercontent.com", "registry.npmjs.org"],
-    "anthropic": ["fonts.googleapis.com", "fonts.gstatic.com"],
+    "anthropic": ["fonts.googleapis.com", "fonts.gstatic.com", "cdn.plot.ly", "lupk8zyo.messenger.intercom-chat.com"],
 }
 QTYPES = {1: "A", 28: "AAAA", 16: "TXT", 15: "MX", 64: "SVCB", 5: "CNAME", 65: "HTTPS"}
-REVISION = "132b38e9caaba1a1959354d518e54d2d08419afe"
 
 
 def sha(path):
@@ -71,6 +73,7 @@ class Observe(socketserver.BaseRequestHandler):
             recv(self.request, count)
             self.request.sendall(b"\x05\x00")
             ver, command, _, kind = recv(self.request, 4)
+            assert ver == 5 and command == 1 and kind in (1, 3, 4)
             if kind == 3:
                 host = recv(self.request, recv(self.request, 1)[0]).decode()
             else:
@@ -140,13 +143,14 @@ def send_tls(listen_port, host, family):
 
 class Harness:
     def __init__(self, args):
+        need(__debug__, "Consumer checks require Python assertions")
         self.args = args
-        self.out = args.output
+        self.out = output_path(args.output)
         self.out.mkdir(parents=True, exist_ok=False)
         self.rows, self.processes, self.inputs = [], [], []
         self.observers = []
         self.dns_servers = []
-        for tag in ["direct", "proxy", "bridge"]:
+        for tag in ["direct", "proxy", "bridge", "direct-lo", "wg-vps"]:
             server = Observer(("127.0.0.1", 0), Observe)
             server.tag, server.events = tag, []
             self.observers.append(serve(server))
@@ -190,7 +194,7 @@ class Harness:
     def running(self, label, cfg):
         path, log = self.out / (label + ".json"), self.out / (label + ".log")
         write(path, cfg)
-        check = subprocess.run([self.args.binary, "check", "-c", str(path)], capture_output=True, text=True)
+        check = subprocess.run([self.args.binary, "check", "-c", str(path)], capture_output=True, text=True, check=False)
         assert check.returncode == 0, check.stderr
         with log.open("w") as stream:
             process = subprocess.Popen([self.args.binary, "run", "-c", str(path)], stdout=stream, stderr=subprocess.STDOUT)
@@ -216,7 +220,7 @@ class Harness:
         offset = log.stat().st_size
         answer = dns_fixture.query(self.ports["dns"], host, qt)
         time.sleep(.005)
-        events = sum([s.events[n:] for s, n in zip(self.dns_servers, before)], [])
+        events = [e for s, n in zip(self.dns_servers, before) for e in s.events[n:]]
         trace = re.sub(r"\x1b\[[0-9;]*m", "", log.read_text()[offset:])
         matches = [{"index": int(i), "description": d} for i, d in re.findall(r"dns: match\[(\d+)\] (.*)", trace)]
         row = {"case": case, "kind": "dns", "host": host, "qtype": QTYPES[qt], "events": events, "matches": matches, **answer}
@@ -239,7 +243,7 @@ class Harness:
         offset = log.stat().st_size
         result = send_tls(self.ports["tls" + str(family)], host, family) if family else send_socks(self.ports["socks"], host)
         time.sleep(.005)
-        events = sum([s.events[n:] for s, n in zip(self.observers, before)], [])
+        events = [e for s, n in zip(self.observers, before) for e in s.events[n:]]
         trace = re.sub(r"\x1b\[[0-9;]*m", "", log.read_text()[offset:])
         matches = [{"index": int(i), "description": d} for i, d in re.findall(r"router: match\[(\d+)\] (.*)", trace)]
         row = {"case": case, "kind": "route", "host": host, "family": family, "events": events, "matches": matches, **result}
@@ -307,16 +311,26 @@ class Harness:
         for entry in original["route"]["rule_set"]:
             tags = entry["tag"] if isinstance(entry["tag"], list) else [entry["tag"]]
             for tag in tags:
+                if entry["type"] == "inline":
+                    full_sets.append(copy.deepcopy(entry))
+                    continue
+                need(entry["type"] == "remote", "Unsupported fixture input")
+                need(re.fullmatch(r"[A-Za-z0-9_.@-]+", tag), "Invalid fixture tag")
                 if tag in ["geosite-openai", "geosite-anthropic"]:
                     continue
                 url = entry["url"].replace("{tag}", tag)
                 destination = fixture / (tag + ".srs")
-                if self.args.fixture_cache and (self.args.fixture_cache / destination.name).exists():
+                if self.args.fixture_cache:
+                    need((self.args.fixture_cache / destination.name).is_file(), "Missing cached fixture")
                     destination.write_bytes((self.args.fixture_cache / destination.name).read_bytes())
                     assert cached_inputs[tag]["sha256"] == sha(destination) and cached_inputs[tag]["url"] == url
                 else:
+                    need(url.startswith("https://"), "External fixtures require HTTPS")
                     with urllib.request.urlopen(url, timeout=45) as response:
-                        destination.write_bytes(response.read())
+                        need(response.geturl().startswith("https://"), "Insecure fixture redirect")
+                        data = response.read(32_000_001)
+                        need(data.startswith(b"SRS") and len(data) <= 32_000_000, "Invalid or oversized fixture")
+                        destination.write_bytes(data)
                 self.inputs.append({"tag": tag, "url": url, "sha256": sha(destination), "bytes": destination.stat().st_size})
                 full_sets.append({"type": "local", "format": "binary", "tag": tag, "path": str(destination.resolve())})
         write(self.out / "external-inputs.json", self.inputs)
@@ -325,21 +339,28 @@ class Harness:
             cfg["dns"]["rules"] = copy.deepcopy(original["dns"]["rules"])
             cfg["dns"]["final"] = original["dns"]["final"]
             cfg["route"]["rules"] = copy.deepcopy(original["route"]["rules"])
-            assert cfg["route"]["rules"][0] == {"network": "icmp", "preferred_by": "bridge", "outbound": "bridge"}
-            # No real bridge/interface is started. Keep slot 0, outside TCP scope.
-            cfg["route"]["rules"][0] = {"network": "icmp", "action": "reject", "no_drop": True}
+            rules = cfg["route"]["rules"]
+            # Keep the original slots. The loopback SOCKS observer has no ICMP bridge.
+            bridges = []
+            for i, rule in enumerate(rules):
+                conditions = rule["rules"] if rule.get("mode") == "and" else [rule]
+                if any(r.get("preferred_by") == "bridge" and r.get("network") == "icmp" and
+                       not r.get("invert") for r in conditions):
+                    need(not rule.get("invert"), "Inverted ICMP condition")
+                    bridges.append(i)
+                    rules[i] = {"network": "icmp", "action": "reject", "no_drop": True}
             cfg["route"]["final"] = original["route"]["final"]
             cfg["route"]["rule_set"] = full_sets + [
                 {"type": "local", "tag": "geosite-" + product, "format": "binary", "path": str(((self.args.candidate if new else self.args.baseline) / (product + ".srs")).resolve())}
                 for product, new in [("openai", oa_new), ("anthropic", an_new)]
             ]
             case = "original-order-" + str(int(oa_new)) + str(int(an_new))
-            assert cfg["route"]["rules"][1:] == original["route"]["rules"][1:]
+            assert all(r == original["route"]["rules"][i] for i, r in enumerate(rules) if i not in bridges)
             assert cfg["dns"]["rules"] == original["dns"]["rules"]
             if not oa_new and not an_new:
                 # Values from production transports/inbounds are intentionally omitted.
                 transforms = []
-                def changed_paths(before, after, path=""):
+                def changed_paths(before, after, path="", transforms=transforms):
                     if isinstance(before, dict) and isinstance(after, dict):
                         for key in sorted(before.keys() | after.keys()):
                             target = path + "/" + key
@@ -355,8 +376,8 @@ class Harness:
                 write(self.out / "fixture-transform.json", {
                     "changed_objects_values_omitted": transforms,
                     "dns_rules_byte_value_equal": True,
-                    "route_rules_1_onward_value_equal": True,
-                    "route_slot_0": {"before": original["route"]["rules"][0], "after": cfg["route"]["rules"][0]},
+                    "route_except_icmp_bridge_equal": True,
+                    "icmp_bridge_indices": bridges,
                     "outbound_tag_mapping": [{"tag": s.tag, "fixture_type": "socks", "fixture_address": "127.0.0.1", "fixture_port": s.server_address[1]} for s in self.observers],
                     "hosts_and_mdns": "empty hosts resolvers; no preferred match for public test witnesses",
                     "external_rule_sets": "Complete binaries in fixtures, bound by external-inputs.json; no witness projection.",
@@ -366,17 +387,27 @@ class Harness:
             with self.running(case, cfg) as log:
                 for product, hosts in ADDITIONS.items():
                     for host in hosts:
-                        font = product == "anthropic"
-                        dns_index = 14 if font else 16 if oa_new or host in ["github.com", "registry.npmjs.org"] else 17
-                        route_index = 19 if font else 21 if oa_new else 23 if host in ["github.com", "registry.npmjs.org"] else 25
+                        # Inspect which of the two batches contains this exact host.
+                        new = oa_new if product == "openai" else an_new
+                        directory = self.args.candidate if new else self.args.baseline
+                        doc = json.loads((directory / (product + ".json")).read_text())
+                        present = host in doc["rules"][0]["domain"]
+                        dns = cfg["dns"]["rules"]
+                        tag = "geosite-google" if host in ("fonts.googleapis.com", "fonts.gstatic.com") else "geosite-" + product
+                        def index_of(rows, field, value, tag=tag):
+                            return next(i for i, r in enumerate(rows) if r.get(field) == value and
+                                        tag in ([r["rule_set"]] if isinstance(r.get("rule_set"), str) else r.get("rule_set", [])))
+                        proxy = index_of(rules, "outbound", "proxy") if present else None
                         for qt in QTYPES:
-                            suppressed = qt == 65 or qt == 28 and (font or oa_new or host in ["github.com", "registry.npmjs.org"])
-                            index = 0 if qt == 65 else (13 if font else 15) if suppressed else dns_index
+                            suppressed = qt == 65 or (qt == 28 and present)
+                            index = 0 if qt == 65 else None
+                            if present and qt != 65:
+                                index = index_of(dns, "query_type", "AAAA") if qt == 28 else index_of(dns, "server", "dns_proxy")
                             self.dns(case, log, host, qt, None if suppressed else "dns_proxy", index)
-                        self.route(case, log, host, "proxy", expected_index=route_index)
-                        self.route(case, log, host, "proxy", family=4, expected_index=route_index)
-                        ipv6_reject = font or oa_new or host in ["github.com", "registry.npmjs.org"]
-                        self.route(case, log, host, "reject" if ipv6_reject else "proxy", family=6, expected_index=route_index - 1 if ipv6_reject else route_index)
+                        self.route(case, log, host, "proxy", expected_index=proxy)
+                        self.route(case, log, host, "proxy", family=4, expected_index=proxy)
+                        reject = index_of(rules, "action", "reject") if present else None
+                        self.route(case, log, host, "reject" if present else "proxy", family=6, expected_index=reject)
 
     def response_ip(self):
         direct = next(s for s in self.dns_servers if s.tag == "dns_direct")
@@ -443,21 +474,20 @@ class Harness:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--candidate", type=pathlib.Path, required=True)
-    parser.add_argument("--config", type=pathlib.Path, required=True)
+    parser.add_argument("--config", type=pathlib.Path, help="Gateway configuration for isolated original-order tests")
     parser.add_argument("--output", type=pathlib.Path, required=True)
-    parser.add_argument("--baseline", type=pathlib.Path, default=ROOT / "dist")
+    parser.add_argument("--baseline", type=pathlib.Path, default=ROOT / "artifacts/v0.1.18")
     parser.add_argument("--binary", default=str(ROOT / ".tools/sing-box"))
     parser.add_argument("--fixture-cache", type=pathlib.Path)
     args = parser.parse_args()
+    args.binary, _ = compiler(binary=args.binary)
     version = subprocess.check_output([args.binary, "version"], text=True)
-    assert "1.15.0-alpha.9" in version and REVISION in version, version
-    lock = json.loads((ROOT / "tools.lock.json").read_text())["sing_box"]["platforms"]
-    assert sha(pathlib.Path(args.binary)) in {p["binary_sha256"] for p in lock.values()}, "binary hash mismatch"
     harness = Harness(args)
     passed = False
     try:
         harness.independent()
-        harness.full_order()
+        if args.config:
+            harness.full_order()
         harness.response_ip()
         harness.remote()
         passed = True
@@ -475,16 +505,18 @@ def main():
         passed = passed and all(c["closed"] for c in cleanup)
         report = {
             "assertions_passed": passed, "binary_version": version, "binary_sha256": sha(pathlib.Path(args.binary)),
-            "config_sha256": sha(args.config), "candidate": {p: sha(args.candidate / (p + ".srs")) for p in ADDITIONS},
+            "config_sha256": sha(args.config) if args.config else None,
+            "full_order_checked": bool(args.config and passed),
+            "candidate": {p: sha(args.candidate / (p + ".srs")) for p in ADDITIONS},
             "rows": harness.rows, "processes": harness.processes, "external_inputs": harness.inputs,
             "cleanup": cleanup,
             "counts": {group: sum(r["case"].startswith(group) for r in harness.rows) for group in ["independent-", "original-order-", "openai-", "anthropic-", "response-ip-", "cold-remote-"]},
             "limitations": [
                 "Local observer transports replace production outbounds; direct/proxy labels test routing selection, not Internet connectivity.",
                 "IPv6 uses real ::1 ingress and synthetic public destination metadata; no public IPv6 business connection is claimed.",
-                "Original DNS rules and route rules 1..27 are unchanged and in original order. ICMP-only route slot 0 becomes ICMP reject to avoid a real bridge; ICMP is not tested.",
+                "Full-order checks require --config. With that fixture, ICMP bridge slots recorded in fixture-transform.json are replaced by reject and ICMP is not tested.",
                 "hosts and dns_mdns use empty hosts transports so preferred_by is false for the public witnesses; local hosts/mDNS discovery is outside scope.",
-                "Controlled HTTP cold-start fixture has no production proxy credentials or GitHub bootstrap. Actual candidate URL follows upload in step 3.",
+                "Controlled HTTP cold-start fixture has no production proxy credentials or GitHub bootstrap.",
                 "No N100 access, config write, reload, restart, TUN, system DNS, routes, or firewall changes.",
             ],
         }

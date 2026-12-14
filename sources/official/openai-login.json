@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "openai-login",
   "url": "https://help.openai.com/en/articles/7426629-why-cant-i-log-in-to-chatgpt",
-  "retrieved_at": "2026-09-27T14:42:15.034785+00:00",
+  "retrieved_at": "2026-12-14T08:28:08.140693+00:00",
   "method": "Reviewed structured facts from official web page",
-  "page_updated": "5 days ago",
+  "page_updated": "38 minutes ago",
   "facts": [
     {
       "artifact": "openai",
@@ -47,11 +47,12 @@
     }
   ],
   "raw_reference": "openai-login-source",
-  "raw_sha256": "84c9131a281143c959ff6bcbc768db1f9f57ec9c8b62bc4494f85d5faeeda168",
+  "raw_sha256": "85fe0372a27d30e77bc80edffd13ea4bb0945f49ef6fe9606239f553875cd033",
   "locators": [
-    "L28-L40: login cookies, JavaScript and Cloudflare challenges"
+    "Cookies and JavaScript",
+    "Managed networks and Cloudflare challenges"
   ],
-  "last_reviewed_at": "2026-09-27T18:20:21+00:00",
+  "last_reviewed_at": "2026-12-14T08:30:08.526025+00:00",
   "page_updated_absolute": null,
-  "original_response_sha256": "f3044dcf33a8938083d8cacdafec886b4e7256f236598e1301bbd5c85162ee70"
+  "original_response_sha256": "85e82fa9e4d207382ddeed797a28bb4b4400f4688932101e3b6bd45322e1a88d"
 }

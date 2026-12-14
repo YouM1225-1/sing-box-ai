@@ -1,15 +1,25 @@
 """Explicitly bound additions cannot renew or widen preserved compatibility evidence."""
 import copy
 import datetime as dt
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
+from fixtures import restore_v0_1_18_supplements
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from common import ROOT, Invalid, load, preserved_entry_release_exception, review_entry, sha, write_json
+from common import (
+    ROOT,
+    Invalid,
+    load,
+    preserved_entry_release_exception,
+    review_entry,
+    sha,
+    write_json,
+)
 from validate import release_gate
 
 
@@ -19,9 +29,11 @@ class PreservedEntryExceptionTests(unittest.TestCase):
         self.addCleanup(scratch.cleanup)
         self.root = Path(scratch.name)
         shutil.copytree(ROOT / "sources", self.root / "sources")
+        restore_v0_1_18_supplements(self.root)
         self.reference = load(self.root / "sources/policy.yaml")["preserved_entry_release_exception"]
         self.proof = load(self.root / self.reference["path"])
-        for relative in ("VERSION", self.proof["baseline_source"]["path"], self.proof["baseline_manifest"]["path"]):
+        (self.root / "VERSION").write_text("0.1.18\n")
+        for relative in (self.proof["baseline_source"]["path"], self.proof["baseline_manifest"]["path"]):
             target = self.root / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / relative, target)
@@ -98,12 +110,13 @@ class PreservedEntryExceptionTests(unittest.TestCase):
 
     def test_publication_rejects_a_different_artifact_batch(self):
         review = load(self.root / "sources/release-review.json")
+        review.update(project_version=self.proof["project_version"], artifacts=dict(self.proof["artifacts"]))
         review["artifacts"]["anthropic.srs"] = "0" * 64
         write_json(self.root / "sources/release-review.json", review)
         manifest = {"build_mode": "release", "project_version": self.proof["project_version"], "artifacts": [{"path": k, "sha256": v} for k, v in review["artifacts"].items()], "inputs": {}, "validated_consumers": [], "integration_evidence": [], "deployment_status": "pending"}
-        with patch("validate.canonical"), patch("validate.today", return_value=self.day):
-            with self.assertRaisesRegex(Invalid, "exact artifact batch"):
-                release_gate(self.root, manifest)
+        with patch("validate.canonical"), patch("validate.today", return_value=self.day), \
+                self.assertRaisesRegex(Invalid, "exact artifact batch"):
+            release_gate(self.root, manifest)
 
 
 if __name__ == "__main__":

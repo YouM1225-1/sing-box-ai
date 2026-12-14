@@ -4,55 +4,55 @@ archives:
   kind: official
   path: sources/official/openai-network.json
   url: https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps
-  sha256: 0ca1924c711184b40ecf6f1786c9f61be6590ea231441ae1899737ad72290ed1
-  retrieved_at: '2026-10-19T05:48:41.729639+00:00'
+  sha256: c458fa64ec1f01918079a6dbd478f7281ffa85e95d0240da0478a9ca564c0c78
+  retrieved_at: '2026-12-14T08:26:45.347895+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-10-19T05:50:04.956059+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: openai-network-source
 - id: openai-login
   kind: official
   path: sources/official/openai-login.json
   url: https://help.openai.com/en/articles/7426629-why-cant-i-log-in-to-chatgpt
-  sha256: 78e7417105d6aa04f5aa94d93c6de2fcc7b93ff9138275436c56700508333c33
-  retrieved_at: '2026-09-27T14:42:15.034785+00:00'
+  sha256: 6edc9fd416995f3f5c54d9a6ff9364b89dfdb0d744f7cc7409567fe4036157ae
+  retrieved_at: '2026-12-14T08:28:08.140693+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-09-27T18:20:21+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: openai-login-source
 - id: openai-voice
   kind: official
   path: sources/official/openai-voice.json
   url: https://openai.com/chatgpt-voice.json
-  sha256: 3f67f9fb982324646055278e6d1b15dfb9412c61f45594203bcb56de92f511ca
-  retrieved_at: '2026-11-11T09:37:16.788850+00:00'
+  sha256: 79b8a35022467767987670ba37e8a10e108a893b880c87eaea81e5345bd3c1e5
+  retrieved_at: '2026-12-14T08:26:45.443019+00:00'
   method: reviewed-structured-facts
   raw_reference: voice-raw
-  last_reviewed_at: '2026-11-11T09:37:16.788850+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
 - id: claude-desktop
   kind: official
   path: sources/official/claude-desktop.json
   url: https://code.claude.com/docs/en/desktop#network-access-requirements
-  sha256: 38eefb4841242513b9118815d0f7bd385f22eb2b580b7a74f6082abe8af488a3
-  retrieved_at: '2026-09-27T14:42:15.034785+00:00'
+  sha256: 3666ca4772a6d94ed8157926681af826d0b8efe798f5101e16c20cc897084683
+  retrieved_at: '2026-12-14T08:26:44.925898+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-09-27T18:16:24.724569+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: claude-desktop-source
 - id: claude-code
   kind: official
   path: sources/official/claude-code.json
   url: https://code.claude.com/docs/en/network-config
-  sha256: a3576c339ac151a72c3f12c394857a6a06b11693ae6447b317a098d8452f5ca4
-  retrieved_at: '2026-09-27T14:42:15.034785+00:00'
+  sha256: 2b6abdf0dec0ee60664121c63f60d04713c440fa17b14279934733abeecd5536
+  retrieved_at: '2026-12-14T08:26:44.866508+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-09-27T18:16:24.685919+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: claude-code-source
 - id: anthropic-ip
   kind: official
   path: sources/official/anthropic-ip.json
   url: https://platform.claude.com/docs/en/api/ip-addresses
-  sha256: 81b98e13f72ccad6deaa850776b33cf66439fa1a497910d84b10b09ca588b520
-  retrieved_at: '2026-11-11T09:37:16.788850+00:00'
+  sha256: 69b53c235d286b0440f5765beffcf1042d0aa25e877a93c2c2008bc4c3d21362
+  retrieved_at: '2026-12-14T08:26:44.932531+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-11-11T09:37:16.788850+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: anthropic-ip-source
 - id: dlc-openai
   kind: dlc
@@ -125,70 +125,71 @@ archives:
   path: sources/upstream/public_suffix_list.dat
   url: https://publicsuffix.org/list/public_suffix_list.dat
   commit: null
-  sha256: 257b298daca42f6d8ec964e238c2a55518e14f09d3117917ec8acee6f188503e
-  retrieved_at: '2026-09-27T14:42:15.034785+00:00'
+  sha256: be3c5efd9195a1085de3e1520363d0bce8908752a69790d561fd90a7833f78c6
+  retrieved_at: '2026-12-14T08:26:45.373547+00:00'
   method: https
 - id: voice-raw
   kind: voice-json
   path: sources/official/chatgpt-voice.json
   url: https://openai.com/chatgpt-voice.json
-  sha256: 976aafdf60891ddf24379d447dc98832c42ea88d46561024f42b0b8294b94da7
-  retrieved_at: '2026-11-11T09:37:16.788850+00:00'
-  observed_on: '2026-11-11'
-  archived_at: '2026-11-11T09:37:16.788850+00:00'
-  method: HTTPS original response; 423 unique IPv4 /32 prefixes verified
-  last_verified_at: '2026-11-11T09:37:16.788850+00:00'
+  sha256: dc02a63459b8ecec042ce70e90a2470424103901cdae97b73cd2ec35e55dddcf
+  retrieved_at: '2026-12-14T08:26:45.443019+00:00'
+  observed_on: '2026-12-14'
+  archived_at: '2026-12-14T08:26:45.443019+00:00'
+  method: HTTPS original response, 859 unique IPv4 /32 prefixes verified
+  last_verified_at: '2026-12-14T08:28:07.608743+00:00'
   metadata_path: sources/official/chatgpt-voice.json.metadata.json
-  metadata_sha256: 454335c170ff19f381fa9dcc1279c94debb951f9141461f789ea4a831769cea2
+  metadata_sha256: 5fed5fb872c195590fa606cd2217c652516bfa0a598f9bbb2a4d58499a250967
 - id: openai-network-source
   kind: official-source-record
   path: sources/official/source-records/openai-network.json
   url: https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps
-  sha256: 2bbac7b0333c9719c91367c7b16c7efdb7a9cda12f132e167b7e6843757c0a91
-  retrieved_at: '2026-10-19T05:48:41.729639+00:00'
-  method: Full retrieved response reviewed; only functional endpoint facts and locators are redistributed.
-    Full response remains in local review cache.
+  sha256: 0d958c5f95258d24604ef3131e6d9d1cf217de0fdccebf3e908a7a621597c153
+  retrieved_at: '2026-12-14T08:26:45.347895+00:00'
+  method: Endpoint facts reviewed from the cited sections of the HTTPS response. Full page retained only in the
+    local review cache.
   format: functional-endpoint-facts-json
-  original_response_sha256: ddefebe5e3bed0d9caf064c1327ce491a7d835f190bfc5d66856593696fe168d
+  original_response_sha256: fbe1eaf5a238b29c94827b23b1a46b72834bcd293cb038d82e588582a91eeaf6
 - id: openai-login-source
   kind: official-source-record
   path: sources/official/source-records/openai-login.json
   url: https://help.openai.com/en/articles/7426629-why-cant-i-log-in-to-chatgpt
-  sha256: 84c9131a281143c959ff6bcbc768db1f9f57ec9c8b62bc4494f85d5faeeda168
-  retrieved_at: '2026-09-27T18:20:21+00:00'
-  method: Full retrieved response reviewed; only functional endpoint facts and locators are redistributed.
-    Full response remains in local review cache.
+  sha256: 85fe0372a27d30e77bc80edffd13ea4bb0945f49ef6fe9606239f553875cd033
+  retrieved_at: '2026-12-14T08:28:08.140693+00:00'
+  method: Endpoint facts reviewed from the cited sections of the HTTPS response. Full page retained only in the
+    local review cache.
   format: functional-endpoint-facts-json
-  original_response_sha256: f3044dcf33a8938083d8cacdafec886b4e7256f236598e1301bbd5c85162ee70
+  original_response_sha256: 85e82fa9e4d207382ddeed797a28bb4b4400f4688932101e3b6bd45322e1a88d
 - id: claude-desktop-source
   kind: official-source-record
   path: sources/official/source-records/claude-desktop.json
   url: https://code.claude.com/docs/en/desktop.md
-  sha256: abcc72d39c25a12bf679c86d7f19f5653b4a784ceabde6c0c4fce6121a291b39
-  retrieved_at: '2026-09-27T18:16:24.724569+00:00'
-  method: Full retrieved response reviewed; only functional endpoint facts and locators are redistributed.
-    Full response remains in local review cache.
+  sha256: ae85a75c402c8e7578e4ee37a7fde6272bac975c9dd6c2d99375d0edb673f8f9
+  retrieved_at: '2026-12-14T08:26:44.925898+00:00'
+  method: Endpoint facts reviewed from the cited sections of the HTTPS response. Full page retained only in the
+    local review cache.
   format: functional-endpoint-facts-json
-  original_response_sha256: e98e10f3623f790fafcbdbf9e360905fb15ba2e752cb744fea385034bdd43eb0
+  original_response_sha256: 81f074ad3921f67459db8c3aa19ee37324c3a2e04aa8c174d6552fc95e38bd2e
 - id: claude-code-source
   kind: official-source-record
   path: sources/official/source-records/claude-code.json
   url: https://code.claude.com/docs/en/network-config.md
-  sha256: 83e3a0735cc70e2ffe605a35de5ccdc363a4823dcbb87015100f24bfa1d05c0b
-  retrieved_at: '2026-09-27T18:16:24.685919+00:00'
-  method: Full retrieved response reviewed; only functional endpoint facts and locators are redistributed.
-    Full response remains in local review cache.
+  sha256: ed1cd07dbf54855b2d270708041d6689ecf6baa6751ac476689b34098ec2ee05
+  retrieved_at: '2026-12-14T08:26:44.866508+00:00'
+  method: Endpoint facts reviewed from the cited sections of the HTTPS response. Full page retained only in the
+    local review cache.
   format: functional-endpoint-facts-json
-  original_response_sha256: e5cc6eaacb03c08e11dbcc9b440cd19e8ea869858ddb0bbbf23df2799a172f64
+  original_response_sha256: 3a7a406a8698e40ecf18e8a5bbc4e26cd536e5c040a8bf1e8b330a48fb1b5e72
 - id: anthropic-ip-source
   kind: official-source-record
   path: sources/official/source-records/anthropic-ip.json
   url: https://platform.claude.com/docs/en/api/ip-addresses.md
-  sha256: 8479fd790cf675e4d479b660d5b88b1726d54375f3ef10954008b6d6c6464ce4
-  retrieved_at: '2026-11-11T09:37:16.788850+00:00'
-  method: Full retrieved response reviewed; only functional endpoint facts and locators are redistributed. Full response remains in local review cache.
+  sha256: eeb536781430aef600f2dd2971c071ad7126c2e3a6c4cea46100f7313f8d576f
+  retrieved_at: '2026-12-14T08:26:44.932531+00:00'
+  method: Endpoint facts reviewed from the cited sections of the HTTPS response. Full page retained only in the
+    local review cache.
   format: functional-endpoint-facts-json
-  original_response_sha256: 5e1e98b115594be6dda2b8070d8dfff0d5f47fdf47ffbfb299d91a018d72f98a
+  original_response_sha256: 7a4534f2adfb3e575024f28d3ed3ed6ee98a23c3307d331a2c253bded649d25c
 - id: geosite-license
   kind: license
   path: sources/upstream/geosite-LICENSE
@@ -250,82 +251,82 @@ archives:
 - id: codex-install
   kind: official
   path: sources/official/codex-install.json
-  url: https://raw.githubusercontent.com/openai/codex/44fe510ce3ee61c8ef623adcbf89b901c73ddd61/scripts/install/install.sh
-  sha256: 49d8fa276aed4c88516c7227157b321a8c15065e6ce9c05acb0360ebff864720
-  retrieved_at: '2026-09-28T12:27:54.166380+00:00'
+  url: https://raw.githubusercontent.com/openai/codex/8b7448bd1489ccff187abb4d59a35809f9fd020d/scripts/install/install.sh
+  sha256: 1bd57735f3e98633d6bf412781daa0042276daaf27cefa1463c5902bc419c261
+  retrieved_at: '2026-12-14T08:26:46.889532+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-09-28T12:30:31.927227+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: codex-install-source
-  commit: 44fe510ce3ee61c8ef623adcbf89b901c73ddd61
+  commit: 8b7448bd1489ccff187abb4d59a35809f9fd020d
 - id: codex-install-source
   kind: official-source-record
   path: sources/official/source-records/codex-install.json
-  url: https://raw.githubusercontent.com/openai/codex/44fe510ce3ee61c8ef623adcbf89b901c73ddd61/scripts/install/install.sh
-  sha256: d9cdbd686cc3a35e2a4eecfbb750a4b73851abdeab31291f307d8b64682ef9fa
-  retrieved_at: '2026-09-28T12:27:54.166380+00:00'
-  method: Reviewed fixed official source/distribution metadata; record endpoint locators and read-only
-    observations without executing downloaded code.
+  url: https://raw.githubusercontent.com/openai/codex/8b7448bd1489ccff187abb4d59a35809f9fd020d/scripts/install/install.sh
+  sha256: f409f233f496343b57dc47235732cdf5cfa98e4c4c146e8175388afa1ea2ea2c
+  retrieved_at: '2026-12-14T08:26:46.889532+00:00'
+  method: Reviewed fixed official source/distribution metadata; record endpoint locators and read-only observations
+    without executing downloaded code.
   format: functional-endpoint-facts-json
-  original_response_sha256: 150e3cf675682efeaac115aa3747add3f27887896d04ce6d0b56478d8b428bf6
-  commit: 44fe510ce3ee61c8ef623adcbf89b901c73ddd61
+  original_response_sha256: a1b306ce2341477eb7d1394055936020e2e1e2889ef02381b2265b57b37b991d
+  commit: 8b7448bd1489ccff187abb4d59a35809f9fd020d
 - id: codex-release
   kind: official
   path: sources/official/codex-release.json
-  url: https://api.github.com/repos/openai/codex/releases/tags/rust-v0.158.0
-  sha256: 6e94eb25a3c1a72a5ccdaa6bb2bb957bf3507c1d22185908850c521f34fc0810
-  retrieved_at: '2026-09-28T12:27:55.871065+00:00'
+  url: https://api.github.com/repos/openai/codex/releases/tags/rust-v0.177.4
+  sha256: 92c4ea48121a22748d460ac828aae59fce088e5c269cc38e1e68972bd15ed143
+  retrieved_at: '2026-12-14T08:28:07.359235+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-09-28T12:30:31.927227+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: codex-release-source
 - id: codex-release-source
   kind: official-source-record
   path: sources/official/source-records/codex-release.json
-  url: https://api.github.com/repos/openai/codex/releases/tags/rust-v0.158.0
-  sha256: 771caede85890faba96bc20e9a78e189c443fd51864e6c54c5e7b92cb7fad22d
-  retrieved_at: '2026-09-28T12:27:55.871065+00:00'
-  method: Reviewed fixed official source/distribution metadata; record endpoint locators and read-only
-    observations without executing downloaded code.
+  url: https://api.github.com/repos/openai/codex/releases/tags/rust-v0.177.4
+  sha256: 4fb367b272a7446ab5ddb1eb36b0441ca0b0f67d9cd772db614efcca76173361
+  retrieved_at: '2026-12-14T08:28:07.359235+00:00'
+  method: Reviewed fixed official source/distribution metadata; record endpoint locators and read-only observations
+    without executing downloaded code.
   format: functional-endpoint-facts-json
-  original_response_sha256: f78d7aa50ca8c189b84c874cc9c7b08b8d43e2dc54e5f47eecf491a41e816874
+  original_response_sha256: ce8c0a5081e7fc5488518470b1aa4bf7ca1f9c30cdd16b5cdce4bf10b63f9b15
 - id: codex-npm
   kind: official
   path: sources/official/codex-npm.json
-  url: https://registry.npmjs.org/@openai%2Fcodex/0.158.0
-  sha256: 3e7038f8c5eade33be2e80a4f0000aa36a27297d30095b277e4711aaf11bce9b
-  retrieved_at: '2026-09-28T12:27:58.371192+00:00'
+  url: https://registry.npmjs.org/@openai%2Fcodex/0.177.4
+  sha256: 32dd5b1b023c7b842454bb345809b14cfd765f5b26e96d3c41bbb1ba5bace4b6
+  retrieved_at: '2026-12-14T08:28:07.437016+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-09-28T12:30:31.927227+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: codex-npm-source
 - id: codex-npm-source
   kind: official-source-record
   path: sources/official/source-records/codex-npm.json
-  url: https://registry.npmjs.org/@openai%2Fcodex/0.158.0
-  sha256: 8c1c0a9600064f5295e3a6d9f3d9b5f45fdfd40eb2ca78cad52eb67a0f4fd119
-  retrieved_at: '2026-09-28T12:27:58.371192+00:00'
-  method: Reviewed fixed official source/distribution metadata; record endpoint locators and read-only
-    observations without executing downloaded code.
+  url: https://registry.npmjs.org/@openai%2Fcodex/0.177.4
+  sha256: 25f6c69b508921cee7687bd8a78e6be2b0ea43ae237757e4423b995639b4ed4a
+  retrieved_at: '2026-12-14T08:28:07.437016+00:00'
+  method: Reviewed fixed official source/distribution metadata; record endpoint locators and read-only observations
+    without executing downloaded code.
   format: functional-endpoint-facts-json
-  original_response_sha256: 9cb0b7f299f048420f3ecb9f8c5c095b52bb29faef599972c247963f251ec45c
+  original_response_sha256: 103edb07b90c2e5c06f97c26f786d5d34a9dd8164d44b1b5ae91f831df01b579
 - id: claude-support
   kind: official
   path: sources/official/claude-support.json
   url: https://support.claude.com/en/
-  sha256: 9b95b25d7192e7be877855109ad74cff06231e612fd360895c06d94f942c4b7e
-  retrieved_at: '2026-10-09T04:35:26.425156+00:00'
+  sha256: 3a8ee58a9506196b7f5b0830b9a04733e93557615fbfc9be4b1819410fe6b975
+  retrieved_at: '2026-12-14T08:26:44.809347+00:00'
   method: reviewed-first-party-support-resource-facts
-  last_reviewed_at: '2026-10-09T04:35:27.238604+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: claude-support-source
 - id: claude-support-source
   kind: official-source-record
   path: sources/official/source-records/claude-support.json
   url: https://support.claude.com/en/
-  sha256: cfc00081e19dd567c8b50b161ddc249eea70fcdeb03e5435be91f6a61eea91ff
-  retrieved_at: '2026-10-09T04:35:26.425156+00:00'
-  method: Inspected first-party Claude support HTML resource attributes and embedded
-    messenger configuration, then followed its widget loader. Only endpoint facts
-    and locators are redistributed; raw bodies remain in the local review cache.
+  sha256: d77edb6549e734cf9e5cb7806bfa44b8dd28948614f6882427cb6eb3e339a1ee
+  retrieved_at: '2026-12-14T08:26:44.809347+00:00'
+  method: Inspected first-party Claude support HTML resource attributes and embedded messenger configuration,
+    then followed its widget loader. Only endpoint facts and locators are redistributed; raw bodies remain in
+    the local review cache.
   format: functional-endpoint-facts-json
-  original_response_sha256: 3ea41d6879982111f8b48e5cb843798e65bc19f2c13d3bcbac12064820e249e2
+  original_response_sha256: 237bb90ea8787ebd30b413b10be094168d0131067cfea739e307e8bda2a8783c
 - id: as399358-rdap
   url: https://rdap.arin.net/registry/autnum/399358
   path: sources/network/as399358-rdap-2026-10-09.json
@@ -404,19 +405,19 @@ archives:
   kind: official
   path: sources/official/claude-identity.json
   url: https://support.claude.com/en/articles/14328960-identity-verification-on-claude
-  sha256: a035b606dfc9146db7e78b6ae32bf4fae200bfba77b36b5b88acb7f836471e1c
-  retrieved_at: '2026-10-30T04:05:20.637386+00:00'
+  sha256: f1d03bba53e312606d643ddb7fa7e23787d5c367157f55054a89ba7f26548aea
+  retrieved_at: '2026-12-14T08:26:45.022658+00:00'
   method: reviewed-structured-facts
-  last_reviewed_at: '2026-10-30T04:05:20.902298+00:00'
+  last_reviewed_at: '2026-12-14T08:30:08.526025+00:00'
   raw_reference: claude-identity-source
 - id: claude-identity-source
   kind: official-source-record
   path: sources/official/source-records/claude-identity.json
   url: https://support.claude.com/en/articles/14328960-identity-verification-on-claude
-  sha256: 59709347655f391859159905a1a1132ef32a35e516a073262b833646ba4ce6b6
-  retrieved_at: '2026-10-30T04:05:20.637386+00:00'
+  sha256: 2eab216034a401d8b82a8911566ffde8f12687953b1aefa9194171ae1dabd14f
+  retrieved_at: '2026-12-14T08:26:45.022658+00:00'
   method: official-html-response-fact-record
-  original_response_sha256: 40581aad75b80fcadf45e30374bf67ab90b5ee3665ad702388c5c87c2aac5d62
+  original_response_sha256: 5ebeaf1bd2c807fcecdea779286aa1acb61c34a4697a19db9bda01d1ea44c5ba
 - id: claude-screenshot-coverage-request
   kind: user-instruction
   path: sources/evidence/claude-screenshot-coverage-request-2026-11-08.json

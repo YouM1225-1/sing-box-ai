@@ -1,0 +1,786 @@
+{
+  "domain_mappings": [
+    {
+      "artifact": "openai",
+      "output": "api.github.com",
+      "type": "domain",
+      "value": "api.github.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "browser-intake-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-datadoghq.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "cdn.openaimerge.com",
+      "type": "domain",
+      "value": "cdn.openaimerge.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "cdn.workos.com",
+      "type": "domain",
+      "value": "cdn.workos.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "challenges.cloudflare.com",
+      "type": "domain",
+      "value": "challenges.cloudflare.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "forwarder.workos.com",
+      "type": "domain",
+      "value": "forwarder.workos.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "frontend-apps-multi-region.workos.com",
+      "type": "domain",
+      "value": "frontend-apps-multi-region.workos.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "github.com",
+      "type": "domain",
+      "value": "github.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "humb.apple.com",
+      "type": "domain",
+      "value": "humb.apple.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "images.workoscdn.com",
+      "type": "domain",
+      "value": "images.workoscdn.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "js.stripe.com",
+      "type": "domain",
+      "value": "js.stripe.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "o207216.ingest.sentry.io",
+      "type": "domain",
+      "value": "o207216.ingest.sentry.io"
+    },
+    {
+      "artifact": "openai",
+      "output": "o33249.ingest.sentry.io",
+      "type": "domain",
+      "value": "o33249.ingest.sentry.io"
+    },
+    {
+      "artifact": "openai",
+      "output": "openai.qualtrics.com",
+      "type": "domain",
+      "value": "openai.qualtrics.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "openaiapi-site.azureedge.net",
+      "type": "domain",
+      "value": "openaiapi-site.azureedge.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "openaiassets.blob.core.windows.net",
+      "type": "domain",
+      "value": "openaiassets.blob.core.windows.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
+      "type": "domain",
+      "value": "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "openaicom.imgix.net",
+      "type": "domain",
+      "value": "openaicom.imgix.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "openaicomproductionae4b.blob.core.windows.net",
+      "type": "domain",
+      "value": "openaicomproductionae4b.blob.core.windows.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "production-openaicom-storage.azureedge.net",
+      "type": "domain",
+      "value": "production-openaicom-storage.azureedge.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "registry.npmjs.org",
+      "type": "domain",
+      "value": "registry.npmjs.org"
+    },
+    {
+      "artifact": "openai",
+      "output": "release-assets.githubusercontent.com",
+      "type": "domain",
+      "value": "release-assets.githubusercontent.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "rum.browser-intake-datadoghq.com",
+      "type": "domain",
+      "value": "rum.browser-intake-datadoghq.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "setup.workos.com",
+      "type": "domain",
+      "value": "setup.workos.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "workos.imgix.net",
+      "type": "domain",
+      "value": "workos.imgix.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "ct.sendgrid.net",
+      "type": "domain_suffix",
+      "value": ".ct.sendgrid.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "intercom.io",
+      "type": "domain_suffix",
+      "value": ".intercom.io"
+    },
+    {
+      "artifact": "openai",
+      "output": "intercomcdn.com",
+      "type": "domain_suffix",
+      "value": ".intercomcdn.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "chat.com",
+      "type": "domain_suffix",
+      "value": "chat.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "chatgpt.com",
+      "type": "domain_suffix",
+      "value": "chatgpt.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "chatgpt.livekit.cloud",
+      "type": "domain_suffix",
+      "value": "chatgpt.livekit.cloud"
+    },
+    {
+      "artifact": "openai",
+      "output": "chatgpt.site",
+      "type": "domain_suffix",
+      "value": "chatgpt.site"
+    },
+    {
+      "artifact": "openai",
+      "output": "crixet.com",
+      "type": "domain_suffix",
+      "value": "crixet.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "host.livekit.cloud",
+      "type": "domain_suffix",
+      "value": "host.livekit.cloud"
+    },
+    {
+      "artifact": "openai",
+      "output": "oaistatic.com",
+      "type": "domain_suffix",
+      "value": "oaistatic.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "oaistatsig.com",
+      "type": "domain_suffix",
+      "value": "oaistatsig.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "oaiusercontent.com",
+      "type": "domain_suffix",
+      "value": "oaiusercontent.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "openai.com",
+      "type": "domain_suffix",
+      "value": "openai.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "openai.com.cdn.cloudflare.net",
+      "type": "domain_suffix",
+      "value": "openai.com.cdn.cloudflare.net"
+    },
+    {
+      "artifact": "openai",
+      "output": "poteto.com",
+      "type": "domain_suffix",
+      "value": "poteto.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "sora.com",
+      "type": "domain_suffix",
+      "value": "sora.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "turn.livekit.cloud",
+      "type": "domain_suffix",
+      "value": "turn.livekit.cloud"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "api.ipify.org",
+      "type": "domain",
+      "value": "api.ipify.org"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "api.revenuecat.com",
+      "type": "domain",
+      "value": "api.revenuecat.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "api.stripe.com",
+      "type": "domain",
+      "value": "api.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "billing.stripe.com",
+      "type": "domain",
+      "value": "billing.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-ap1-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-ap1-datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-ap2-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-ap2-datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-datadoghq.eu",
+      "type": "domain",
+      "value": "browser-intake-datadoghq.eu"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-ddog-gov.com",
+      "type": "domain",
+      "value": "browser-intake-ddog-gov.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-us3-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-us3-datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-us5-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-us5-datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "cdn.jsdelivr.net",
+      "type": "domain",
+      "value": "cdn.jsdelivr.net"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "cdn.plot.ly",
+      "type": "domain",
+      "value": "cdn.plot.ly"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "cdn.tailwindcss.com",
+      "type": "domain",
+      "value": "cdn.tailwindcss.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "cdn.usefathom.com",
+      "type": "domain",
+      "value": "cdn.usefathom.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "cdnjs.cloudflare.com",
+      "type": "domain",
+      "value": "cdnjs.cloudflare.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "challenges.cloudflare.com",
+      "type": "domain",
+      "value": "challenges.cloudflare.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "checkout.stripe.com",
+      "type": "domain",
+      "value": "checkout.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "code.jquery.com",
+      "type": "domain",
+      "value": "code.jquery.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "downloads.intercomcdn.com",
+      "type": "domain",
+      "value": "downloads.intercomcdn.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "fcmtoken.googleapis.com",
+      "type": "domain",
+      "value": "fcmtoken.googleapis.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "fonts.googleapis.com",
+      "type": "domain",
+      "value": "fonts.googleapis.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "fonts.gstatic.com",
+      "type": "domain",
+      "value": "fonts.gstatic.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "formulae.brew.sh",
+      "type": "domain",
+      "value": "formulae.brew.sh"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "github.com",
+      "type": "domain",
+      "value": "github.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "http-intake.logs.us5.datadoghq.com",
+      "type": "domain",
+      "value": "http-intake.logs.us5.datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "ipify.org",
+      "type": "domain",
+      "value": "ipify.org"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "js.intercomcdn.com",
+      "type": "domain",
+      "value": "js.intercomcdn.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "js.stripe.com",
+      "type": "domain",
+      "value": "js.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "lupk8zyo.messenger.intercom-chat.com",
+      "type": "domain",
+      "value": "lupk8zyo.messenger.intercom-chat.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "m.stripe.com",
+      "type": "domain",
+      "value": "m.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "r.stripe.com",
+      "type": "domain",
+      "value": "r.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "raw.githubusercontent.com",
+      "type": "domain",
+      "value": "raw.githubusercontent.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "registry.npmjs.org",
+      "type": "domain",
+      "value": "registry.npmjs.org"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "servd-anthropic-website.b-cdn.net",
+      "type": "domain",
+      "value": "servd-anthropic-website.b-cdn.net"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "static.intercomassets.com",
+      "type": "domain",
+      "value": "static.intercomassets.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "storage.googleapis.com",
+      "type": "domain",
+      "value": "storage.googleapis.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "unpkg.com",
+      "type": "domain",
+      "value": "unpkg.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "widget.intercom.io",
+      "type": "domain",
+      "value": "widget.intercom.io"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "ant.dev",
+      "type": "domain_suffix",
+      "value": "ant.dev"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "anthropic-com.ghost.io",
+      "type": "domain_suffix",
+      "value": "anthropic-com.ghost.io"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "anthropic.auth0.com",
+      "type": "domain_suffix",
+      "value": "anthropic.auth0.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "anthropic.com",
+      "type": "domain_suffix",
+      "value": "anthropic.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "anthropic.com.cdn.cloudflare.net",
+      "type": "domain_suffix",
+      "value": "anthropic.com.cdn.cloudflare.net"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "antspace.dev",
+      "type": "domain_suffix",
+      "value": "antspace.dev"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "challenges.cloudflare.com",
+      "type": "domain_suffix",
+      "value": "challenges.cloudflare.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "clau.de",
+      "type": "domain_suffix",
+      "value": "clau.de"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.ai",
+      "type": "domain_suffix",
+      "value": "claude.ai"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.app",
+      "type": "domain_suffix",
+      "value": "claude.app"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.com",
+      "type": "domain_suffix",
+      "value": "claude.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.dev",
+      "type": "domain_suffix",
+      "value": "claude.dev"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claudemcpclient.com",
+      "type": "domain_suffix",
+      "value": "claudemcpclient.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claudemcpcontent.com",
+      "type": "domain_suffix",
+      "value": "claudemcpcontent.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claudeusercontent.com",
+      "type": "domain_suffix",
+      "value": "claudeusercontent.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "datadoghq.com",
+      "type": "domain_suffix",
+      "value": "datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "featuregates.org",
+      "type": "domain_suffix",
+      "value": "featuregates.org"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "growthbook.io",
+      "type": "domain_suffix",
+      "value": "growthbook.io"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "hcaptcha.com",
+      "type": "domain_suffix",
+      "value": "hcaptcha.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "intercom-messenger.com",
+      "type": "domain_suffix",
+      "value": "intercom-messenger.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "intercom.io",
+      "type": "domain_suffix",
+      "value": "intercom.io"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "intercomassets.com",
+      "type": "domain_suffix",
+      "value": "intercomassets.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "intercomcdn.com",
+      "type": "domain_suffix",
+      "value": "intercomcdn.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "ip.sb",
+      "type": "domain_suffix",
+      "value": "ip.sb"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "prodregistryv2.org",
+      "type": "domain_suffix",
+      "value": "prodregistryv2.org"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "segment.io",
+      "type": "domain_suffix",
+      "value": "segment.io"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "sentry.io",
+      "type": "domain_suffix",
+      "value": "sentry.io"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "servd-anthropic-website.b-cdn.net",
+      "type": "domain_suffix",
+      "value": "servd-anthropic-website.b-cdn.net"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "sift.com",
+      "type": "domain_suffix",
+      "value": "sift.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "siftscience.com",
+      "type": "domain_suffix",
+      "value": "siftscience.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "statsig.com",
+      "type": "domain_suffix",
+      "value": "statsig.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "statsigapi.net",
+      "type": "domain_suffix",
+      "value": "statsigapi.net"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "stripe.com",
+      "type": "domain_suffix",
+      "value": "stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "stripe.network",
+      "type": "domain_suffix",
+      "value": "stripe.network"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "stripecdn.com",
+      "type": "domain_suffix",
+      "value": "stripecdn.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "usefathom.com",
+      "type": "domain_suffix",
+      "value": "usefathom.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "withpersona.com",
+      "type": "domain_suffix",
+      "value": "withpersona.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "yoti.com",
+      "type": "domain_suffix",
+      "value": "yoti.com"
+    }
+  ],
+  "domain_source": "Selected destination provenance verified against the canonical JSON",
+  "excluded_source_artifact": "anthropic-ip.srs",
+  "export_version": 2,
+  "files": {
+    "domains.txt": {
+      "bytes": 2148,
+      "entries": 110,
+      "sha256": "a2ed2ea1e839fd270745faa29430157557412bd4413ea22cb9d6ba7430282906"
+    },
+    "ipv4.txt": {
+      "bytes": 12072,
+      "entries": 863,
+      "sha256": "3ed54b20a809ed991f60e575d38836b4d470ddd0ef8cc1107e5b0fd9d639f42a"
+    },
+    "ipv6.txt": {
+      "bytes": 15,
+      "entries": 1,
+      "sha256": "30fb24797195deba2ef30c0c4b4b93792947c9323570926a796f2e9a06e1dc1e"
+    }
+  },
+  "limitations": [
+    "域名文本不能保留 exact、suffix、regex、keyword 的完整匹配语义。",
+    "suffix 前导点去除；可能扩大 apex 范围；regex/keyword 明列为未导出。",
+    "保留目的规则的共享依赖与宽网段；不是纯官方最窄 IP 集合。",
+    "静态导入需要手动同步；外部列表是否自动更新须在目标环境验证。",
+    "生成、发布或控制器接受不代表实际阻断、DNS、IPv6、防绕过或重启验收。",
+    "精确域名导入后可能连同子域一起生效。"
+  ],
+  "omitted": [
+    {
+      "artifact": "openai",
+      "type": "domain_regex",
+      "value": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+    },
+    {
+      "artifact": "anthropic",
+      "type": "domain_keyword",
+      "value": "anthropic"
+    },
+    {
+      "artifact": "anthropic",
+      "type": "domain_keyword",
+      "value": "browser-intake"
+    },
+    {
+      "artifact": "anthropic",
+      "type": "domain_keyword",
+      "value": "claude"
+    },
+    {
+      "artifact": "anthropic",
+      "type": "domain_keyword",
+      "value": "datadog"
+    },
+    {
+      "artifact": "anthropic",
+      "type": "domain_keyword",
+      "value": "sentry"
+    },
+    {
+      "artifact": "anthropic",
+      "type": "domain_keyword",
+      "value": "sift"
+    }
+  ],
+  "schema": 1,
+  "source_artifacts": {
+    "anthropic.json": "6fad5424548c5e57ee6a14caf206c971328cfb3c377293d91cfa839e522df6b2",
+    "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+    "openai.json": "37a6994cbfe54d902ed1c80c568eda97512ecc958032d42a869116ff5f9a7dca",
+    "openai.srs": "b91453da63896f107a7a8f88f3f3ae24fedf04a0383013c5270be24854ddc704"
+  },
+  "source_build_mode": "candidate",
+  "source_project_version": "0.1.19"
+}

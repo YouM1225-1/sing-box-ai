@@ -1,10 +1,11 @@
 """The screenshot supplement adds only the two hosts and destination /16."""
 import copy
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
+
 from fixtures import restore_official_ips_v011
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))

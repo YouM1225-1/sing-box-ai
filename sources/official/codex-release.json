@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "id": "codex-release",
-  "url": "https://api.github.com/repos/openai/codex/releases/tags/rust-v0.158.0",
-  "retrieved_at": "2026-09-28T12:27:55.871065+00:00",
+  "url": "https://api.github.com/repos/openai/codex/releases/tags/rust-v0.177.4",
+  "retrieved_at": "2026-12-14T08:28:07.359235+00:00",
   "method": "Reviewed Codex installation endpoint facts; feature-required is this project policy for the explicitly enabled codex-install feature.",
   "page_updated": null,
   "raw_reference": "codex-release-source",
-  "raw_sha256": "771caede85890faba96bc20e9a78e189c443fd51864e6c54c5e7b92cb7fad22d",
+  "raw_sha256": "4fb367b272a7446ab5ddb1eb36b0441ca0b0f67d9cd772db614efcca76173361",
   "locators": [
-    "GitHub REST release 397962047: $.assets[?(@.id==594554175)].browser_download_url; source-record $.observations.release_asset.chain[0:2]"
+    "Release 479869332, asset 871935655, $.observations.release_asset.chain"
   ],
-  "last_reviewed_at": "2026-09-28T12:30:31.927227+00:00",
+  "last_reviewed_at": "2026-12-14T08:30:08.526025+00:00",
   "page_updated_absolute": null,
-  "original_response_sha256": "f78d7aa50ca8c189b84c874cc9c7b08b8d43e2dc54e5f47eecf491a41e816874",
+  "original_response_sha256": "ce8c0a5081e7fc5488518470b1aa4bf7ca1f9c30cdd16b5cdce4bf10b63f9b15",
   "scope": "Codex documented npm and GitHub installation/fallback distribution paths; not ChatGPT login requirements",
   "facts": [
     {

@@ -1,11 +1,11 @@
 """UniFi 派生输出的方向、语义损失和同步边界。"""
 import copy
 import json
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from common import ROOT, Invalid, load, sha, write_json
@@ -17,7 +17,7 @@ class UniFiExports(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.batch = Path(self.temp.name) / "batch"
-        version = (ROOT / "VERSION").read_text().strip()
+        version = "0.1.18"
         shutil.copytree(ROOT / "artifacts" / ("v" + version), self.batch)
         self.manifest = load(self.batch / "manifest.json")
 
@@ -29,7 +29,25 @@ class UniFiExports(unittest.TestCase):
         next(a for a in self.manifest["artifacts"] if a["path"] == "anthropic.srs")["source_sha256"] = sha(path)
 
     def test_current_exports_follow_source_release(self):
-        check_current()
+        # The approved version may still be in a staging directory before publication.
+        root = Path(self.temp.name)
+        (root / "artifacts").mkdir()
+        shutil.copytree(self.batch, root / "artifacts/v0.1.18")
+        (root / "VERSION").write_text("0.1.18\n")
+        (root / "sources/evidence").mkdir(parents=True)
+        for key in ("operator_authorization", "semantic_diff_review"):
+            path = self.manifest["publication_approval"][key]["path"]
+            shutil.copyfile(ROOT / path, root / path)
+        review = {**self.manifest["publication_approval"], "status": "approved"}
+        write_json(root / "sources/release-review.json", review)
+        shutil.copytree(self.batch / "unifi", root / "dist/unifi")
+        for item in self.batch.glob("*.srs"):
+            shutil.copyfile(item, root / "dist" / item.name)
+        check_current(root)
+        for directory in (root / "dist", root / "artifacts/v0.1.18"):
+            (directory / "anthropic-ip.srs").write_bytes(b"forged")
+        with self.assertRaisesRegex(Invalid, "approved bytes"):
+            check_current(root)
 
     def test_destination_ranges_and_broad_destinations_preserved(self):
         data = render(self.batch, self.manifest)
@@ -63,7 +81,7 @@ class UniFiExports(unittest.TestCase):
 
     def test_non_domain_and_empty_labels_are_rejected(self):
         for bad in ("https://example.com", "*.example.com", "a..example.com", "-a.example.com", "example.com."):
-            self.change_rule(lambda r: r.update(domain=[bad]))
+            self.change_rule(lambda r, bad=bad: r.update(domain=[bad]))
             with self.assertRaisesRegex(Invalid, "Invalid UniFi"):
                 render(self.batch, self.manifest)
 

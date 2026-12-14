@@ -1,16 +1,16 @@
 """The requested Stripe and RevenueCat hosts retain exact destination scope."""
 import copy
-from pathlib import Path
-import sys
 import shutil
+import sys
 import tempfile
 import unittest
+from pathlib import Path
+
 from fixtures import restore_official_ips_v011
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from common import ROOT, canonical, load, semantic_key, source_document
 from validate import reference_match
-
 
 HOSTS = ("js.stripe.com", "api.stripe.com", "checkout.stripe.com",
          "billing.stripe.com", "m.stripe.com", "api.revenuecat.com")

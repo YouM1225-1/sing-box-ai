@@ -19,12 +19,18 @@ enabled_optional:
 - fonts.gstatic.com
 - http-intake.logs.us5.datadoghq.com
 - browser-intake-us5-datadoghq.com
-- api-iam.intercom.io
+- lupk8zyo.messenger.intercom-chat.com
 - widget.intercom.io
 - js.intercomcdn.com
 - downloads.intercomcdn.com
 - static.intercomassets.com
-review_as_of: '2026-11-22'
+review_as_of: '2026-12-14'
+baseline_private_suffixes:
+  openai: [chatgpt.site]
+  anthropic: [claudeusercontent.com]
+baseline_regex:
+  openai:
+  - '^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$'
 approved_regex:
   ^[^.]+-review\.googlesource\.com$:
     reason: 'Optional Gerrit host: one label ending in -review; does not match other

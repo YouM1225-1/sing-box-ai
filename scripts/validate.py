@@ -1,22 +1,47 @@
 """Verify canonical, parsed SRS semantics, native matches and reproducibility."""
 import argparse
-import datetime as dt
 import hashlib
 import ipaddress
 import json
 import os
-from pathlib import Path
 import re
 import shutil
 import subprocess
 import tempfile
+from pathlib import Path
 
-from common import ARTIFACTS, OLD_IPS, ROOT, archives, canonical, compiler, date, input_files, load, local_path, need, preserved_entry_release_exception, run, semantic_key, sha, source_document, today, unchanged_release_exception, write_json
+from common import (
+    ARTIFACTS,
+    OLD_IPS,
+    ROOT,
+    archives,
+    canonical,
+    compiler,
+    date,
+    input_files,
+    load,
+    local_path,
+    need,
+    network_for,
+    output_path,
+    preserved_entry_release_exception,
+    run,
+    semantic_key,
+    sha,
+    source_document,
+    today,
+    unchanged_release_exception,
+    write_json,
+    write_text_atomic,
+)
+from export_unifi import EXPORT_VERSION, check_exports
 
 
 def reference_match(rows, domain="", source="", destination=""):
     """Small independent oracle for the allowed fields; not an SRS reader."""
     domain = domain.lower()
+    addresses = {"source_ip_cidr": source and ipaddress.ip_address(source),
+                 "ip_cidr": destination and ipaddress.ip_address(destination)}
     for r in rows:
         typ, value = r["type"], r["value"]
         if typ == "domain" and domain == value:
@@ -27,9 +52,9 @@ def reference_match(rows, domain="", source="", destination=""):
             return True
         if typ == "domain_regex" and domain and re.search(value, domain):
             return True
-        if typ in {"ip_cidr", "source_ip_cidr"}:
-            addr = source if typ == "source_ip_cidr" else destination
-            if addr and ipaddress.ip_address(addr) in ipaddress.ip_network(value):
+        if typ in addresses:
+            addr = addresses[typ]
+            if addr and addr in network_for(value):
                 return True
     return False
 
@@ -37,7 +62,7 @@ def reference_match(rows, domain="", source="", destination=""):
 def cases_for(selected):
     cases = []
     for artifact, rows in selected.items():
-        def add(label, domain="", source="", destination="", fqdn="", expected=None):
+        def add(label, domain="", source="", destination="", fqdn="", expected=None, *, rows=rows, artifact=artifact):
             want = reference_match(rows, domain or fqdn, source, destination) if expected is None else expected
             for ext in ("json", "srs"):
                 cases.append({"Name": artifact + ":" + label, "File": artifact + "." + ext, "Domain": domain, "Source": source, "Destination": destination, "FQDN": fqdn, "Want": want})
@@ -56,7 +81,7 @@ def cases_for(selected):
                 add("keyword-fqdn:" + value, fqdn="before" + value + "after.example.org")
             if typ in {"ip_cidr", "source_ip_cidr"}:
                 net = ipaddress.ip_network(value)
-                for ip in (str(net.network_address), str(net.broadcast_address)):
+                for ip in dict.fromkeys((str(net.network_address), str(net.broadcast_address))):
                     add(value + ":src:" + ip, source=ip)
                     add(value + ":dst:" + ip, destination=ip)
         for host in ("chatgpt-async-webps-prod-eastus-1.webpubsub.azure.com", "chatgpt-async-webps-prod-a.b-12.webpubsub.azure.com", "chatgpt-async-webps-prod-eastus-x.webpubsub.azure.com", "chatgpt-async-webps-prod-eastus-1.webpubsub.azure.com.evil.test"):
@@ -111,6 +136,16 @@ def cases_for(selected):
         if artifact == "anthropic-ip":
             add("source-only", source="160.79.106.1", expected=True)
             add("source-not-destination", destination="160.79.106.1", expected=False)
+        if artifact in ARTIFACTS:
+            for host in ("cdn.plot.ly", "lupk8zyo.messenger.intercom-chat.com"):
+                add("shared-exact:" + host, domain=host)
+                for near in ("probe." + host, host + ".invalid", host.split(".", 1)[1]):
+                    add("shared-boundary:" + near, domain=near, expected=False)
+            for ip in ("153.61.207.255", "153.61.208.0", "153.61.223.255", "153.61.224.0", "153.61.227.255", "153.61.228.0"):
+                add("both:endpoints:" + ip, source=ip, destination=ip)
+            add("domain-or-ip", domain="unrelated.example.org", destination="160.79.104.1", expected=artifact == "anthropic")
+            add("domain-with-other-ip", domain="chatgpt.com", destination="192.0.2.1", expected=artifact == "openai")
+            add("source-with-other-ip", source="160.79.104.1", destination="192.0.2.1", expected=artifact == "anthropic-ip")
     return cases
 
 
@@ -143,6 +178,9 @@ def release_gate(root, manifest):
     artifact_hashes = {a["path"]: a["sha256"] for a in manifest["artifacts"]}
     need(len(manifest["artifacts"]) == 3 and set(artifact_hashes) == {name + ".srs" for name in ARTIFACTS}, "Publication requires all three artifacts")
     need(review.get("artifacts") == artifact_hashes, "Review is for a different artifact batch")
+    if manifest.get("unifi_export_version") == EXPORT_VERSION:
+        need(review.get("unifi_export_sha256") == manifest.get("unifi_export_sha256") and
+             re.fullmatch(r"[0-9a-f]{64}", review.get("unifi_export_sha256") or ""), "UniFi release approval mismatch")
     exception = unchanged_release_exception(root, today())
     if exception:
         need(all(artifact_hashes.get(name) == digest for name, digest in exception["proof"]["artifacts"].items()), "Release exception requires unchanged artifact bytes")
@@ -179,8 +217,9 @@ def release_gate(root, manifest):
         need(path.is_file() and sha(path) == reference["sha256"], "Semantic evidence hash mismatch")
         bindings[reference["path"]] = reference["sha256"]
     need(manifest.get("source_commit") and re.fullmatch(r"[0-9a-f]{40}", manifest["source_commit"]), "Release must identify a source commit")
+    need(manifest["inputs"] == input_files(root), "Release input set differs from working tree")
     for relative, expected_hash in bindings.items():
-        committed = subprocess.run(["git", "show", f"{manifest['source_commit']}:{relative}"], cwd=root, capture_output=True)
+        committed = subprocess.run(["git", "show", f"{manifest['source_commit']}:{relative}"], cwd=root, capture_output=True, check=False)
         need(committed.returncode == 0 and hashlib.sha256(committed.stdout).hexdigest() == expected_hash, f"Input is not bound to the recorded source commit: {relative}")
     approval = {"scope": "artifact-publication", "level": "artifact-only", "project_version": version, "artifacts": artifact_hashes, "authorized_on": authorization["authorized_on"], "operator_authorization": review["operator_authorization"], "semantic_diff_review": review["semantic_diff_review"], "deployment_status": "pending"}
     if exception:
@@ -215,13 +254,18 @@ def consumer_integration_gate(root, manifest, review):
 
 
 def validate(directory, go="go", for_release=False, root=ROOT):
-    directory = Path(directory).resolve()
+    directory = output_path(directory, root)
     manifest = load(directory / "manifest.json")
     need(isinstance(manifest, dict) and manifest.get("schema") == 2, "Empty/unknown manifest")
     need(manifest.get("build_mode") in {"candidate", "release"}, "Unknown manifest build_mode")
     need(manifest.get("validated_consumers") == [] and manifest.get("integration_evidence") == [] and manifest.get("deployment_status") == "pending", "Artifact batches cannot claim runtime integration or deployment approval")
     if manifest["build_mode"] == "candidate":
+        need(not for_release, "Candidate batches cannot be released")
         need(manifest.get("publication_approval") is None, "Candidate batches cannot claim publication approval")
+    need(manifest.get("unifi_export_version") == EXPORT_VERSION, "Obsolete UniFi export version; regenerate batch")
+    need(date(manifest["review_as_of"]) <= today(), "Future review date")
+    for filename in ("cases.json", "matches.jsonl"):
+        local_path(directory, filename)
     need(manifest.get("inputs") == input_files(root), "Inputs changed since generation; rebuild the batch")
     selected, policy, normalization = canonical(root, manifest["build_mode"], date(manifest["review_as_of"]))
     need(manifest.get("features") == sorted(policy["features"]) and manifest.get("enabled_optional") == sorted(policy["enabled_optional"]), "Manifest feature policy mismatch")
@@ -245,7 +289,7 @@ def validate(directory, go="go", for_release=False, root=ROOT):
         for artifact in artifacts:
             name = Path(artifact["path"]).stem
             need(artifact.get("source_path") == name + ".json", "Unexpected source filename")
-            target, source = directory / artifact["path"], directory / artifact["source_path"]
+            target, source = local_path(directory, artifact["path"]), local_path(directory, artifact["source_path"])
             need(target.is_file() and source.is_file(), "Artifact missing")
             need(sha(target) == artifact.get("sha256") and sha(source) == artifact.get("source_sha256"), "Artifact hash mismatch")
             need(target.stat().st_size == artifact.get("bytes") and target.read_bytes()[:4] == b"SRS\x02" and artifact.get("binary_version") == 2, "Invalid SRS header/version/size")
@@ -259,9 +303,9 @@ def validate(directory, go="go", for_release=False, root=ROOT):
             recreate = temp / (name + ".json")
             rebuilt = temp / (name + ".srs")
             write_json(recreate, expected)
+            need(recreate.read_bytes() == source.read_bytes(), "Noncanonical source JSON bytes")
             run([binary, "rule-set", "compile", "--output", rebuilt, recreate])
             need(rebuilt.read_bytes() == target.read_bytes(), "Clean rebuild differs")
-        from export_unifi import check_exports
         check_exports(directory, manifest, directory / "unifi")
         need(manifest.get("unifi_export_sha256") == sha(directory / "unifi/manifest.json"), "UniFi manifest digest mismatch")
         cases = cases_for(selected)
@@ -283,19 +327,26 @@ def validate(directory, go="go", for_release=False, root=ROOT):
         native, harness_info = harness(root, temp, go)
         result = run([native, temp / "cases.json"])
         lines = [json.loads(s) for s in result.stdout.splitlines()]
-        need(len(lines) == len(cases) and all(r.get("pass") is True for r in lines), "Native match results incomplete/failed")
+        need(len(lines) == len(cases) and all(
+            r.get("pass") is True and r.get("name") == case["Name"] and r.get("file") == case["File"]
+            and r.get("expected") is case["Want"] and r.get("actual") is case["Want"]
+            for r, case in zip(lines, cases)), "Native match results incomplete/failed")
         # Load three local SRS through the actual runtime constructor, without listeners.
         config = {"outbounds": [{"type": "direct", "tag": "direct"}], "route": {"rule_set": [{"type": "local", "tag": a, "format": "binary", "path": str(directory / (a + ".srs"))} for a in ARTIFACTS], "rules": [{"rule_set": a, "outbound": "direct"} for a in ARTIFACTS]}}
         write_json(temp / "check.json", config)
         run([binary, "check", "-c", temp / "check.json"])
-        (directory / "matches.jsonl").write_text(result.stdout)
+        if for_release:
+            approval = release_gate(root, manifest)
+            need(manifest.get("publication_approval") in (None, approval), "Manifest publication approval mismatch")
+            manifest["publication_approval"] = approval
+        need(input_files(root) == manifest["inputs"], "Inputs changed during validation")
+        for artifact in artifacts:
+            need(sha(directory / artifact["path"]) == artifact["sha256"] and
+                 sha(directory / artifact["source_path"]) == artifact["source_sha256"], "Artifact changed during validation")
+        write_text_atomic(directory / "matches.jsonl", result.stdout)
         write_json(directory / "cases.json", cases)
-        manifest["validation"] = {"level": "local-source-binary-and-isolated-check", "cases": len(cases), "failures": 0, "clean_rebuild_equal": True, "baseline_complete": True, "upstream_crosscheck": "Native SRS baseline and DLC provenance equivalent", "native_result_sha256": sha(directory / "matches.jsonl"), "test_harness": harness_info}
-    if for_release:
-        approval = release_gate(root, manifest)
-        need(manifest.get("publication_approval") in (None, approval), "Manifest publication approval mismatch")
-        manifest["publication_approval"] = approval
-    write_json(directory / "manifest.json", manifest)
+        manifest["validation"] = {"level": "local-source-binary-and-isolated-check", "cases": len(cases), "failures": 0, "clean_rebuild_equal": True, "baseline_complete": True, "upstream_crosscheck": "Native SRS baseline and DLC provenance equivalent", "native_result_sha256": sha(directory / "matches.jsonl"), "test_harness": harness_info, "cases_sha256": sha(directory / "cases.json")}
+        write_json(directory / "manifest.json", manifest)
     return manifest
 
 

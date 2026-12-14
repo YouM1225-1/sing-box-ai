@@ -1,19 +1,29 @@
 """Website coverage is explicit, complete, and distinct from service validation."""
 import copy
 import datetime as dt
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 import yaml
 from fixtures import restore_anthropic_v018
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from common import ROOT, Invalid, canonical, covered, load, normalize, semantic_key, sha, source_document, write_json
+from common import (
+    ROOT,
+    Invalid,
+    canonical,
+    covered,
+    load,
+    normalize,
+    semantic_key,
+    sha,
+    source_document,
+    write_json,
+)
 from validate import cases_for, reference_match
-
 
 WEBSITE_SUFFIXES = (
     "anthropic.com", "claude.ai", "claude.com", "clau.de",

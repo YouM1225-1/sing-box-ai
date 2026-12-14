@@ -1,0 +1,17 @@
+{
+  "artifacts": {
+    "anthropic-ip.srs": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+    "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+    "openai.srs": "b91453da63896f107a7a8f88f3f3ae24fedf04a0383013c5270be24854ddc704"
+  },
+  "authorized_on": "2026-12-14",
+  "deployment_authorized": false,
+  "instruction": "维护者在本批明确要求完成更新及复审后发布新版本、提交并推送。版本按上一正式版递增。",
+  "kind": "operator-authorization",
+  "limitations": [
+    "本记录仅用于静态制品发布。设备操作和运行结果独立核对，不以此记录认定业务功能通过。"
+  ],
+  "project_version": "0.1.19",
+  "schema": 1,
+  "scope": "artifact-publication"
+}

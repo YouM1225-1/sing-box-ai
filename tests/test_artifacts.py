@@ -1,11 +1,11 @@
 """Run after generation with SINGBOX_TEST_BATCH=build/candidate."""
 import json
 import os
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -66,9 +66,9 @@ class ArtifactAdversaries(unittest.TestCase):
         manifest.update(build_mode="release", publication_approval={"scope": "artifact-publication", "level": "forged"})
         write_json(path, manifest)
         # Isolate publication-claim comparison from time-sensitive release prerequisites.
-        with patch("validate.canonical", side_effect=lambda root, mode, as_of: canonical(root, "candidate", as_of)), patch("validate.release_gate", return_value={"scope": "artifact-publication", "level": "artifact-only"}) as gate:
-            with self.assertRaisesRegex(Invalid, "Manifest publication approval mismatch"):
-                validate(self.batch)
+        with patch("validate.canonical", side_effect=lambda root, mode, as_of: canonical(root, "candidate", as_of)), patch("validate.release_gate", return_value={"scope": "artifact-publication", "level": "artifact-only"}) as gate, \
+                self.assertRaisesRegex(Invalid, "Manifest publication approval mismatch"):
+            validate(self.batch)
         gate.assert_called_once()
 
     def test_plain_text_is_not_an_srs_even_with_matching_manifest_hash(self):

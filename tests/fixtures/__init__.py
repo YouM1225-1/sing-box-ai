@@ -1,8 +1,28 @@
 """Pinned inputs for historical release assertions, independent of new supplements."""
-from pathlib import Path
 import json
 import shutil
+from pathlib import Path
+
 import yaml
+
+FIXTURES = Path(__file__).parent
+REPOSITORY = FIXTURES.parents[1]
+
+
+def restore_v0_1_18_supplements(root):
+    """Recreate the exact bytes bound by the v0.1.18 exception, offline."""
+    shutil.copyfile(FIXTURES / "anthropic-v0.1.18.yaml", root / "sources/anthropic.yaml")
+    prefix = json.loads((FIXTURES / "official-ip-v0.1.11.json").read_text())["files"]["sources/openai.yaml"]
+    rows = yaml.safe_load(prefix)
+    existing = {row["value"] for row in rows}
+    template = next(row for row in rows if row.get("features") == ["chatgpt-voice"])
+    voice = json.loads((REPOSITORY / "docs/evidence/release-v0.1.12/chatgpt-voice.json").read_text())
+    with (root / "sources/openai.yaml").open("w") as stream:
+        stream.write(prefix)
+        for item in voice["prefixes"]:
+            ip = item["ipv4Prefix"]
+            if ip not in existing:
+                stream.write(yaml.safe_dump([dict(template, value=ip)], sort_keys=False))
 
 
 def restore_official_ips_v011(root):
@@ -13,6 +33,17 @@ def restore_official_ips_v011(root):
     path = root / "sources/upstreams.yaml"
     registry = yaml.safe_load(path.read_text())
     previous = {row["id"]: row for row in snapshot["archives"]}
+    # New mandatory hosts and the Intercom tenant must not leak into older deltas.
+    historical = json.loads((REPOSITORY / "artifacts/v0.1.18/manifest.json").read_text())
+    for row in historical["upstreams"]:
+        if row["id"].removesuffix("-source") in {"claude-code", "claude-desktop", "claude-support"}:
+            previous[row["id"]] = row
+            relative = Path(row["path"]).relative_to("sources/official")
+            shutil.copyfile(FIXTURES / "v0.1.18" / relative, root / row["path"])
+    policy_path = root / "sources/policy.yaml"
+    policy = yaml.safe_load(policy_path.read_text())
+    policy["enabled_optional"] = historical["enabled_optional"]
+    policy_path.write_text(yaml.safe_dump(policy, sort_keys=False))
     registry["archives"] = [previous.get(row["id"], row) for row in registry["archives"]]
     path.write_text(yaml.safe_dump(registry, sort_keys=False))
 

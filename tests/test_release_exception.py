@@ -1,12 +1,13 @@
 """The v0.1.8 carry-forward permission cannot renew or expand old validation."""
 import copy
 import datetime as dt
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
+
 from fixtures import restore_anthropic_v018
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -74,9 +75,9 @@ class UnchangedReleaseExceptionTests(unittest.TestCase):
         review["artifacts"]["anthropic.srs"] = "0" * 64
         write_json(self.root / "sources/release-review.json", review)
         manifest = {"build_mode": "release", "project_version": "0.1.8", "artifacts": [{"path": k, "sha256": v} for k, v in review["artifacts"].items()], "validated_consumers": [], "integration_evidence": [], "deployment_status": "pending"}
-        with patch("validate.today", return_value=dt.date(2026, 10, 28)):
-            with self.assertRaisesRegex(Invalid, "unchanged artifact bytes"):
-                release_gate(self.root, manifest)
+        with patch("validate.today", return_value=dt.date(2026, 10, 28)), \
+                self.assertRaisesRegex(Invalid, "unchanged artifact bytes"):
+            release_gate(self.root, manifest)
 
 
 if __name__ == "__main__":

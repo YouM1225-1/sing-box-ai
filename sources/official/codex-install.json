@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "id": "codex-install",
-  "url": "https://raw.githubusercontent.com/openai/codex/44fe510ce3ee61c8ef623adcbf89b901c73ddd61/scripts/install/install.sh",
-  "retrieved_at": "2026-09-28T12:27:54.166380+00:00",
+  "url": "https://raw.githubusercontent.com/openai/codex/8b7448bd1489ccff187abb4d59a35809f9fd020d/scripts/install/install.sh",
+  "retrieved_at": "2026-12-14T08:26:46.889532+00:00",
   "method": "Reviewed Codex installation endpoint facts; feature-required is this project policy for the explicitly enabled codex-install feature.",
   "page_updated": null,
   "raw_reference": "codex-install-source",
-  "raw_sha256": "d9cdbd686cc3a35e2a4eecfbb750a4b73851abdeab31291f307d8b64682ef9fa",
+  "raw_sha256": "f409f233f496343b57dc47235732cdf5cfa98e4c4c146e8175388afa1ea2ea2c",
   "locators": [
-    "scripts/install/install.sh at 44fe510ce3ee61c8ef623adcbf89b901c73ddd61: L318-L335 (release_url_for_asset and release_metadata_url); L360-L371 (GitHub metadata fetch)"
+    "line 323: scripts/install/install.sh",
+    "line 336: scripts/install/install.sh"
   ],
-  "last_reviewed_at": "2026-09-28T12:30:31.927227+00:00",
+  "last_reviewed_at": "2026-12-14T08:30:08.526025+00:00",
   "page_updated_absolute": null,
-  "original_response_sha256": "150e3cf675682efeaac115aa3747add3f27887896d04ce6d0b56478d8b428bf6",
+  "original_response_sha256": "a1b306ce2341477eb7d1394055936020e2e1e2889ef02381b2265b57b37b991d",
   "scope": "Codex documented npm and GitHub installation/fallback distribution paths; not ChatGPT login requirements",
   "facts": [
     {

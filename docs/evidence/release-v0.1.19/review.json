@@ -1,0 +1,639 @@
+{
+  "as_of": "2026-12-14",
+  "community": {
+    "ai-guard-chatgpt-core.yaml": {
+      "at": "2026-12-14T08:26:47.385944+00:00",
+      "parsed_domain_and_ip_rules": 5,
+      "sha256": "073c66291a7453db70105b789cb35c53aa32cda92ed6c2d0f27ebe9da0d2a6f1",
+      "size": 272,
+      "uncovered": [],
+      "url": "https://raw.githubusercontent.com/tanjiu6942-design/AI-Guard/8ca6309969d49e25d8d604e2728df32f35d3b58f/rules/domains/chatgpt-core.yaml"
+    },
+    "ai-guard-claude-core.yaml": {
+      "at": "2026-12-14T08:26:47.386495+00:00",
+      "parsed_domain_and_ip_rules": 10,
+      "sha256": "6d413083cb367a167a013320f4f5b3d40ed1ec4e9e9599dd48546bc79a0e622a",
+      "size": 359,
+      "uncovered": [],
+      "url": "https://raw.githubusercontent.com/tanjiu6942-design/AI-Guard/8ca6309969d49e25d8d604e2728df32f35d3b58f/rules/domains/claude-core.yaml"
+    },
+    "blackmatrix-Claude.list": {
+      "at": "2026-12-14T08:26:47.385739+00:00",
+      "parsed_domain_and_ip_rules": 3,
+      "sha256": "870e7e25d798e7f00338507f773b0eea4dfd15e25e9df0a27d5ae421ae1ab378",
+      "size": 244,
+      "uncovered": [],
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Claude/Claude.list"
+    },
+    "blackmatrix-OpenAI.list": {
+      "at": "2026-12-14T08:26:47.386024+00:00",
+      "parsed_domain_and_ip_rules": 34,
+      "sha256": "6f4047cdbf6953cf5d9b38c4ccd6da7bc6f1acb91b7a87134f25d5b8f5d2408b",
+      "size": 1353,
+      "uncovered": [
+        {
+          "type": "domain",
+          "value": "openai-api.arkoselabs.com"
+        },
+        {
+          "type": "domain",
+          "value": "static.cloudflareinsights.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "ai.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "algolia.net"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "auth0.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "client-api.arkoselabs.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "identrust.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "launchdarkly.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "observeit.net"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "openaiapi-site.azureedge.net"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "openaicom.imgix.net"
+        },
+        {
+          "type": "domain_keyword",
+          "value": "openai"
+        },
+        {
+          "type": "ip_cidr",
+          "value": "24.199.123.28/32"
+        },
+        {
+          "type": "ip_cidr",
+          "value": "64.23.132.171/32"
+        }
+      ],
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/OpenAI/OpenAI.list"
+    },
+    "loc-sens": {
+      "at": "2026-12-14T08:26:45.553379+00:00",
+      "parsed_domain_and_ip_rules": 45,
+      "sha256": "1041eadb8cbe529337c70343b7f791e6247e1fdd5bc0361f1ce6ad2a715ae797",
+      "size": 1618,
+      "uncovered": [
+        {
+          "type": "domain",
+          "value": "ai.google.dev"
+        },
+        {
+          "type": "domain",
+          "value": "aistudio.google.com"
+        },
+        {
+          "type": "domain",
+          "value": "alkalicore-pa.clients6.google.com"
+        },
+        {
+          "type": "domain",
+          "value": "bard.google.com"
+        },
+        {
+          "type": "domain",
+          "value": "gemini.google.com"
+        },
+        {
+          "type": "domain",
+          "value": "generativelanguage.googleapis.com"
+        },
+        {
+          "type": "domain",
+          "value": "proactivebackend-pa.googleapis.com"
+        },
+        {
+          "type": "domain",
+          "value": "phonedeviceverification-pa.googleapis.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "notebooklm.google"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "deepmind.google"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "geller-pa.googleapis.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "generativeai.google"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "makersuite.google.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "notebooklm.google.com"
+        },
+        {
+          "type": "domain",
+          "value": "www2.deepl.com"
+        },
+        {
+          "type": "domain",
+          "value": "probe.icloud.com"
+        },
+        {
+          "type": "domain",
+          "value": "mask-api.icloud.com"
+        },
+        {
+          "type": "domain",
+          "value": "apple-relay.apple.com"
+        },
+        {
+          "type": "domain",
+          "value": "configuration.ls.apple.com"
+        },
+        {
+          "type": "domain",
+          "value": "starling.zijieapi.com"
+        },
+        {
+          "type": "domain",
+          "value": "integrate.api.nvidia.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "ai.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "bing.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "cursor.sh"
+        },
+        {
+          "type": "domain_keyword",
+          "value": "openai"
+        },
+        {
+          "type": "domain_keyword",
+          "value": "siri"
+        }
+      ],
+      "url": "https://gist.githubusercontent.com/janlay/bec3cade3361678d975a8394d54515c6/raw/loc-sens-clash.txt"
+    },
+    "net-coffee": {
+      "at": "2026-12-14T08:26:45.818480+00:00",
+      "parsed_domain_and_ip_rules": 42,
+      "sha256": "f1e776c7765e2c3532e223443b9d3fe9447755effd411da1bb39f03cbc685beb",
+      "size": 33456,
+      "uncovered": [],
+      "url": "https://ip.net.coffee/claude/site.html"
+    },
+    "one-exit-clash": {
+      "at": "2026-12-14T08:28:06.602434+00:00",
+      "parsed_domain_and_ip_rules": 34,
+      "sha256": "d9ec7f88da1e02fe70cbb91a3c87025debffd9442858a0b6401d9173e87af70a",
+      "size": 3380,
+      "uncovered": [
+        {
+          "type": "domain_suffix",
+          "value": "modelcontextprotocol.io"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "google.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "googleapis.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "gstatic.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "gmail.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "googleusercontent.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "recaptcha.net"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "webshare.io"
+        }
+      ],
+      "url": "https://raw.githubusercontent.com/wquguru/one-exit/1d5eafbf84d76fd08578b735748f317caaebd932/clash-party/override.yaml"
+    },
+    "one-exit-js": {
+      "at": "2026-12-14T08:28:06.581911+00:00",
+      "sha256": "40681edcdb4f33090e9db5fe1bf679354d46e7d52bb2d62f5bdcaeb72602751d",
+      "size": 3919,
+      "url": "https://raw.githubusercontent.com/wquguru/one-exit/1d5eafbf84d76fd08578b735748f317caaebd932/flclash/claude-google.js"
+    },
+    "one-exit-sr": {
+      "at": "2026-12-14T08:28:06.763440+00:00",
+      "parsed_domain_and_ip_rules": 34,
+      "sha256": "84fa82e45bfbdf279cedbabcdd4eb695e2719c63413537b9ba0e806cd1ac9a06",
+      "size": 1636,
+      "uncovered": [
+        {
+          "type": "domain_suffix",
+          "value": "modelcontextprotocol.io"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "google.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "googleapis.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "gstatic.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "gmail.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "googleusercontent.com"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "recaptcha.net"
+        },
+        {
+          "type": "domain_suffix",
+          "value": "webshare.io"
+        }
+      ],
+      "url": "https://raw.githubusercontent.com/wquguru/one-exit/1d5eafbf84d76fd08578b735748f317caaebd932/shadowrocket/one-exit.module"
+    },
+    "support-verify": {
+      "at": "2026-12-14T08:28:06.748291+00:00",
+      "sha256": "f67e0ecfe0d38e8dcfc86a3a268c3ca90c53bac08aba3031807faf0113a0d60f",
+      "size": 209369,
+      "url": "https://support.claude.com/en/"
+    },
+    "voice-verify": {
+      "at": "2026-12-14T08:28:07.608743+00:00",
+      "sha256": "dc02a63459b8ecec042ce70e90a2470424103901cdae97b73cd2ec35e55dddcf",
+      "size": 30976,
+      "url": "https://openai.com/chatgpt-voice.json"
+    }
+  },
+  "historical_batches": {
+    "v0.1.0": 3,
+    "v0.1.0-rc.2": 3,
+    "v0.1.1": 3,
+    "v0.1.1-rc.1": 3,
+    "v0.1.10": 3,
+    "v0.1.11": 3,
+    "v0.1.12": 3,
+    "v0.1.13": 3,
+    "v0.1.14": 3,
+    "v0.1.15": 3,
+    "v0.1.16": 3,
+    "v0.1.17": 3,
+    "v0.1.18": 3,
+    "v0.1.2": 3,
+    "v0.1.2-rc.1": 3,
+    "v0.1.3": 3,
+    "v0.1.3-rc.1": 3,
+    "v0.1.4": 3,
+    "v0.1.5": 3,
+    "v0.1.5-rc.1": 3,
+    "v0.1.6": 3,
+    "v0.1.6-rc.1": 3,
+    "v0.1.7": 3,
+    "v0.1.7-rc.1": 3,
+    "v0.1.8": 3,
+    "v0.1.8-rc.1": 3,
+    "v0.1.9": 3,
+    "v0.1.9-rc.1": 3
+  },
+  "inputs": {
+    "after.json": "6753743a9f6b0b18e911f9dc56f1c728e36da07be550962a9b1caf9dd08b9409",
+    "before.json": "5017eb15a8f8fa8f0729896f646e7fc3d3a04d7ff31fd0c35225d6f786093c96"
+  },
+  "isolation": {
+    "claude": {
+      "listeners_closed": true,
+      "processes": 8,
+      "requests": 880
+    },
+    "consumer": {
+      "anthropic-": 24,
+      "cold-remote-": 4,
+      "external_srs_count": 39,
+      "full_order_checked": true,
+      "independent-": 144,
+      "listeners_closed": true,
+      "openai-": 24,
+      "original-order-": 320,
+      "processes": 20,
+      "requests": 522,
+      "response-ip-": 6
+    },
+    "legacy": {
+      "listeners_closed": true,
+      "processes": 8,
+      "requests": 880
+    }
+  },
+  "official": {
+    "anthropic-ip": {
+      "facts": 5,
+      "selected_scope": 5,
+      "sha256": "69b53c235d286b0440f5765beffcf1042d0aa25e877a93c2c2008bc4c3d21362",
+      "uncovered": [],
+      "url": "https://platform.claude.com/docs/en/api/ip-addresses"
+    },
+    "claude-code": {
+      "facts": 29,
+      "selected_scope": 27,
+      "sha256": "2b6abdf0dec0ee60664121c63f60d04713c440fa17b14279934733abeecd5536",
+      "uncovered": [],
+      "url": "https://code.claude.com/docs/en/network-config"
+    },
+    "claude-desktop": {
+      "facts": 8,
+      "selected_scope": 8,
+      "sha256": "3666ca4772a6d94ed8157926681af826d0b8efe798f5101e16c20cc897084683",
+      "uncovered": [],
+      "url": "https://code.claude.com/docs/en/desktop#network-access-requirements"
+    },
+    "claude-identity": {
+      "facts": 1,
+      "selected_scope": 1,
+      "sha256": "f1d03bba53e312606d643ddb7fa7e23787d5c367157f55054a89ba7f26548aea",
+      "uncovered": [],
+      "url": "https://support.claude.com/en/articles/14328960-identity-verification-on-claude"
+    },
+    "claude-support": {
+      "facts": 5,
+      "selected_scope": 5,
+      "sha256": "3a8ee58a9506196b7f5b0830b9a04733e93557615fbfc9be4b1819410fe6b975",
+      "uncovered": [],
+      "url": "https://support.claude.com/en/"
+    },
+    "codex-install": {
+      "facts": 2,
+      "selected_scope": 2,
+      "sha256": "1bd57735f3e98633d6bf412781daa0042276daaf27cefa1463c5902bc419c261",
+      "uncovered": [],
+      "url": "https://raw.githubusercontent.com/openai/codex/8b7448bd1489ccff187abb4d59a35809f9fd020d/scripts/install/install.sh"
+    },
+    "codex-npm": {
+      "facts": 1,
+      "selected_scope": 1,
+      "sha256": "32dd5b1b023c7b842454bb345809b14cfd765f5b26e96d3c41bbb1ba5bace4b6",
+      "uncovered": [],
+      "url": "https://registry.npmjs.org/@openai%2Fcodex/0.177.4"
+    },
+    "codex-release": {
+      "facts": 1,
+      "selected_scope": 1,
+      "sha256": "92c4ea48121a22748d460ac828aae59fce088e5c269cc38e1e68972bd15ed143",
+      "uncovered": [],
+      "url": "https://api.github.com/repos/openai/codex/releases/tags/rust-v0.177.4"
+    },
+    "openai-login": {
+      "facts": 3,
+      "selected_scope": 3,
+      "sha256": "6edc9fd416995f3f5c54d9a6ff9364b89dfdb0d744f7cc7409567fe4036157ae",
+      "uncovered": [],
+      "url": "https://help.openai.com/en/articles/7426629-why-cant-i-log-in-to-chatgpt"
+    },
+    "openai-network": {
+      "facts": 32,
+      "selected_scope": 32,
+      "sha256": "c458fa64ec1f01918079a6dbd478f7281ffa85e95d0240da0478a9ca564c0c78",
+      "uncovered": [],
+      "url": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps"
+    },
+    "openai-voice": {
+      "facts": 859,
+      "selected_scope": 859,
+      "sha256": "79b8a35022467767987670ba37e8a10e108a893b880c87eaea81e5345bd3c1e5",
+      "uncovered": [],
+      "url": "https://openai.com/chatgpt-voice.json"
+    }
+  },
+  "previous": "v0.1.18",
+  "upstream": {
+    "anthropic": {
+      "added": [
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 1,
+          "type": "domain_suffix",
+          "value": "ant.dev"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 3,
+          "type": "domain_suffix",
+          "value": "anthropic.team"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 4,
+          "type": "domain_suffix",
+          "value": "antspace.dev"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 5,
+          "type": "domain_suffix",
+          "value": "chatbotclaude.com"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 8,
+          "type": "domain_suffix",
+          "value": "claude.app"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 11,
+          "type": "domain_suffix",
+          "value": "claude.new"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 12,
+          "type": "domain_suffix",
+          "value": "claude.site"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 13,
+          "type": "domain_suffix",
+          "value": "claudeacademy.com"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 16,
+          "type": "domain_suffix",
+          "value": "claudepages.dev"
+        },
+        {
+          "already_covered": true,
+          "attributes": [],
+          "line": 17,
+          "type": "domain_suffix",
+          "value": "claudestudio.com"
+        },
+        {
+          "already_covered": true,
+          "attributes": [
+            "@telemetry"
+          ],
+          "line": 24,
+          "type": "domain",
+          "value": "http-intake.logs.us5.datadoghq.com"
+        },
+        {
+          "already_covered": true,
+          "attributes": [
+            "@telemetry"
+          ],
+          "line": 25,
+          "type": "domain",
+          "value": "o1158394.ingest.us.sentry.io"
+        }
+      ],
+      "dlc": {
+        "at": "2026-12-14T08:26:47.048144+00:00",
+        "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0",
+        "size": 494,
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/anthropic"
+      },
+      "equivalent": true,
+      "removed": [],
+      "retained_ref": "53e0e99be15953f1865c4f3f4cffe8c8f8543dff",
+      "srs": {
+        "at": "2026-12-14T08:26:46.863468+00:00",
+        "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7",
+        "size": 340,
+        "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/a1acd56b4c569db733db89c6d66ab9a3423f5a8e/geosite-anthropic.srs"
+      }
+    },
+    "openai": {
+      "added": [
+        {
+          "already_covered": false,
+          "attributes": [],
+          "line": 10,
+          "type": "domain_suffix",
+          "value": "openai.org"
+        },
+        {
+          "already_covered": false,
+          "attributes": [],
+          "line": 11,
+          "type": "domain_suffix",
+          "value": "openaimerge.com"
+        },
+        {
+          "already_covered": false,
+          "attributes": [],
+          "line": 12,
+          "type": "domain_suffix",
+          "value": "searchgpt.com"
+        },
+        {
+          "already_covered": true,
+          "attributes": [
+            "@ads",
+            "@telemetry"
+          ],
+          "line": 27,
+          "type": "domain",
+          "value": "o207216.ingest.sentry.io"
+        },
+        {
+          "already_covered": false,
+          "attributes": [
+            "@ads",
+            "@telemetry"
+          ],
+          "line": 28,
+          "type": "domain",
+          "value": "o207216.ingest.us.sentry.io"
+        },
+        {
+          "already_covered": false,
+          "attributes": [
+            "@ads",
+            "@telemetry"
+          ],
+          "line": 30,
+          "type": "domain",
+          "value": "o33249.ingest.us.sentry.io"
+        }
+      ],
+      "dlc": {
+        "at": "2026-12-14T08:26:46.870084+00:00",
+        "sha256": "438ee0344c3fd05bd6a519495fbf4842b6421ce9b3a55ae06a5d312cb894baba",
+        "size": 885,
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/openai"
+      },
+      "equivalent": true,
+      "removed": [],
+      "retained_ref": "53e0e99be15953f1865c4f3f4cffe8c8f8543dff",
+      "srs": {
+        "at": "2026-12-14T08:26:46.863360+00:00",
+        "sha256": "ad54e173ffb96d18ee8916659f1cd4c6a3f9b17a8daa510bb634fc08886a45e4",
+        "size": 507,
+        "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/a1acd56b4c569db733db89c6d66ab9a3423f5a8e/geosite-openai.srs"
+      }
+    }
+  },
+  "voice": {
+    "added": 463,
+    "removed": 27,
+    "retained": 396,
+    "sha256": "dc02a63459b8ecec042ce70e90a2470424103901cdae97b73cd2ec35e55dddcf"
+  }
+}

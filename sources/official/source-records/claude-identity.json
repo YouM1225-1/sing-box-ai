@@ -3,40 +3,34 @@
   "id": "claude-identity-source",
   "kind": "official-source-record",
   "url": "https://support.claude.com/en/articles/14328960-identity-verification-on-claude",
-  "retrieved_at": "2026-10-30T04:05:20.637386+00:00",
+  "retrieved_at": "2026-12-14T08:26:45.022658+00:00",
   "extraction_method": "Reviewed first-party HTML: Claude identifies Persona as its verification provider; Persona Security names the apex and WebView External Network Requests specifies all subdomains. Record endpoint facts and locators; full HTML is retained only in ignored local research cache.",
   "original_response": {
-    "sha256": "40581aad75b80fcadf45e30374bf67ab90b5ee3665ad702388c5c87c2aac5d62",
+    "sha256": "5ebeaf1bd2c807fcecdea779286aa1acb61c34a4697a19db9bda01d1ea44c5ba",
     "content_format": "https-html",
     "is_original_html": true,
-    "bytes": 213611,
+    "bytes": 222239,
     "http_status": 200,
     "final_url": "https://support.claude.com/en/articles/14328960-identity-verification-on-claude"
   },
   "supporting_responses": [
     {
       "url": "https://docs.withpersona.com/security",
-      "final_url": "https://docs.withpersona.com/security",
-      "http_status": 200,
-      "retrieved_at": "2026-10-30T04:05:20.902298+00:00",
-      "sha256": "30b7c65bd96acfe018c9b71438072bfcb76803259a6f78d4ef1e27207baa0f5f",
-      "bytes": 223732,
-      "content_type": "text/html; charset=utf-8"
+      "retrieved_at": "2026-12-14T08:28:07.599007+00:00",
+      "sha256": "f9295c304ee11828a883eb54f1c1e13d8e02f92a1adb798749f084a0435d9ac1",
+      "bytes": 231583
     },
     {
       "url": "https://docs.withpersona.com/hosted-flow-webview-considerations",
-      "final_url": "https://docs.withpersona.com/hosted-flow-webview-considerations",
-      "http_status": 200,
-      "retrieved_at": "2026-10-30T04:05:20.850698+00:00",
-      "sha256": "59d8eb757027989bd3075783d37e16dd3287716c9f8027bfa8ae01529d6f7758",
-      "bytes": 214145,
-      "content_type": "text/html; charset=utf-8"
+      "retrieved_at": "2026-12-14T08:28:07.324321+00:00",
+      "sha256": "8d7be13bc0feaf0e663090ecc0754570e5065e3106f27ab5c0eb4420c5fcdac5",
+      "bytes": 221990
     }
   ],
   "facts": [
     {
       "value": "withpersona.com",
-      "locator": "Claude: How are we verifying?; Persona Security: Standard domains for allowlisting (apex); Persona WebView: External Network Requests (wildcard)",
+      "locator": "Claude verification partner, Persona Security standard domains and WebView external network requests",
       "source_urls": [
         "https://support.claude.com/en/articles/14328960-identity-verification-on-claude",
         "https://docs.withpersona.com/security",
@@ -47,5 +41,7 @@
     }
   ],
   "boundary": "Documentation confirms provider and network scope, not a captured failure or successful user verification.",
-  "full_page_redistributed": false
+  "full_page_redistributed": false,
+  "page_updated_absolute": null,
+  "page_updated_literal": null
 }

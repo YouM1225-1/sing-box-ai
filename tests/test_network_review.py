@@ -1,10 +1,10 @@
 """Exact network coverage approval must not become a general CIDR bypass."""
 import datetime as dt
-from pathlib import Path
 import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 import yaml
 from fixtures import restore_anthropic_v019
@@ -123,7 +123,7 @@ class NetworkReviewTests(unittest.TestCase):
                 self.alter_snapshot("as399358-announced-prefixes", mutation)
                 with self.assertRaises(Invalid):
                     self.validate()
-                self.alter_snapshot("as399358-announced-prefixes", lambda d: (d.clear(), d.update(original)))
+                self.alter_snapshot("as399358-announced-prefixes", lambda d, original=original: (d.clear(), d.update(original)))
 
     def test_rehashed_arin_snapshot_must_preserve_anthropic_ownership(self):
         cases = [
@@ -139,7 +139,7 @@ class NetworkReviewTests(unittest.TestCase):
                 self.alter_snapshot(ident, mutation)
                 with self.assertRaises(Invalid):
                     self.validate()
-                self.alter_snapshot(ident, lambda d: (d.clear(), d.update(original)))
+                self.alter_snapshot(ident, lambda d, original=original: (d.clear(), d.update(original)))
 
 
 if __name__ == "__main__":

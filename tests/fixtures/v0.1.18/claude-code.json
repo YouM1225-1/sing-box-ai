@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "id": "claude-code",
+  "url": "https://code.claude.com/docs/en/network-config",
+  "retrieved_at": "2026-09-27T14:42:15.034785+00:00",
+  "method": "Reviewed structured facts from official web page",
+  "page_updated": null,
+  "facts": [
+    {
+      "artifact": "anthropic",
+      "value": "api.anthropic.com",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": "claude.ai",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": "claude.com",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": "platform.claude.com",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": "mcp-proxy.anthropic.com",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": "downloads.claude.ai",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": "bridge.claudeusercontent.com",
+      "type": "domain",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "required",
+      "shared_dependency": false
+    },
+    {
+      "artifact": "anthropic",
+      "value": ".frame.claudeusercontent.com",
+      "type": "domain_suffix",
+      "product": [
+        "claude-web",
+        "claude-api",
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": false,
+      "features": [
+        "claude-artifacts"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "github.com",
+      "type": "domain",
+      "product": [
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-plugins"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "raw.githubusercontent.com",
+      "type": "domain",
+      "product": [
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-plugins"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "registry.npmjs.org",
+      "type": "domain",
+      "product": [
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-plugins"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "storage.googleapis.com",
+      "type": "domain",
+      "product": [
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-plugins"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "formulae.brew.sh",
+      "type": "domain",
+      "product": [
+        "claude-code",
+        "claude-desktop"
+      ],
+      "direction": "destination",
+      "status": "feature-required",
+      "shared_dependency": true,
+      "features": [
+        "claude-install"
+      ]
+    },
+    {
+      "artifact": "anthropic",
+      "value": "http-intake.logs.us5.datadoghq.com",
+      "type": "domain",
+      "product": [
+        "claude-code"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "anthropic",
+      "value": "browser-intake-us5-datadoghq.com",
+      "type": "domain",
+      "product": [
+        "claude-code"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "anthropic",
+      "value": "^[^.]+-review\\.googlesource\\.com$",
+      "type": "domain_regex",
+      "product": [
+        "claude-code"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    }
+  ],
+  "raw_reference": "claude-code-source",
+  "raw_sha256": "83e3a0735cc70e2ffe605a35de5ccdc363a4823dcbb87015100f24bfa1d05c0b",
+  "locators": [
+    "Network access requirements: URL / Required for table",
+    "Network access requirements: optional Datadog and Gerrit restrictions",
+    "Desktop and claude.ai: optional fonts and artifact JavaScript hosts"
+  ],
+  "last_reviewed_at": "2026-09-27T18:16:24.685919+00:00",
+  "page_updated_absolute": null,
+  "original_response_sha256": "e5cc6eaacb03c08e11dbcc9b440cd19e8ea869858ddb0bbbf23df2799a172f64"
+}
