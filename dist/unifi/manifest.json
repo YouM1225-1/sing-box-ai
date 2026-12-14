@@ -2,6 +2,36 @@
   "domain_mappings": [
     {
       "artifact": "openai",
+      "output": "api-oai-apne2.openaimerge.com",
+      "type": "domain",
+      "value": "api-oai-apne2.openaimerge.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "api-oai-apne3.openaimerge.com",
+      "type": "domain",
+      "value": "api-oai-apne3.openaimerge.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "api-oai-apse2.openaimerge.com",
+      "type": "domain",
+      "value": "api-oai-apse2.openaimerge.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "api-oai-euw1.openaimerge.com",
+      "type": "domain",
+      "value": "api-oai-euw1.openaimerge.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "api-oai-usw2.openaimerge.com",
+      "type": "domain",
+      "value": "api-oai-usw2.openaimerge.com"
+    },
+    {
+      "artifact": "openai",
       "output": "api.github.com",
       "type": "domain",
       "value": "api.github.com"
@@ -80,6 +110,12 @@
     },
     {
       "artifact": "openai",
+      "output": "o33249.ingest.us.sentry.io",
+      "type": "domain",
+      "value": "o33249.ingest.us.sentry.io"
+    },
+    {
+      "artifact": "openai",
       "output": "openai.qualtrics.com",
       "type": "domain",
       "value": "openai.qualtrics.com"
@@ -137,6 +173,12 @@
       "output": "rum.browser-intake-datadoghq.com",
       "type": "domain",
       "value": "rum.browser-intake-datadoghq.com"
+    },
+    {
+      "artifact": "openai",
+      "output": "searchgpt.com",
+      "type": "domain",
+      "value": "searchgpt.com"
     },
     {
       "artifact": "openai",
@@ -714,9 +756,9 @@
   "export_version": 2,
   "files": {
     "domains.txt": {
-      "bytes": 2148,
-      "entries": 110,
-      "sha256": "a2ed2ea1e839fd270745faa29430157557412bd4413ea22cb9d6ba7430282906"
+      "bytes": 2337,
+      "entries": 117,
+      "sha256": "10c50aaffa88843909042316bedcab88f7127da41e5df55e33a46121e93c3893"
     },
     "ipv4.txt": {
       "bytes": 12072,
@@ -778,9 +820,9 @@
   "source_artifacts": {
     "anthropic.json": "6fad5424548c5e57ee6a14caf206c971328cfb3c377293d91cfa839e522df6b2",
     "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
-    "openai.json": "37a6994cbfe54d902ed1c80c568eda97512ecc958032d42a869116ff5f9a7dca",
-    "openai.srs": "b91453da63896f107a7a8f88f3f3ae24fedf04a0383013c5270be24854ddc704"
+    "openai.json": "2a9fe8c74ff6b96e7176d55d59be314381cbbfb568206a6dcd83d7cbc86652b0",
+    "openai.srs": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee"
   },
   "source_build_mode": "release",
-  "source_project_version": "0.1.19"
+  "source_project_version": "0.1.20"
 }

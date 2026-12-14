@@ -4,6 +4,11 @@ anthropic.auth0.com
 anthropic.com
 anthropic.com.cdn.cloudflare.net
 antspace.dev
+api-oai-apne2.openaimerge.com
+api-oai-apne3.openaimerge.com
+api-oai-apse2.openaimerge.com
+api-oai-euw1.openaimerge.com
+api-oai-usw2.openaimerge.com
 api.github.com
 api.ipify.org
 api.revenuecat.com
@@ -68,6 +73,7 @@ lupk8zyo.messenger.intercom-chat.com
 m.stripe.com
 o207216.ingest.sentry.io
 o33249.ingest.sentry.io
+o33249.ingest.us.sentry.io
 oaistatic.com
 oaistatsig.com
 oaiusercontent.com
@@ -87,6 +93,7 @@ raw.githubusercontent.com
 registry.npmjs.org
 release-assets.githubusercontent.com
 rum.browser-intake-datadoghq.com
+searchgpt.com
 segment.io
 sentry.io
 servd-anthropic-website.b-cdn.net
