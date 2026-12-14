@@ -1,10 +1,10 @@
 # sing-box-ai
 
-OpenAI 与 Claude 的 sing-box 规则集。下载 [最新发行](https://github.com/YouM1225-1/sing-box-ai/releases/latest) 或固定版本的资产，校验同一发行的 `SHA256SUMS`。当前仓库版本见 [VERSION](VERSION)，版本差异与验证见 [v0.1.19 审计](docs/audit-2026-12-14.md)。
+OpenAI 与 Claude 的 sing-box 规则集。下载 [最新发行](https://github.com/YouM1225-1/sing-box-ai/releases/latest) 或固定版本的资产，校验同一发行的 `SHA256SUMS`。当前仓库版本见 [VERSION](VERSION)，版本差异与验证见 [v0.1.20 审计](docs/audit-v0.1.20.md)。
 
 | 文件 | 适用范围 |
 |---|---|
-| [openai.srs](dist/openai.srs) | ChatGPT、Voice、登录与 Codex 安装等目的域名和地址 |
+| [openai.srs](dist/openai.srs) | ChatGPT、Voice、登录、搜索旧入口、Merge 连接器及 Codex 安装与反馈 |
 | [anthropic.srs](dist/anthropic.srs) | Claude 网页、API、Code、Desktop、Artifacts 及启用的依赖 |
 | [anthropic-ip.srs](dist/anthropic-ip.srs) | 服务侧识别来自 Anthropic 的连接，按来源 IP 匹配，不能用于鉴权 |
 | [UniFi 文本](docs/unifi.md) | 仅从上述两个目的规则集派生的静态清单 |

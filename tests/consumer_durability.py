@@ -1,7 +1,7 @@
 """Hash-pinned sing-box consumers with loopback-only packet and outbound fixtures.
 
 Usage: python3 tests/consumer_durability.py --candidate DIR --config CONFIG
-  --output NEW_DIRECTORY [--binary .tools/sing-box] [--baseline artifacts/v0.1.18]
+  --output NEW_DIRECTORY [--binary .tools/sing-box] [--baseline artifacts/v0.1.19]
 
 No system settings, TUN, production processes, or N100 are accessed. Complete
 external SRS inputs are downloaded read-only; client traffic ends at local SOCKS
@@ -35,7 +35,9 @@ sys.path.insert(0, str(ROOT / "docs/evidence/round3/consumer"))
 import loopback_dns as dns_fixture
 
 ADDITIONS = {
-    "openai": ["github.com", "api.github.com", "release-assets.githubusercontent.com", "registry.npmjs.org"],
+    "openai": ["github.com", "api.github.com", "release-assets.githubusercontent.com", "registry.npmjs.org",
+               "searchgpt.com", "o33249.ingest.us.sentry.io",
+               *("api-oai-" + region + ".openaimerge.com" for region in ("usw2", "euw1", "apne2", "apne3", "apse2"))],
     "anthropic": ["fonts.googleapis.com", "fonts.gstatic.com", "cdn.plot.ly", "lupk8zyo.messenger.intercom-chat.com"],
 }
 QTYPES = {1: "A", 28: "AAAA", 16: "TXT", 15: "MX", 64: "SVCB", 5: "CNAME", 65: "HTTPS"}
@@ -394,6 +396,23 @@ class Harness:
                         present = host in doc["rules"][0]["domain"]
                         dns = cfg["dns"]["rules"]
                         tag = "geosite-google" if host in ("fonts.googleapis.com", "fonts.gstatic.com") else "geosite-" + product
+                        # The previous OpenAI batch relies on Claude's sentry keyword. Check its actual rule index.
+                        if not present and host == "o33249.ingest.us.sentry.io":
+                            other = self.args.candidate if an_new else self.args.baseline
+                            other_rules = json.loads((other / "anthropic.json").read_text())["rules"][0]
+                            present = "sentry" in other_rules.get("domain_keyword", [])
+                            tag = "geosite-anthropic"
+
+                        if not present and (fixture / "geosite-ai.srs").is_file():
+                            # The separately maintained general AI list may cover an older product batch.
+                            check = subprocess.run(
+                                [self.args.binary, "rule-set", "match", "-f", "binary",
+                                 str(fixture / "geosite-ai.srs"), host, "--disable-color"],
+                                capture_output=True, text=True, check=True,
+                            )
+                            if "match rules." in check.stdout + check.stderr:
+                                present, tag = True, "geosite-ai"
+
                         def index_of(rows, field, value, tag=tag):
                             return next(i for i, r in enumerate(rows) if r.get(field) == value and
                                         tag in ([r["rule_set"]] if isinstance(r.get("rule_set"), str) else r.get("rule_set", [])))
@@ -476,7 +495,7 @@ def main():
     parser.add_argument("--candidate", type=pathlib.Path, required=True)
     parser.add_argument("--config", type=pathlib.Path, help="Gateway configuration for isolated original-order tests")
     parser.add_argument("--output", type=pathlib.Path, required=True)
-    parser.add_argument("--baseline", type=pathlib.Path, default=ROOT / "artifacts/v0.1.18")
+    parser.add_argument("--baseline", type=pathlib.Path, default=ROOT / "artifacts/v0.1.19")
     parser.add_argument("--binary", default=str(ROOT / ".tools/sing-box"))
     parser.add_argument("--fixture-cache", type=pathlib.Path)
     args = parser.parse_args()

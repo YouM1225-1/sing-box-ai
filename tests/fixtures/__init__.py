@@ -42,6 +42,11 @@ def restore_official_ips_v011(root):
             shutil.copyfile(FIXTURES / "v0.1.18" / relative, root / row["path"])
     policy_path = root / "sources/policy.yaml"
     policy = yaml.safe_load(policy_path.read_text())
+    # Keep pending observations made after those historical releases out of their date checks.
+    discovery = json.loads((REPOSITORY / "docs/evidence/release-v0.1.19/after.json").read_text())
+    entries = [{k: v for k, v in row.items() if k not in ("upstream", "classification", "selected")}
+               for row in discovery["discovery"] if row.get("review_status") == "pending"]
+    (root / "sources/discovery/pending.yaml").write_text(json.dumps({"schema": 1, "entries": entries}))
     policy["enabled_optional"] = historical["enabled_optional"]
     policy_path.write_text(yaml.safe_dump(policy, sort_keys=False))
     registry["archives"] = [previous.get(row["id"], row) for row in registry["archives"]]

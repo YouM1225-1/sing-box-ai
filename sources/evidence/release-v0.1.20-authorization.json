@@ -1,0 +1,17 @@
+{
+  "artifacts": {
+    "anthropic-ip.srs": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+    "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+    "openai.srs": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee"
+  },
+  "authorized_on": "2026-12-14",
+  "deployment_authorized": false,
+  "instruction": "维护者明确要求补齐已复核的七个精确主机，验证通过后发布，提交并推送。沿用补丁版递增。",
+  "kind": "operator-authorization",
+  "limitations": [
+    "本记录限静态制品发布，设备操作另按维护者本批请求执行和验收。"
+  ],
+  "project_version": "0.1.20",
+  "schema": 1,
+  "scope": "artifact-publication"
+}

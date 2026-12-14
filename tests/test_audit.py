@@ -12,6 +12,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from common import (
     ROOT,
     Invalid,
+    canonical,
+    covered,
+    discovery_entries,
     load,
     local_path,
     normalize,
@@ -77,12 +80,56 @@ class AuditBatch(unittest.TestCase):
         self.assertEqual(set(source["source_ip_cidr"]), {f["value"] for f in
                          load(ROOT / "sources/official/anthropic-ip.json")["facts"] if f["direction"] == "source"})
 
+    def test_openai_v020_exact_additions_and_static_export(self):
+        batch = self.batch if self.manifest["project_version"] == "0.1.20" else ROOT / "artifacts/v0.1.20"
+        prior = ROOT / "artifacts/v0.1.19"
+        additions = {"api-oai-" + region + ".openaimerge.com"
+                     for region in ("usw2", "euw1", "apne2", "apne3", "apse2")}
+        additions.update({"o33249.ingest.us.sentry.io", "searchgpt.com"})
+        old = load(prior / "openai.json")
+        current = load(batch / "openai.json")
+        hosts = old["rules"][0]["domain"]
+        self.assertTrue(additions.isdisjoint(hosts))
+        old["rules"][0]["domain"] = sorted(hosts + list(additions))
+        self.assertEqual(current, old)
+        for name in ("anthropic.srs", "anthropic-ip.srs", "unifi/ipv4.txt", "unifi/ipv6.txt"):
+            self.assertEqual(sha(batch / name), sha(prior / name))
+        self.assertEqual(set((batch / "unifi/domains.txt").read_text().splitlines()),
+                         set((prior / "unifi/domains.txt").read_text().splitlines()) | additions)
+        manifest = load(batch / "manifest.json")
+        rows = {r["value"]: r for r in manifest["provenance"]["openai"]}
+        for host in additions:
+            self.assertEqual(rows[host]["type"], "domain")
+            self.assertEqual(rows[host]["status"], "user-requested" if host == "searchgpt.com" else "optional")
+        self.assertTrue((additions - {"searchgpt.com"}) <= set(manifest["enabled_optional"]))
+        self.assertTrue({"openai.org", "openaimerge.com", "o207216.ingest.us.sentry.io"}.isdisjoint(rows))
+
+    def test_optional_openai_hosts_can_be_disabled_without_losing_prior_entries(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            shutil.copytree(ROOT / "sources", root / "sources")
+            shutil.copyfile(ROOT / "tools.lock.json", root / "tools.lock.json")
+            (root / ".tools").mkdir()
+            (root / ".tools/sing-box").symlink_to(ROOT / ".tools/sing-box")
+            pending = {r["value"] for r in discovery_entries(root) if r["artifact"] == "openai"}
+            self.assertTrue({"openai.org", "o207216.ingest.us.sentry.io"} <= pending)
+            self.assertNotIn("o33249.ingest.us.sentry.io", pending)
+            path = root / "sources/policy.yaml"
+            policy = load(path)
+            policy["enabled_optional"] = []
+            write_json(path, policy)
+            rows = canonical(root)[0]["openai"]
+            for host in ("cdn.openaimerge.com", "searchgpt.com", "o33249.ingest.sentry.io", "o207216.ingest.sentry.io"):
+                self.assertTrue(covered({"type": "domain", "value": host}, rows))
+            for host in ("openaimerge.com", "api-oai-apne3.openaimerge.com", "o33249.ingest.us.sentry.io",
+                         "o207216.ingest.us.sentry.io", "openai.org", "www.searchgpt.com"):
+                self.assertFalse(covered({"type": "domain", "value": host}, rows))
+
     def test_reviewed_delta_from_v018(self):
-        if self.manifest["project_version"] != "0.1.19":
-            return
+        batch = self.batch if self.manifest["project_version"] == "0.1.19" else ROOT / "artifacts/v0.1.19"
         for name in ("openai", "anthropic", "anthropic-ip"):
             previous = load(ROOT / "artifacts/v0.1.18" / (name + ".json"))["rules"][0]
-            current = load(self.batch / (name + ".json"))["rules"][0]
+            current = load(batch / (name + ".json"))["rules"][0]
             if name == "openai":
                 old, new = set(previous.pop("ip_cidr")), set(current.pop("ip_cidr"))
                 self.assertEqual((len(old & new), len(new - old), len(old - new)), (396, 463, 27))

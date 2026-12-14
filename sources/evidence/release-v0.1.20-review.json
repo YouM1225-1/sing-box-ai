@@ -1,0 +1,37 @@
+{
+  "artifacts": {
+    "anthropic-ip.srs": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+    "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+    "openai.srs": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee"
+  },
+  "conclusion": "相对 v0.1.19 仅新增五个 Merge 区域 API、Codex 反馈及 SearchGPT 旧入口的精确主机。未采用整个父域。两份 Claude 规则和静态 IP 清单逐字节一致。独立集与网关组合已分别验证。",
+  "evidence": [
+    {
+      "path": "artifacts/v0.1.20-rc.1/SHA256SUMS",
+      "sha256": "447e7c4310f9aa627df6621940772c6c2637039170175f19a3f11371a3b719cd"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.20/review.json",
+      "sha256": "c9120d5748987d783d297e29bfbacc21752cd5c46e438a521c11e69d441a9fe5"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.20/before.json",
+      "sha256": "f74556ef22830e11cd197917db2b7a2e7a6542d7353a6de0a5111fcc07ff87ab"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.20/after.json",
+      "sha256": "c326b14aaf6dddad847f7d50d57672a058f49f5c253e542f9484512513a6f863"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.20/remote-probe.py",
+      "sha256": "5537e2ae80066853e723dedcf3d0c5a23f7f0e514a84cff6fe34e3e01efcb6f4"
+    }
+  ],
+  "kind": "semantic-diff-review",
+  "project_version": "0.1.20",
+  "reviewed_on": "2026-12-14",
+  "schema": 1,
+  "scope": "artifact-publication",
+  "status": "approved",
+  "unresolved_conflicts": []
+}

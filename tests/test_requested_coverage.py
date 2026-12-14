@@ -111,8 +111,10 @@ class RequestedCoverageTests(unittest.TestCase):
         shutil.copyfile(ROOT / "tools.lock.json", current / "tools.lock.json")
         (current / ".tools").mkdir()
         (current / ".tools/sing-box").symlink_to(ROOT / ".tools/sing-box")
-        selected = canonical(current, "candidate", dt.date(2026, 11, 22))[0]
+        selected = canonical(current, "candidate")[0]
+        initial = load(ROOT / "artifacts/v0.1.18/manifest.json")["provenance"]["anthropic"]
         for suffix in SUPPLEMENT_SUFFIXES:
+            self.assertTrue(covered({"type": "domain_suffix", "value": suffix}, initial))
             with self.subTest(suffix=suffix):
                 self.assertTrue(covered({"type": "domain_suffix", "value": suffix}, selected["anthropic"]))
                 self.assertTrue(reference_match(selected["anthropic"], domain=suffix))

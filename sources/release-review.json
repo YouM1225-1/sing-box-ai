@@ -2,21 +2,21 @@
   "artifacts": {
     "anthropic-ip.srs": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
     "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
-    "openai.srs": "b91453da63896f107a7a8f88f3f3ae24fedf04a0383013c5270be24854ddc704"
+    "openai.srs": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee"
   },
   "deployment_status": "pending",
   "integration_evidence": [],
   "operator_authorization": {
-    "path": "sources/evidence/release-v0.1.19-authorization.json",
-    "sha256": "a40834d838c80dcce6c1009344d9a1230da74f2ee049050f77dff10f08fba12a"
+    "path": "sources/evidence/release-v0.1.20-authorization.json",
+    "sha256": "0263a069c6a64194290b68a7c82817833fe007696970e13ce14f936c3c181d9a"
   },
-  "project_version": "0.1.19",
+  "project_version": "0.1.20",
   "schema": 2,
   "scope": "artifact-publication",
   "semantic_diff_review": {
-    "path": "sources/evidence/release-v0.1.19-review.json",
-    "sha256": "93102780bece9d0b6d4b523a502470ae4df4a9573602df07e417cc94f6b2c0c3"
+    "path": "sources/evidence/release-v0.1.20-review.json",
+    "sha256": "5bb6add49295d5e8ec70fbd79bc6af16a1cab2d5a5ce879deeba00a08d8643b2"
   },
   "status": "approved",
-  "unifi_export_sha256": "1eca4c48bbdc25e620fead424b6edc5e099a3837019dba3c6b908a0dcb04dc39"
+  "unifi_export_sha256": "b7f84a81cb52858286046a7562a41bc6a1d653ff7898e624a89f6a07b0d83e89"
 }

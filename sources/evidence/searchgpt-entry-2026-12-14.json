@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "kind": "user-instruction",
+  "scope": "website-coverage",
+  "confirmed_by": "maintainer",
+  "approved_on": "2026-12-14",
+  "statement": "维护者要求按本轮七个精确主机建议补齐并发布，其中包括搜索旧入口的首次请求。",
+  "website_url": "https://searchgpt.com/",
+  "artifact": "openai",
+  "direction": "destination",
+  "products": [
+    "openai-website-coverage"
+  ],
+  "excluded": [
+    "ntp"
+  ],
+  "rules": [
+    {
+      "type": "domain",
+      "value": "searchgpt.com"
+    }
+  ],
+  "service_usage_verified": false,
+  "consumer_validation": false,
+  "observation": {
+    "url": "https://searchgpt.com/",
+    "retrieved_at": "2026-12-14T11:01:42.549162+00:00",
+    "http_status": 302,
+    "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+    "bytes": 143,
+    "redirect": "https://chatgpt.com/search"
+  },
+  "scope_note": "只验证 HTTPS 首跳，未确认注册主体或普通搜索对该域名的依赖。"
+}

@@ -113,34 +113,6 @@ entries:
   first_seen: '2026-09-27'
   last_verified: null
   review_after: null
-- id: openai:domain:o33249.ingest.us.sentry.io
-  artifact: openai
-  value: o33249.ingest.us.sentry.io
-  type: domain
-  product:
-  - chatgpt-web
-  - chatgpt-clients
-  direction: destination
-  status: compatibility
-  shared_dependency: true
-  sources:
-  - kind: repository-history
-    reference: legacy-current-openai-srs
-  reason: Neither fixed community baseline nor the current official main allowlist includes this exact
-    endpoint; lack of listing does not prove retirement.
-  review_status: pending
-  evidence:
-  - kind: repository-history
-    reference: sources/upstream/legacy-openai-1f6e61c.srs
-    observed_on: '2026-09-27'
-    product:
-    - chatgpt-web
-    - chatgpt-clients
-    conclusion: Actual pinned legacy SRS includes this scope. Historical inclusion alone is not runtime
-      approval.
-  first_seen: '2026-09-27'
-  last_verified: null
-  review_after: null
 - id: openai:domain:openai-api.arkoselabs.com
   artifact: openai
   value: openai-api.arkoselabs.com
@@ -486,8 +458,9 @@ entries:
   sources:
   - kind: community-discovery
     reference: dlc-openai-org-discovery-20261019
-  reason: Community PR 4149 added this suffix, but ownership and current product-purpose
-    evidence remain unresolved. Discovery only; excluded from release selection.
+  - kind: community-discovery
+    reference: openai-coverage-review-20261214
+  reason: 官方代码确认归属，预发布用途已核实，未确认正式客户端需要整个后缀。
   review_status: pending
   evidence:
   - kind: community-discovery
@@ -497,8 +470,40 @@ entries:
     - chatgpt-web
     - chatgpt-clients
     - codex
-    conclusion: Pinned upstream inclusion and post-merge discussion were reviewed;
-      neither establishes a current runtime requirement or release approval.
+    conclusion: Pinned upstream inclusion and post-merge discussion were reviewed; neither establishes
+      a current runtime requirement or release approval.
+  - kind: community-discovery
+    reference: sources/discovery/openai-review-2026-12-14.json
+    observed_on: '2026-12-14'
+    product:
+    - chatgpt-web
+    - chatgpt-clients
+    - codex
+    conclusion: Codex 将其列为自有域。部分服务供预发布使用，生产页面许可不等于需要整个后缀。
   first_seen: '2026-10-19'
+  last_verified: null
+  review_after: null
+- id: openai:domain:o207216.ingest.us.sentry.io
+  artifact: openai
+  value: o207216.ingest.us.sentry.io
+  type: domain
+  product:
+  - chatgpt-web
+  direction: destination
+  status: compatibility
+  shared_dependency: true
+  sources:
+  - kind: community-discovery
+    reference: openai-coverage-review-20261214
+  reason: DLC 的区域变体，缺少该主机被 OpenAI 客户端调用的证据。
+  review_status: pending
+  evidence:
+  - kind: community-discovery
+    reference: sources/discovery/openai-review-2026-12-14.json
+    observed_on: '2026-12-14'
+    product:
+    - chatgpt-web
+    conclusion: 社区有收录。网络指引仅列同编号非区域地址，暂不纳入 OpenAI。
+  first_seen: '2026-12-14'
   last_verified: null
   review_after: null

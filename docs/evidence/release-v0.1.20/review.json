@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-14",
+  "discovery_only": [
+    "openai.org",
+    "o207216.ingest.us.sentry.io"
+  ],
+  "isolation": {
+    "all_listeners_closed": true,
+    "checks": {
+      "anthropic-": 24,
+      "cold-remote-": 4,
+      "independent-": 256,
+      "openai-": 66,
+      "original-order-": 600,
+      "response-ip-": 6
+    },
+    "external_srs": 39,
+    "matched_group": {
+      "api-oai-apne2.openaimerge.com": {
+        "00": "ai",
+        "01": "ai",
+        "10": "openai",
+        "11": "openai"
+      },
+      "api-oai-apne3.openaimerge.com": {
+        "00": "ai",
+        "01": "ai",
+        "10": "openai",
+        "11": "openai"
+      },
+      "api-oai-apse2.openaimerge.com": {
+        "00": "ai",
+        "01": "ai",
+        "10": "openai",
+        "11": "openai"
+      },
+      "api-oai-euw1.openaimerge.com": {
+        "00": "ai",
+        "01": "ai",
+        "10": "openai",
+        "11": "openai"
+      },
+      "api-oai-usw2.openaimerge.com": {
+        "00": "ai",
+        "01": "ai",
+        "10": "openai",
+        "11": "openai"
+      },
+      "o33249.ingest.us.sentry.io": {
+        "00": "anthropic",
+        "01": "anthropic",
+        "10": "openai",
+        "11": "openai"
+      },
+      "searchgpt.com": {
+        "00": "ai",
+        "01": "ai",
+        "10": "openai",
+        "11": "openai"
+      }
+    },
+    "order": "OpenAI and Claude in that order, 0 = prior, 1 = candidate",
+    "processes": 20,
+    "requests": 956
+  },
+  "limits": "本机隔离验证覆盖产品匹配与组合优先级。未执行账号登录、连接器授权或反馈上传。",
+  "openai_exact_added": [
+    "api-oai-apne2.openaimerge.com",
+    "api-oai-apne3.openaimerge.com",
+    "api-oai-apse2.openaimerge.com",
+    "api-oai-euw1.openaimerge.com",
+    "api-oai-usw2.openaimerge.com",
+    "o33249.ingest.us.sentry.io",
+    "searchgpt.com"
+  ],
+  "prepublication_loopback_probe": {
+    "passed": true,
+    "primary": 927,
+    "source": 8
+  },
+  "previous": "v0.1.19",
+  "removed": [],
+  "tests": {
+    "native": 6734,
+    "unit": 111,
+    "unit_skips": 0
+  },
+  "unchanged": [
+    "other OpenAI rules",
+    "anthropic.srs",
+    "anthropic-ip.srs",
+    "unifi/ipv4.txt",
+    "unifi/ipv6.txt"
+  ],
+  "upstream_review": {
+    "path": "sources/discovery/openai-review-2026-12-14.json",
+    "sha256": "419586c3d7288e4c7fa23df961dd699929978bd87eb9b66426ce69511f764ab2"
+  },
+  "version": "0.1.20"
+}

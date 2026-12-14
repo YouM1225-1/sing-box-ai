@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "merge-connectors-source",
+  "kind": "official-source-record",
+  "url": "https://cdn.openaimerge.com/",
+  "retrieved_at": "2026-12-14T11:01:42.090905+00:00",
+  "extraction_method": "提取 HTTPS 响应头中 connect-src 允许的区域主机。策略值去掉首尾空白后按 ASCII 计算摘要，正文单独记录。",
+  "original_response": {
+    "sha256": "07e21ee02c98ba200f6e66c36e0da0a998813871ac3b34b7c3caaebb55c61979",
+    "bytes": 254,
+    "content_format": "html",
+    "is_original_html": true
+  },
+  "full_page_redistributed": false,
+  "rights": "仅保留主机事实、定位和摘要。",
+  "facts": [
+    {
+      "value": "api-oai-apne2.openaimerge.com",
+      "locator": "HTTP Content-Security-Policy / connect-src",
+      "scope": "Merge Link 的浏览器策略允许该区域 API。按可选连接器范围启用，具体租户使用情况未实测。"
+    },
+    {
+      "value": "api-oai-apne3.openaimerge.com",
+      "locator": "HTTP Content-Security-Policy / connect-src",
+      "scope": "Merge Link 的浏览器策略允许该区域 API。按可选连接器范围启用，具体租户使用情况未实测。"
+    },
+    {
+      "value": "api-oai-apse2.openaimerge.com",
+      "locator": "HTTP Content-Security-Policy / connect-src",
+      "scope": "Merge Link 的浏览器策略允许该区域 API。按可选连接器范围启用，具体租户使用情况未实测。"
+    },
+    {
+      "value": "api-oai-euw1.openaimerge.com",
+      "locator": "HTTP Content-Security-Policy / connect-src",
+      "scope": "Merge Link 的浏览器策略允许该区域 API。按可选连接器范围启用，具体租户使用情况未实测。"
+    },
+    {
+      "value": "api-oai-usw2.openaimerge.com",
+      "locator": "HTTP Content-Security-Policy / connect-src",
+      "scope": "Merge Link 的浏览器策略允许该区域 API。按可选连接器范围启用，具体租户使用情况未实测。"
+    }
+  ],
+  "content_security_policy": {
+    "sha256": "4f74d363fdc0599b62acef23ae2ba4245c50d8a904d1d4017d863b8ece39d595",
+    "bytes": 552,
+    "directive": "connect-src"
+  },
+  "related": [
+    "https://openai.com/policies/sub-processor-list/",
+    "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
+    "https://cdn.openaimerge.com/internal_root.js"
+  ]
+}

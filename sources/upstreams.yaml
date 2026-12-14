@@ -482,3 +482,56 @@ archives:
   sha256: 33e84c23787b50b967c31d698f539042df8811e1cb1715c9da253510204fd6cf
   observed_on: '2026-11-21'
   method: direct-user-instruction-for-shared-service-supplement-and-republication
+- id: merge-connectors
+  kind: official
+  path: sources/official/merge-connectors.json
+  url: https://cdn.openaimerge.com/
+  sha256: 87dba92f30df5eba4093d8da3722a1c762222c0917c6d427524a0be17e9268b9
+  retrieved_at: '2026-12-14T11:01:42.090905+00:00'
+  method: reviewed-structured-facts
+  last_reviewed_at: '2026-12-14T11:01:42.090905+00:00'
+  raw_reference: merge-connectors-source
+- id: merge-connectors-source
+  kind: official-source-record
+  path: sources/official/source-records/merge-connectors.json
+  url: https://cdn.openaimerge.com/
+  sha256: ba5180d199cbea4172b3bf474ef5dadf216a4036f3682e168b98ffd5e530cc38
+  retrieved_at: '2026-12-14T11:01:42.090905+00:00'
+  method: 提取 HTTPS 响应头中 connect-src 允许的区域主机。策略值去掉首尾空白后按 ASCII 计算摘要，正文单独记录。
+  format: functional-endpoint-facts-json
+  original_response_sha256: 07e21ee02c98ba200f6e66c36e0da0a998813871ac3b34b7c3caaebb55c61979
+- id: codex-feedback
+  kind: official
+  path: sources/official/codex-feedback.json
+  url: https://raw.githubusercontent.com/openai/codex/50c90d2e9294930c2a5ee77eb106498f1e2a096e/codex-rs/feedback/src/lib.rs
+  sha256: 0c89a74a58ce947bf6fffb12222cf2f9b05b4de65df87f79d387ea2e01fc34f1
+  retrieved_at: '2026-12-14T11:01:42.348481+00:00'
+  method: reviewed-structured-facts
+  last_reviewed_at: '2026-12-14T11:01:42.348481+00:00'
+  raw_reference: codex-feedback-source
+  commit: 50c90d2e9294930c2a5ee77eb106498f1e2a096e
+- id: codex-feedback-source
+  kind: official-source-record
+  path: sources/official/source-records/codex-feedback.json
+  url: https://raw.githubusercontent.com/openai/codex/50c90d2e9294930c2a5ee77eb106498f1e2a096e/codex-rs/feedback/src/lib.rs
+  sha256: feedde383b7778a6056792b8ed55bb2e88a44c94b55f3716b2c43b5c6c81d1bd
+  retrieved_at: '2026-12-14T11:01:42.348481+00:00'
+  method: 提取已发布源码中的反馈主机及引用位置。
+  format: functional-endpoint-facts-json
+  original_response_sha256: eb1d205c650687d9bb842d2f58c8e29bb66121154bb069dbb6cb8b96d005fa30
+  commit: 50c90d2e9294930c2a5ee77eb106498f1e2a096e
+- id: searchgpt-entry-coverage
+  kind: user-instruction
+  path: sources/evidence/searchgpt-entry-2026-12-14.json
+  url: https://searchgpt.com/
+  sha256: 490e706d8299c5d05d6731718d0806ab7f3b96f4050d44d180ac36a8bf67b736
+  observed_on: '2026-12-14'
+  method: 本轮明确选择的兼容入口，附首次响应观察。
+- id: openai-coverage-review-20261214
+  kind: community-discovery
+  path: sources/discovery/openai-review-2026-12-14.json
+  url: https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/openai
+  sha256: 419586c3d7288e4c7fa23df961dd699929978bd87eb9b66426ce69511f764ab2
+  observed_on: '2026-12-14'
+  commit: e96d9407f8fab68950769407ffcc0b0aa44cc2d2
+  method: 对照 DLC、官方源代码及公开浏览器策略。

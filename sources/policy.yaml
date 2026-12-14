@@ -15,6 +15,12 @@ features:
 - claude-support
 - claude-identity-verification
 enabled_optional:
+- api-oai-apne2.openaimerge.com
+- api-oai-apne3.openaimerge.com
+- api-oai-apse2.openaimerge.com
+- api-oai-euw1.openaimerge.com
+- api-oai-usw2.openaimerge.com
+- o33249.ingest.us.sentry.io
 - fonts.googleapis.com
 - fonts.gstatic.com
 - http-intake.logs.us5.datadoghq.com

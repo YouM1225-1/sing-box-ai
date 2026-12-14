@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "merge-connectors",
+  "url": "https://cdn.openaimerge.com/",
+  "retrieved_at": "2026-12-14T11:01:42.090905+00:00",
+  "method": "提取 HTTPS 响应头中 connect-src 允许的区域主机。策略值去掉首尾空白后按 ASCII 计算摘要，正文单独记录。",
+  "raw_reference": "merge-connectors-source",
+  "raw_sha256": "ba5180d199cbea4172b3bf474ef5dadf216a4036f3682e168b98ffd5e530cc38",
+  "locators": [
+    "HTTP Content-Security-Policy / connect-src"
+  ],
+  "last_reviewed_at": "2026-12-14T11:01:42.090905+00:00",
+  "original_response_sha256": "07e21ee02c98ba200f6e66c36e0da0a998813871ac3b34b7c3caaebb55c61979",
+  "scope": "Merge Link 的浏览器策略允许该区域 API。按可选连接器范围启用，具体租户使用情况未实测。",
+  "facts": [
+    {
+      "artifact": "openai",
+      "value": "api-oai-apne2.openaimerge.com",
+      "type": "domain",
+      "product": [
+        "chatgpt-web"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "openai",
+      "value": "api-oai-apne3.openaimerge.com",
+      "type": "domain",
+      "product": [
+        "chatgpt-web"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "openai",
+      "value": "api-oai-apse2.openaimerge.com",
+      "type": "domain",
+      "product": [
+        "chatgpt-web"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "openai",
+      "value": "api-oai-euw1.openaimerge.com",
+      "type": "domain",
+      "product": [
+        "chatgpt-web"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    },
+    {
+      "artifact": "openai",
+      "value": "api-oai-usw2.openaimerge.com",
+      "type": "domain",
+      "product": [
+        "chatgpt-web"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    }
+  ]
+}

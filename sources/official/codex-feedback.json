@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "codex-feedback",
+  "url": "https://raw.githubusercontent.com/openai/codex/50c90d2e9294930c2a5ee77eb106498f1e2a096e/codex-rs/feedback/src/lib.rs",
+  "retrieved_at": "2026-12-14T11:01:42.348481+00:00",
+  "method": "提取已发布源码中的反馈主机及引用位置。",
+  "raw_reference": "codex-feedback-source",
+  "raw_sha256": "feedde383b7778a6056792b8ed55bb2e88a44c94b55f3716b2c43b5c6c81d1bd",
+  "locators": [
+    "codex-rs/feedback/src/lib.rs L64–65, L628–641"
+  ],
+  "last_reviewed_at": "2026-12-14T11:01:42.348481+00:00",
+  "original_response_sha256": "eb1d205c650687d9bb842d2f58c8e29bb66121154bb069dbb6cb8b96d005fa30",
+  "scope": "Codex 可选反馈上传使用该 Sentry 主机。只匹配该名称，不要求普通推理启用反馈。",
+  "facts": [
+    {
+      "artifact": "openai",
+      "value": "o33249.ingest.us.sentry.io",
+      "type": "domain",
+      "product": [
+        "codex"
+      ],
+      "direction": "destination",
+      "status": "optional",
+      "shared_dependency": true
+    }
+  ]
+}

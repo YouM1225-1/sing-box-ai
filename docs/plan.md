@@ -1,6 +1,6 @@
 # sing-box-ai 维护与发布
 
-修订 1.48，2026-12-14。用 [VERSION](../VERSION)、[发行归档](../artifacts/) 和 [GitHub Release](https://github.com/YouM1225-1/sing-box-ai/releases) 核对各自的版本。旧版执行记录随历史提交和[证据目录](evidence/)保留。
+修订 1.49，2026-12-14。用 [VERSION](../VERSION)、[发行归档](../artifacts/) 和 [GitHub Release](https://github.com/YouM1225-1/sing-box-ai/releases) 核对各自的版本。旧版执行记录随历史提交和[证据目录](evidence/)保留。
 
 <a id="scope"></a>
 ## 1. 输出与范围
@@ -25,7 +25,7 @@
 
 完整清单以 [OpenAI](../sources/openai.yaml)、[Anthropic](../sources/anthropic.yaml)、[来源地址](../sources/anthropic-ip.yaml) 和 [官方事实](../sources/official/) 为准。完整选取结果及逐条来源见对应批次 manifest 的 `provenance`，精简后的匹配表达式见同批 JSON。合并等价表达式时保留来源证据。共享依赖和用户明确指定的宽范围必须能与官方最小要求区分。
 
-- 对照 OpenAI 网络、登录、WebSocket、Codex 发布和安装要求。Voice 原始 JSON、事实与选取列表逐项相等，地址族、前缀或格式变化需复审。
+- 对照 OpenAI 网络、登录、WebSocket、Codex 发布和安装要求。连接器取页面策略的明确主机，反馈取固定版源码，搜索旧入口按已选择的首跳处理。Voice 原始 JSON、事实与选取列表逐项相等，地址族、前缀或格式变化需复审。
 - 核对 Claude Code、Desktop、API 与支持服务。服务端出站地址按来源方向登记。用户独立选择的目的网段可能覆盖同一地址，需单独验证两个方向。
 - 更新来源时保留原始定位、采集时间和摘要。在线发现与离线构建分离。修改工具链时同步锁文件、Go 模块、许可说明和两种读取路径的回归。
 
@@ -37,12 +37,12 @@
 ## 5. 消费者验证
 
 ```bash
-python tests/consumer_durability.py --candidate "$batch" --baseline artifacts/v0.1.18 --output "$(mktemp -d)/consumer"
+python tests/consumer_durability.py --candidate "$batch" --baseline artifacts/v0.1.19 --output "$(mktemp -d)/consumer"
 ```
 
 基准取本批开始前的正式版本。需要原序测试时加 `--config "$CONFIG"`，指定可信网关配置。完整外部规则集通过 HTTPS 获取，也可用 `--fixture-cache` 复用上次输出的 fixtures 及相邻摘要。保留 DNS 与路由顺序，用本机回环替身接收出站，仅替换依赖真实桥接的 ICMP 槽位。不得将生成的部署配置副本提交到公开仓库。
 
-同时检查独立规则、移除规则、前置直连或拒绝、响应地址、旧新混合加载与冷启动。检查具体命中位置，尤其是 GitHub、Google 字体、Challenge 等共有依赖。仅观察到默认代理不足以证明产品规则生效。拒绝 IPv6、DNS 记录类型和实际出口由消费者控制。
+同时检查独立规则、移除规则、前置直连或拒绝、响应地址、旧新混合加载与冷启动。检查具体命中位置，遇到 Sentry 等交叉匹配，按独立规则、外部 AI 列表和实际命中下标区分。仅观察到默认代理不足以证明产品规则生效。拒绝 IPv6、DNS 记录类型和实际出口由消费者控制。
 
 <a id="build"></a>
 ## 6. 构建、验证与发布契约
@@ -69,4 +69,4 @@ python tests/consumer_durability.py --candidate "$batch" --baseline artifacts/v0
 <a id="execution"></a>
 ## 7. 本批执行记录
 
-见 [v0.1.19 审计](audit-2026-12-14.md)，[上次发布](evidence/release-v0.1.18/README.md) 和[当前证据](evidence/release-v0.1.19/)。
+见 [v0.1.20 审计](audit-v0.1.20.md)、[上次发布](evidence/release-v0.1.19/README.md)和[当前证据](evidence/release-v0.1.20/)。

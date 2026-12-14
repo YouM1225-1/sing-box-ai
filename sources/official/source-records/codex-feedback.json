@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "codex-feedback-source",
+  "kind": "official-source-record",
+  "url": "https://raw.githubusercontent.com/openai/codex/50c90d2e9294930c2a5ee77eb106498f1e2a096e/codex-rs/feedback/src/lib.rs",
+  "retrieved_at": "2026-12-14T11:01:42.348481+00:00",
+  "extraction_method": "提取已发布源码中的反馈主机及引用位置。",
+  "original_response": {
+    "sha256": "eb1d205c650687d9bb842d2f58c8e29bb66121154bb069dbb6cb8b96d005fa30",
+    "bytes": 41574,
+    "content_format": "rust-source",
+    "is_original_html": false
+  },
+  "full_page_redistributed": false,
+  "rights": "仅保留主机事实、定位和摘要。",
+  "facts": [
+    {
+      "value": "o33249.ingest.us.sentry.io",
+      "locator": "codex-rs/feedback/src/lib.rs L64–65, L628–641",
+      "scope": "Codex 可选反馈上传使用该 Sentry 主机。只匹配该名称，不要求普通推理启用反馈。"
+    }
+  ],
+  "source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e"
+}
