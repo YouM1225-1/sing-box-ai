@@ -266,9 +266,63 @@
     },
     {
       "artifact": "anthropic",
+      "output": "api.stripe.com",
+      "type": "domain",
+      "value": "api.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "billing.stripe.com",
+      "type": "domain",
+      "value": "billing.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-ap1-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-ap1-datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-ap2-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-ap2-datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-datadoghq.eu",
+      "type": "domain",
+      "value": "browser-intake-datadoghq.eu"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-ddog-gov.com",
+      "type": "domain",
+      "value": "browser-intake-ddog-gov.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-us3-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-us3-datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "browser-intake-us5-datadoghq.com",
+      "type": "domain",
+      "value": "browser-intake-us5-datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
       "output": "cdn.jsdelivr.net",
       "type": "domain",
       "value": "cdn.jsdelivr.net"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "cdn.plot.ly",
+      "type": "domain",
+      "value": "cdn.plot.ly"
     },
     {
       "artifact": "anthropic",
@@ -278,15 +332,39 @@
     },
     {
       "artifact": "anthropic",
+      "output": "cdn.usefathom.com",
+      "type": "domain",
+      "value": "cdn.usefathom.com"
+    },
+    {
+      "artifact": "anthropic",
       "output": "cdnjs.cloudflare.com",
       "type": "domain",
       "value": "cdnjs.cloudflare.com"
     },
     {
       "artifact": "anthropic",
+      "output": "challenges.cloudflare.com",
+      "type": "domain",
+      "value": "challenges.cloudflare.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "checkout.stripe.com",
+      "type": "domain",
+      "value": "checkout.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
       "output": "code.jquery.com",
       "type": "domain",
       "value": "code.jquery.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "downloads.intercomcdn.com",
+      "type": "domain",
+      "value": "downloads.intercomcdn.com"
     },
     {
       "artifact": "anthropic",
@@ -320,9 +398,45 @@
     },
     {
       "artifact": "anthropic",
+      "output": "http-intake.logs.us5.datadoghq.com",
+      "type": "domain",
+      "value": "http-intake.logs.us5.datadoghq.com"
+    },
+    {
+      "artifact": "anthropic",
       "output": "ipify.org",
       "type": "domain",
       "value": "ipify.org"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "js.intercomcdn.com",
+      "type": "domain",
+      "value": "js.intercomcdn.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "js.stripe.com",
+      "type": "domain",
+      "value": "js.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "lupk8zyo.messenger.intercom-chat.com",
+      "type": "domain",
+      "value": "lupk8zyo.messenger.intercom-chat.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "m.stripe.com",
+      "type": "domain",
+      "value": "m.stripe.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "r.stripe.com",
+      "type": "domain",
+      "value": "r.stripe.com"
     },
     {
       "artifact": "anthropic",
@@ -338,6 +452,18 @@
     },
     {
       "artifact": "anthropic",
+      "output": "servd-anthropic-website.b-cdn.net",
+      "type": "domain",
+      "value": "servd-anthropic-website.b-cdn.net"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "static.intercomassets.com",
+      "type": "domain",
+      "value": "static.intercomassets.com"
+    },
+    {
+      "artifact": "anthropic",
       "output": "storage.googleapis.com",
       "type": "domain",
       "value": "storage.googleapis.com"
@@ -350,9 +476,39 @@
     },
     {
       "artifact": "anthropic",
+      "output": "widget.intercom.io",
+      "type": "domain",
+      "value": "widget.intercom.io"
+    },
+    {
+      "artifact": "anthropic",
       "output": "ant.dev",
       "type": "domain_suffix",
       "value": "ant.dev"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "anthropic-com.ghost.io",
+      "type": "domain_suffix",
+      "value": "anthropic-com.ghost.io"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "anthropic.auth0.com",
+      "type": "domain_suffix",
+      "value": "anthropic.auth0.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "anthropic.com",
+      "type": "domain_suffix",
+      "value": "anthropic.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "anthropic.com.cdn.cloudflare.net",
+      "type": "domain_suffix",
+      "value": "anthropic.com.cdn.cloudflare.net"
     },
     {
       "artifact": "anthropic",
@@ -371,6 +527,54 @@
       "output": "clau.de",
       "type": "domain_suffix",
       "value": "clau.de"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.ai",
+      "type": "domain_suffix",
+      "value": "claude.ai"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.app",
+      "type": "domain_suffix",
+      "value": "claude.app"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.com",
+      "type": "domain_suffix",
+      "value": "claude.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.dev",
+      "type": "domain_suffix",
+      "value": "claude.dev"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claudemcpclient.com",
+      "type": "domain_suffix",
+      "value": "claudemcpclient.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claudemcpcontent.com",
+      "type": "domain_suffix",
+      "value": "claudemcpcontent.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claudeusercontent.com",
+      "type": "domain_suffix",
+      "value": "claudeusercontent.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "datadoghq.com",
+      "type": "domain_suffix",
+      "value": "datadoghq.com"
     },
     {
       "artifact": "anthropic",
@@ -434,6 +638,30 @@
     },
     {
       "artifact": "anthropic",
+      "output": "sentry.io",
+      "type": "domain_suffix",
+      "value": "sentry.io"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "servd-anthropic-website.b-cdn.net",
+      "type": "domain_suffix",
+      "value": "servd-anthropic-website.b-cdn.net"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "sift.com",
+      "type": "domain_suffix",
+      "value": "sift.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "siftscience.com",
+      "type": "domain_suffix",
+      "value": "siftscience.com"
+    },
+    {
+      "artifact": "anthropic",
       "output": "statsig.com",
       "type": "domain_suffix",
       "value": "statsig.com"
@@ -481,18 +709,19 @@
       "value": "yoti.com"
     }
   ],
+  "domain_source": "Selected destination provenance verified against the canonical JSON",
   "excluded_source_artifact": "anthropic-ip.srs",
-  "export_version": 1,
+  "export_version": 2,
   "files": {
     "domains.txt": {
-      "bytes": 1409,
-      "entries": 75,
-      "sha256": "f2a3c80b28f8ea7787f47039ed389f1e6a524bb4f4e7dce22421242236dd9b54"
+      "bytes": 2148,
+      "entries": 110,
+      "sha256": "a2ed2ea1e839fd270745faa29430157557412bd4413ea22cb9d6ba7430282906"
     },
     "ipv4.txt": {
-      "bytes": 5976,
-      "entries": 427,
-      "sha256": "01d89a7a8ffd96375ed7175819164f938c852af11fc98695d2a9aec9721493c0"
+      "bytes": 12072,
+      "entries": 863,
+      "sha256": "3ed54b20a809ed991f60e575d38836b4d470ddd0ef8cc1107e5b0fd9d639f42a"
     },
     "ipv6.txt": {
       "bytes": 15,
@@ -505,7 +734,8 @@
     "suffix 前导点去除；可能扩大 apex 范围；regex/keyword 明列为未导出。",
     "保留目的规则的共享依赖与宽网段；不是纯官方最窄 IP 集合。",
     "静态导入需要手动同步；外部列表是否自动更新须在目标环境验证。",
-    "生成、发布或控制器接受不代表实际阻断、DNS、IPv6、防绕过或重启验收。"
+    "生成、发布或控制器接受不代表实际阻断、DNS、IPv6、防绕过或重启验收。",
+    "精确域名导入后可能连同子域一起生效。"
   ],
   "omitted": [
     {
@@ -546,11 +776,11 @@
   ],
   "schema": 1,
   "source_artifacts": {
-    "anthropic.json": "580c87a6dea582407ba8fc693f1d2cbd0bb460492cdd18d0457e11a2f6c3abd3",
-    "anthropic.srs": "f49fda58dd9d5f240dc7d332bf093d9aa07966e15fbb881b08ffd760742ee345",
-    "openai.json": "84f76adbbc3cd2786d921d3d410b28fe05ddebe63a3dc2c9302d093a436ce4b2",
-    "openai.srs": "926a8e1385b8007855f29413a2bba265e49aa796e5124e6cb3ea80aa964ecb5e"
+    "anthropic.json": "6fad5424548c5e57ee6a14caf206c971328cfb3c377293d91cfa839e522df6b2",
+    "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+    "openai.json": "37a6994cbfe54d902ed1c80c568eda97512ecc958032d42a869116ff5f9a7dca",
+    "openai.srs": "b91453da63896f107a7a8f88f3f3ae24fedf04a0383013c5270be24854ddc704"
   },
   "source_build_mode": "release",
-  "source_project_version": "0.1.18"
+  "source_project_version": "0.1.19"
 }
