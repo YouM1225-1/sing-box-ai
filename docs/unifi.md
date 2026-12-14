@@ -29,3 +29,18 @@
 初测其余 24 次 TCP 尝试均出现在 WAN。复测按入口、出口和每次尝试的域名规则丢包计数交叉确认。未测试完整的直连 HTTPS 或 QUIC 会话。
 
 [网关 DNS 学习](https://thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html)依赖网关实际处理的查询。定期预解析是该环境单独部署的措施，不随静态列表分发。它能缩短部分漏拦窗口，无法覆盖所有缓存地址、解析差异、节点离线或网关重载。将本轮共享地址永久加入静态表可能影响无关站点，因此双栈清单保持不变。
+
+## 分组预解析与应用阻断
+
+2026-12-14 复测。静态导出仍为 v0.1.20。下列试验依赖现场网关和 DNS 路径，导入三个文本文件不会自动部署定时任务或[应用过滤](https://help.ui.com/hc/en-us/articles/28314415752727-Application-Filtering-in-UniFi)。
+
+在上述七项之后单独校验 `files.openai.com`、`oaistatic.com`、`oaistatsig.com` 和 `downloads.claude.ai`。首尾两项由原有父域覆盖。参见 [OpenAI 网络指南](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)和 [Claude Code 下载依赖](https://code.claude.com/docs/en/network-config)。两组共 11 个精确主机，每轮 22 个 A 和 AAAA 查询。预检结果一致、地址未与代理和解析器冲突时才向网关查询。网关若返回不同地址，停止后续查询，已返回的地址仍可能被学习。
+
+| 测试范围 | 观察结果 |
+|---|---|
+| 11 个预解析名称 | 去重后 IPv4、IPv6 各 12 个地址。按名称和地址组合计数，40 次 TCP 和 40 次空 UDP 均在网关入口可见，出口未见，域名规则的丢包计数增加 80 |
+| `chatgpt.com`、`ws.chatgpt.com`、`chat.openai.com` | 启用单独的 ChatGPT 应用规则后，12 个双栈样本的 TCP SYN 均已出 WAN，并完成建连。网关入口可见 TLS 握手数据，出口未见，应用规则丢包计数增加 |
+| `api.openai.com` | 同一应用规则下，2 个 IPv4 和 2 个 IPv6 样本均有 TLS 握手数据出网，随后连接重置。不能据此认定 API 直连已被阻断 |
+| 正常代理 | 以上 15 个名称共 28 个 IPv4 组合均通过证书校验，活动连接匹配对应的 OpenAI 或 Anthropic 代理规则 |
+
+四个核心入口的解析路径存在分歧，未加入预解析。应用识别可能晚于建连。复测时应分开核对入口、出口、规则命中与证书校验结果。空 UDP 样本无法证明完整 QUIC 会话的结果。本次不涉及登录、语音或业务内容。
