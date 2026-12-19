@@ -1,0 +1,127 @@
+{
+  "assets": [
+    {
+      "digest": "sha256:8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+      "name": "anthropic-ip.srs",
+      "size": 44
+    },
+    {
+      "digest": "sha256:ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+      "name": "anthropic.srs",
+      "size": 579
+    },
+    {
+      "digest": "sha256:baf9ae554886b22a5c97fa0dcd2a23684c664f7615a7c7cb04ead21a26bc99dd",
+      "name": "manifest.json",
+      "size": 618087
+    },
+    {
+      "digest": "sha256:f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee",
+      "name": "openai.srs",
+      "size": 3547
+    },
+    {
+      "digest": "sha256:90b4d2429848155540fae4c7e45f1b50599959207d0f8973421cee0866c72355",
+      "name": "SHA256SUMS",
+      "size": 410
+    },
+    {
+      "digest": "sha256:8dd33ebbd08cf60b7d2b5fbabf245a030213e7665240ad20b07834c281b59f2c",
+      "name": "sing-box-ai-v0.1.21.zip",
+      "size": 9243133
+    }
+  ],
+  "byte_identical_downloads": {
+    "anonymous_fixed": 6,
+    "anonymous_latest": 6,
+    "authenticated_draft": 6
+  },
+  "draft": false,
+  "fixed": {
+    "assets": {
+      "anthropic": {
+        "bytes": 579,
+        "cache_contains_complete_expected_srs": true,
+        "final_hostname": "release-assets.githubusercontent.com",
+        "http_status": 200,
+        "native_update_logged": true,
+        "sha256": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+        "url": "https://github.com/YouM1225-1/sing-box-ai/releases/download/v0.1.21/anthropic.srs"
+      },
+      "anthropic-ip": {
+        "bytes": 44,
+        "cache_contains_complete_expected_srs": true,
+        "final_hostname": "release-assets.githubusercontent.com",
+        "http_status": 200,
+        "native_update_logged": true,
+        "sha256": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+        "url": "https://github.com/YouM1225-1/sing-box-ai/releases/download/v0.1.21/anthropic-ip.srs"
+      },
+      "openai": {
+        "bytes": 3547,
+        "cache_contains_complete_expected_srs": true,
+        "final_hostname": "release-assets.githubusercontent.com",
+        "http_status": 200,
+        "native_update_logged": true,
+        "sha256": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee",
+        "url": "https://github.com/YouM1225-1/sing-box-ai/releases/download/v0.1.21/openai.srs"
+      }
+    },
+    "binary_sha256": "61f2cd555e2340a9965677962574d040c92312941959916cee75c3db40f5cfee",
+    "exit": 0,
+    "listeners_closed": 2,
+    "native_started": true,
+    "passed": true,
+    "primary_request_count": 947,
+    "script_sha256": "4c550afc1f0586c8b1b5e10817a7bdaaf09b0aa3495156c1d243b399c6a79c1b",
+    "source_direction_request_count": 18,
+    "timestamp_utc": "2026-12-19T04:20:01.853087+00:00"
+  },
+  "html_url": "https://github.com/YouM1225-1/sing-box-ai/releases/tag/v0.1.21",
+  "id": 488769248,
+  "latest": {
+    "assets": {
+      "anthropic": {
+        "bytes": 579,
+        "cache_contains_complete_expected_srs": true,
+        "final_hostname": "release-assets.githubusercontent.com",
+        "http_status": 200,
+        "native_update_logged": true,
+        "sha256": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+        "url": "https://github.com/YouM1225-1/sing-box-ai/releases/latest/download/anthropic.srs"
+      },
+      "anthropic-ip": {
+        "bytes": 44,
+        "cache_contains_complete_expected_srs": true,
+        "final_hostname": "release-assets.githubusercontent.com",
+        "http_status": 200,
+        "native_update_logged": true,
+        "sha256": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+        "url": "https://github.com/YouM1225-1/sing-box-ai/releases/latest/download/anthropic-ip.srs"
+      },
+      "openai": {
+        "bytes": 3547,
+        "cache_contains_complete_expected_srs": true,
+        "final_hostname": "release-assets.githubusercontent.com",
+        "http_status": 200,
+        "native_update_logged": true,
+        "sha256": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee",
+        "url": "https://github.com/YouM1225-1/sing-box-ai/releases/latest/download/openai.srs"
+      }
+    },
+    "binary_sha256": "61f2cd555e2340a9965677962574d040c92312941959916cee75c3db40f5cfee",
+    "exit": 0,
+    "listeners_closed": 2,
+    "native_started": true,
+    "passed": true,
+    "primary_request_count": 947,
+    "script_sha256": "4c550afc1f0586c8b1b5e10817a7bdaaf09b0aa3495156c1d243b399c6a79c1b",
+    "source_direction_request_count": 18,
+    "timestamp_utc": "2026-12-19T04:20:46.125037+00:00"
+  },
+  "prerelease": false,
+  "published_at": "2026-12-19T04:19:39Z",
+  "source_commit": "ba8b8f9c16c88f94b0b5bff1961d4b25415c454b",
+  "tag": "v0.1.21",
+  "tag_commit": "06ad8e96fc2055d4256f555f3b99208ccffc1490"
+}
