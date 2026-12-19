@@ -1,0 +1,17 @@
+{
+  "artifacts": {
+    "anthropic-ip.srs": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+    "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+    "openai.srs": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee"
+  },
+  "authorized_on": "2026-12-19",
+  "deployment_authorized": false,
+  "instruction": "维护者在 Claude Duet 专项核查、对抗性审计和实施后明确要求发布。按补丁版本递增至 v0.1.21。",
+  "kind": "operator-authorization",
+  "limitations": [
+    "授权限本次仓库和 GitHub 发行资产。未授权部署设备、安装定时任务或执行账户业务。"
+  ],
+  "project_version": "0.1.21",
+  "schema": 1,
+  "scope": "artifact-publication"
+}

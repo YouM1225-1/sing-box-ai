@@ -1,0 +1,41 @@
+{
+  "artifacts": {
+    "anthropic-ip.srs": "8c8ce46eb60f19722bb7e3f4b789e03b660ceb44b6ae87aa0bcda528fb10b15c",
+    "anthropic.srs": "ff1456f2f1436bc054e420101b5e2ffc55b3f39861c3d34fcb8ad818514c7ee1",
+    "openai.srs": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee"
+  },
+  "conclusion": "三份 SRS、源规则 JSON 和 UniFi 双栈地址文本与 v0.1.20 一致。新增 Duet 入口来源记录，UniFi 仅多列 downloads.claude.ai。Link 默认关闭。动态来源工具独立运行，SAIL 样本仅用于审计和回归。",
+  "evidence": [
+    {
+      "path": "artifacts/v0.1.21-rc.1/SHA256SUMS",
+      "sha256": "1e7972337b30a29ae1b1330dab8b89987bce022170e5a1aec692952ae613a364"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.21/review.json",
+      "sha256": "b53fadea91c776064b57fde480102cc69a66b113cc2de2a4394df99ecf57a157"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.21/before.json",
+      "sha256": "998b8ac324cef4c55fa29fe86f7e38b0a9cac6b771ad02f9e332363f85c1a949"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.21/after.json",
+      "sha256": "8204a02becd2ce71ce7eb6c9e2581dc4bfe44322075c9bc5211bc29b389e1d10"
+    },
+    {
+      "path": "docs/evidence/release-v0.1.21/remote-probe.py",
+      "sha256": "4c550afc1f0586c8b1b5e10817a7bdaaf09b0aa3495156c1d243b399c6a79c1b"
+    },
+    {
+      "path": "docs/claude-duet-2026-12-19.md",
+      "sha256": "5b37463455aa141b73122273a9918db0e88795564da617d1e58cae4d5beb08f2"
+    }
+  ],
+  "kind": "semantic-diff-review",
+  "project_version": "0.1.21",
+  "reviewed_on": "2026-12-19",
+  "schema": 1,
+  "scope": "artifact-publication",
+  "status": "approved",
+  "unresolved_conflicts": []
+}

@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-19",
+  "candidate_commit": "78e8e1e5b4f2af5be7bc309fbe0b50a5443a2f2f",
+  "disabled_optional": [
+    "app.link.com"
+  ],
+  "excluded": [
+    "duet keyword",
+    "link.com suffix",
+    "shop.app suffix",
+    "dynamic browser sources as destinations"
+  ],
+  "isolation": {
+    "all_listeners_closed": true,
+    "checks": {
+      "anthropic-": 24,
+      "cold-remote-": 4,
+      "independent-": 276,
+      "openai-": 66,
+      "original-order-": 0,
+      "response-ip-": 6
+    },
+    "full_order_checked": false,
+    "processes": 16,
+    "requests": 376
+  },
+  "limits": "仅核对静态规则、本机回环加载和公开来源。未验证生产网关原序、真实登录、支付或通话。",
+  "previous": "v0.1.20",
+  "removed": [],
+  "sail": {
+    "historical_ipv4_count": 10,
+    "overlap_with_independent_destination": [
+      "153.61.208.16"
+    ],
+    "sample": {
+      "path": "sources/evidence/claude-agent-sail-2026-12-19.toml",
+      "sha256": "32ccc50152b96f7e31ed606774e46026da0d7db831cc02e37c644bf2e4b031f1"
+    },
+    "static_selection": false
+  },
+  "selected_duet_hosts": [
+    "claude.ai",
+    "claude.com",
+    "downloads.claude.ai"
+  ],
+  "tests": {
+    "native": 6860,
+    "optional_link_native": 6874,
+    "source_direction": 208,
+    "unit": 122,
+    "unit_skips": 0
+  },
+  "unchanged": [
+    "openai.srs",
+    "anthropic.srs",
+    "anthropic-ip.srs",
+    "all three rule JSON files",
+    "unifi/ipv4.txt",
+    "unifi/ipv6.txt"
+  ],
+  "unifi_counts": {
+    "domains.txt": 118,
+    "ipv4.txt": 863,
+    "ipv6.txt": 1
+  },
+  "unifi_domain_additions": [
+    "downloads.claude.ai"
+  ],
+  "version": "0.1.21"
+}

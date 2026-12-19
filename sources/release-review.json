@@ -7,16 +7,16 @@
   "deployment_status": "pending",
   "integration_evidence": [],
   "operator_authorization": {
-    "path": "sources/evidence/release-v0.1.20-authorization.json",
-    "sha256": "0263a069c6a64194290b68a7c82817833fe007696970e13ce14f936c3c181d9a"
+    "path": "sources/evidence/release-v0.1.21-authorization.json",
+    "sha256": "41e3dfe0a419591b97e0cc73924eae15ebbcc09355e9735ebebab22e4d26264c"
   },
-  "project_version": "0.1.20",
+  "project_version": "0.1.21",
   "schema": 2,
   "scope": "artifact-publication",
   "semantic_diff_review": {
-    "path": "sources/evidence/release-v0.1.20-review.json",
-    "sha256": "5bb6add49295d5e8ec70fbd79bc6af16a1cab2d5a5ce879deeba00a08d8643b2"
+    "path": "sources/evidence/release-v0.1.21-review.json",
+    "sha256": "26a7187e26f3fc6e5b0e33474e8df6ce50f05ab97d452c97361e627df34be0dd"
   },
   "status": "approved",
-  "unifi_export_sha256": "b7f84a81cb52858286046a7562a41bc6a1d653ff7898e624a89f6a07b0d83e89"
+  "unifi_export_sha256": "c98a89e12a371dd8bbe886e0275c1e13ff52ba19d5860a07d03119a4f528d94c"
 }
