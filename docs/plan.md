@@ -38,7 +38,7 @@
 ## 5. 消费者验证
 
 ```bash
-python tests/consumer_durability.py --candidate "$batch" --baseline artifacts/v0.1.19 --output "$(mktemp -d)/consumer"
+python tests/consumer_durability.py --candidate "$batch" --baseline artifacts/v0.1.20 --output "$(mktemp -d)/consumer"
 ```
 
 基准取本批开始前的正式版本。需要原序测试时加 `--config "$CONFIG"`，指定可信网关配置。完整外部规则集通过 HTTPS 获取，也可用 `--fixture-cache` 复用上次输出的 fixtures 及相邻摘要。保留 DNS 与路由顺序，用本机回环替身接收出站，仅替换依赖真实桥接的 ICMP 槽位。不得将生成的部署配置副本提交到公开仓库。
@@ -70,4 +70,4 @@ python tests/consumer_durability.py --candidate "$batch" --baseline artifacts/v0
 <a id="execution"></a>
 ## 7. 本批执行记录
 
-见 [v0.1.20 审计](audit-v0.1.20.md)、[上次发布](evidence/release-v0.1.19/README.md)和[当前证据](evidence/release-v0.1.20/)。
+见 [v0.1.21 审计](claude-duet-2026-12-19.md)、[上次发布](evidence/release-v0.1.20/README.md)和[当前证据](evidence/release-v0.1.21/)。

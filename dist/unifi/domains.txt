@@ -46,6 +46,7 @@ code.jquery.com
 crixet.com
 ct.sendgrid.net
 datadoghq.com
+downloads.claude.ai
 downloads.intercomcdn.com
 fcmtoken.googleapis.com
 featuregates.org

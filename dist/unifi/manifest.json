@@ -398,9 +398,27 @@
     },
     {
       "artifact": "anthropic",
+      "output": "claude.ai",
+      "type": "domain",
+      "value": "claude.ai"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "claude.com",
+      "type": "domain",
+      "value": "claude.com"
+    },
+    {
+      "artifact": "anthropic",
       "output": "code.jquery.com",
       "type": "domain",
       "value": "code.jquery.com"
+    },
+    {
+      "artifact": "anthropic",
+      "output": "downloads.claude.ai",
+      "type": "domain",
+      "value": "downloads.claude.ai"
     },
     {
       "artifact": "anthropic",
@@ -756,9 +774,9 @@
   "export_version": 2,
   "files": {
     "domains.txt": {
-      "bytes": 2337,
-      "entries": 117,
-      "sha256": "10c50aaffa88843909042316bedcab88f7127da41e5df55e33a46121e93c3893"
+      "bytes": 2357,
+      "entries": 118,
+      "sha256": "d545e007f898270893685e973f5158d62bc4a4db83a9c7d2925402c2d9e1959d"
     },
     "ipv4.txt": {
       "bytes": 12072,
@@ -824,5 +842,5 @@
     "openai.srs": "f63620c09bf214f7e2c303b58c99bd8889dc66d5081f04a776c99cbec54dc5ee"
   },
   "source_build_mode": "release",
-  "source_project_version": "0.1.20"
+  "source_project_version": "0.1.21"
 }
