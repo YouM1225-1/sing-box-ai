@@ -1,4 +1,4 @@
-"""Shared, offline input checks. Network access belongs to bootstrap/sync only."""
+"""Shared offline checks. Network access stays in the explicit fetch commands."""
 from __future__ import annotations
 
 import datetime as dt
@@ -600,6 +600,7 @@ def canonical(root=ROOT, mode="candidate", as_of=None):
             for source in entry["sources"]:
                 ref = source.get("reference")
                 need(ref in registry and source.get("kind") == registry[ref]["kind"], "Unknown/mismatched provenance")
+                need(source["kind"] != "sail-snapshot", "Historical SAIL snapshots cannot supply static rules")
                 if source["kind"] == "official" and status in {"required", "feature-required", "optional"}:
                     fact = indexed_facts.get((ref, artifact, typ, value))
                     need(fact is not None, f"No matching official fact: {value}")

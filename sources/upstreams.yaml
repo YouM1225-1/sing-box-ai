@@ -535,3 +535,28 @@ archives:
   observed_on: '2026-12-14'
   commit: e96d9407f8fab68950769407ffcc0b0aa44cc2d2
   method: 对照 DLC、官方源代码及公开浏览器策略。
+- id: claude-duet
+  kind: official
+  path: sources/official/claude-duet.json
+  url: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+  retrieved_at: '2026-12-19T03:53:05.584144+00:00'
+  sha256: b3f508abebfb99bbb7f18558b5396b947bdaee414550e90ac43450cc5cd87498
+  method: reviewed-structured-facts
+  last_reviewed_at: '2026-12-19T04:00:01.950508+00:00'
+  raw_reference: claude-duet-source
+- id: claude-duet-source
+  kind: official-source-record
+  path: sources/official/source-records/claude-duet.json
+  url: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+  retrieved_at: '2026-12-19T03:53:05.584144+00:00'
+  sha256: 5741ddf4dc255e9f6c537fdf635abf1268e30c2eab82aa29cdae7691c6141ce0
+  method: official-html-response-fact-record
+  original_response_sha256: df4fc1cbf709a2854e7f7e65d396f462e682030c6d830a68b4c49faf3ff46da2
+- id: claude-agent-sail-20261219
+  kind: sail-snapshot
+  path: sources/evidence/claude-agent-sail-2026-12-19.toml
+  url: https://claude.com/.well-known/sail
+  retrieved_at: '2026-12-19T03:53:05.258037+00:00'
+  sha256: 32ccc50152b96f7e31ed606774e46026da0d7db831cc02e37c644bf2e4b031f1
+  bytes: 738
+  method: Historical Claude-Agent source-only test fixture. Never refresh from this copy.

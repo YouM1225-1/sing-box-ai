@@ -81,7 +81,8 @@ class AuditBatch(unittest.TestCase):
                          load(ROOT / "sources/official/anthropic-ip.json")["facts"] if f["direction"] == "source"})
 
     def test_openai_v020_exact_additions_and_static_export(self):
-        batch = self.batch if self.manifest["project_version"] == "0.1.20" else ROOT / "artifacts/v0.1.20"
+        # A later candidate can retain VERSION while adding Duet export names.
+        batch = ROOT / "artifacts/v0.1.20"
         prior = ROOT / "artifacts/v0.1.19"
         additions = {"api-oai-" + region + ".openaimerge.com"
                      for region in ("usw2", "euw1", "apne2", "apne3", "apse2")}

@@ -48,8 +48,10 @@ def restore_official_ips_v011(root):
                for row in discovery["discovery"] if row.get("review_status") == "pending"]
     (root / "sources/discovery/pending.yaml").write_text(json.dumps({"schema": 1, "entries": entries}))
     policy["enabled_optional"] = historical["enabled_optional"]
+    policy["features"] = historical["features"]
     policy_path.write_text(yaml.safe_dump(policy, sort_keys=False))
-    registry["archives"] = [previous.get(row["id"], row) for row in registry["archives"]]
+    registry["archives"] = [previous.get(row["id"], row) for row in registry["archives"]
+                            if row["id"] not in {"claude-duet", "claude-duet-source", "claude-agent-sail-20261219"}]
     path.write_text(yaml.safe_dump(registry, sort_keys=False))
 
 

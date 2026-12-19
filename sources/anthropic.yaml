@@ -1000,3 +1000,53 @@
   - kind: user-instruction
     reference: claude-screenshot-address-coverage-request-2026-11-22
   reason: Explicit maintainer request to cover the shared Yoti identity-verification suffix from the supplied Claude routing list
+- type: domain
+  value: claude.ai
+  product:
+  - claude-duet
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  features:
+  - claude-duet
+  sources:
+  - kind: official
+    reference: claude-duet
+  reason: Duet web entry at /duet. Domain matching covers the entire host.
+- type: domain
+  value: claude.com
+  product:
+  - claude-duet
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  features:
+  - claude-duet
+  sources:
+  - kind: official
+    reference: claude-duet
+  reason: Documented Duet product and app acquisition page.
+- type: domain
+  value: downloads.claude.ai
+  product:
+  - claude-duet
+  direction: destination
+  status: feature-required
+  shared_dependency: false
+  features:
+  - claude-duet
+  sources:
+  - kind: official
+    reference: claude-duet
+  reason: Direct Mac installer linked by the Duet setup guide.
+- type: domain
+  value: app.link.com
+  product:
+  - claude-duet
+  direction: destination
+  status: optional
+  shared_dependency: true
+  sources:
+  - kind: official
+    reference: claude-duet
+  reason: Optional web alternative to the Link mobile app for approving a Spend Request. Shared across merchants.

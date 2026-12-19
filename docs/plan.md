@@ -1,6 +1,6 @@
 # sing-box-ai 维护与发布
 
-修订 1.49，2026-12-14。用 [VERSION](../VERSION)、[发行归档](../artifacts/) 和 [GitHub Release](https://github.com/YouM1225-1/sing-box-ai/releases) 核对各自的版本。旧版执行记录随历史提交和[证据目录](evidence/)保留。
+修订 1.50，2026-12-19。用 [VERSION](../VERSION)、[发行归档](../artifacts/) 和 [GitHub Release](https://github.com/YouM1225-1/sing-box-ai/releases) 核对各自的版本。旧版执行记录随历史提交和[证据目录](evidence/)保留。
 
 <a id="scope"></a>
 ## 1. 输出与范围
@@ -27,6 +27,7 @@
 
 - 对照 OpenAI 网络、登录、WebSocket、Codex 发布和安装要求。连接器取页面策略的明确主机，反馈取固定版源码，搜索旧入口按已选择的首跳处理。Voice 原始 JSON、事实与选取列表逐项相等，地址族、前缀或格式变化需复审。
 - 核对 Claude Code、Desktop、API 与支持服务。服务端出站地址按来源方向登记。用户独立选择的目的网段可能覆盖同一地址，需单独验证两个方向。
+- 对照 [Duet 入口和托管浏览器](claude-duet-2026-12-19.md)。仅明确的客户端主机参与目的规则选择。Claude-Agent 的动态 SAIL 由独立工具刷新，历史样本仅作复核和离线测试，三个静态集均拒绝引用它作为规则依据。
 - 更新来源时保留原始定位、采集时间和摘要。在线发现与离线构建分离。修改工具链时同步锁文件、Go 模块、许可说明和两种读取路径的回归。
 
 ## 4. 待审与可选项

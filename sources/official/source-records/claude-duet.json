@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "claude-duet-source",
+  "kind": "official-source-record",
+  "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+  "retrieved_at": "2026-12-19T03:53:05.584144+00:00",
+  "extraction_method": "Reviewed linked Duet setup destinations and the Link approval instructions. Retained locations and hashes of the decoded HTTPS response bodies.",
+  "original_response": {
+    "sha256": "df4fc1cbf709a2854e7f7e65d396f462e682030c6d830a68b4c49faf3ff46da2",
+    "content_format": "https-html",
+    "is_original_html": true,
+    "bytes": 312083,
+    "http_status": 200,
+    "final_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+  },
+  "supporting_responses": [
+    {
+      "url": "https://claude.com/product/claude-duet",
+      "retrieved_at": "2026-12-19T03:53:05.480071+00:00",
+      "sha256": "bf4f595e2aa779434ef28d450bcb7495f9f6447e182a9b456bfb44740b37cac0",
+      "bytes": 561614
+    },
+    {
+      "url": "https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac",
+      "retrieved_at": "2026-12-19T03:53:05.579987+00:00",
+      "sha256": "1b6bd3609a8d7c200977ba10bea1f61c048c46f493ba8bd81c768319bdb75796",
+      "bytes": 249574
+    },
+    {
+      "url": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+      "retrieved_at": "2026-12-19T03:57:36.241504+00:00",
+      "sha256": "d039531657fc15a9922b0f81152e220ad8b2a65d8dc0318a7087c3716b21746e",
+      "bytes": 230346
+    },
+    {
+      "url": "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet",
+      "retrieved_at": "2026-12-19T03:57:36.244403+00:00",
+      "sha256": "996bd8960874ab30bcc50a347a9d9a527cf9e28b7be1278f78a906712d29df4e",
+      "bytes": 219551
+    },
+    {
+      "url": "https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf",
+      "retrieved_at": "2026-12-19T03:53:06.273139+00:00",
+      "sha256": "ca5f22d1178afb05f3b4f478c1f0713b49938df40084efa6d06be09735d76085",
+      "bytes": 210256
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/api/ip-addresses.md",
+      "retrieved_at": "2026-12-19T03:53:06.096901+00:00",
+      "sha256": "a6fe967150613a45c395043e1bba8ad66a528dbb8d4bda2d9cbebaf4822474d9",
+      "bytes": 5395
+    },
+    {
+      "url": "https://www.ietf.org/archive/id/draft-kelley-webbotauth-sail-00.txt",
+      "retrieved_at": "2026-12-19T03:57:36.017411+00:00",
+      "sha256": "70f33c42b2d9b0409238cb32ff10551a9fe39535b766869c5d8ad7a57065ae19",
+      "bytes": 55796
+    }
+  ],
+  "facts": [
+    {
+      "value": "claude.ai",
+      "locator": "https://claude.ai/duet",
+      "source_urls": [
+        "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      ],
+      "scope": "Duet web entry at /duet. Domain matching covers the entire host.",
+      "evidence_kind": "official-documentation"
+    },
+    {
+      "value": "claude.com",
+      "locator": "https://claude.com/product/claude-duet",
+      "source_urls": [
+        "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      ],
+      "scope": "Documented Duet product and app acquisition page.",
+      "evidence_kind": "official-documentation"
+    },
+    {
+      "value": "downloads.claude.ai",
+      "locator": "https://downloads.claude.ai/claude-duet/mac/latest/Claude-Duet.dmg",
+      "source_urls": [
+        "https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac"
+      ],
+      "scope": "Direct Mac installer linked by the Duet setup guide.",
+      "evidence_kind": "official-documentation"
+    },
+    {
+      "value": "app.link.com",
+      "locator": "app.link.com",
+      "source_urls": [
+        "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet"
+      ],
+      "scope": "Optional web alternative to the Link mobile app for approving a Spend Request. Shared across merchants.",
+      "evidence_kind": "official-documentation"
+    }
+  ],
+  "excluded": [
+    {
+      "values": [
+        "support.link.com",
+        "help.shop.app"
+      ],
+      "reason": "Third-party support links in the Link and Shop Pay guides. No client transport requirement."
+    },
+    {
+      "values": [
+        "support.claude.com",
+        "assets.claude.com"
+      ],
+      "reason": "Covered documentation and page assets. No separate application endpoint requirement."
+    },
+    {
+      "values": [
+        "Claude-Agent"
+      ],
+      "reference": "claude-agent-sail-20261219",
+      "reason": "Hosted browser egress shared by multiple products. Refresh separately for source matching only."
+    }
+  ],
+  "full_page_redistributed": false,
+  "page_updated_absolute": null,
+  "page_updated_literal": null
+}

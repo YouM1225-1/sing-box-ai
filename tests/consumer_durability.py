@@ -279,6 +279,15 @@ class Harness:
                 # Real IP destinations; observer prevents network egress.
                 ips = [("23.79.201.0", "direct"), ("198.51.100.1", "direct")]
                 if product == "anthropic":
+                    # These first-party names also match the existing Claude keyword.
+                    for host in ("claude.ai", "claude.com", "downloads.claude.ai"):
+                        self.dns(case, log, host, 1, "dns_proxy", 2)
+                        self.route(case, log, host, "proxy")
+                        self.route(case, log, host, "proxy", family=4)
+                        self.route(case, log, host, "reject", family=6)
+                    for host in ("duetdisplay.com", "link.com", "x.app.link.com", "help.shop.app"):
+                        self.dns(case, log, host, 1, "dns_direct")
+                        self.route(case, log, host, "direct")
                     ips += [("160.79.103.255", "direct"), ("160.79.104.0", "proxy"), ("160.79.106.0", "proxy"), ("160.79.111.255", "proxy"), ("160.79.112.0", "direct"), ("2607:6bc0::1", "reject"), ("2607:6bc0:ffff::1", "reject"), ("2607:6bc1::1", "direct")]
                 else:
                     source = self.out / "openai-decompiled.json"

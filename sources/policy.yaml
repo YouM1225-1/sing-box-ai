@@ -14,6 +14,7 @@ features:
 - claude-plugins
 - claude-support
 - claude-identity-verification
+- claude-duet
 enabled_optional:
 - api-oai-apne2.openaimerge.com
 - api-oai-apne3.openaimerge.com
@@ -30,7 +31,7 @@ enabled_optional:
 - js.intercomcdn.com
 - downloads.intercomcdn.com
 - static.intercomassets.com
-review_as_of: '2026-12-14'
+review_as_of: '2026-12-19'
 baseline_private_suffixes:
   openai: [chatgpt.site]
   anthropic: [claudeusercontent.com]

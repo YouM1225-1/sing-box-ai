@@ -11,6 +11,8 @@ OpenAI 与 Claude 的 sing-box 规则集。下载 [最新发行](https://github.
 
 使用前检查本地 DNS 与路由顺序。关键词、共享服务和宽网段也会命中其他产品。服务端识别来源时先核对实际对端，反向代理可能改变可见来源。消费者要支持 SRS v2，发布与实机验收分别记录。
 
+[Claude Duet 专项核查](docs/claude-duet-2026-12-19.md)记录候选中的网页、产品页、Mac 下载和可选 Link 审批入口。网站运营者可用[独立工具](scripts/claude_agent.py)刷新 Claude-Agent 托管浏览器的来源地址。动态地址不随以上静态文件分发。
+
 ## 复现
 
 在仓库根目录使用 [锁定的 Go 版本和编译器平台](tools.lock.json)。首次准备依赖需要联网。推荐 Python 3.13，Python 3.9 的兼容版本由 [requirements.txt](requirements.txt) 选择。

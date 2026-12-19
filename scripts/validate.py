@@ -137,6 +137,12 @@ def cases_for(selected):
             add("source-only", source="160.79.106.1", expected=True)
             add("source-not-destination", destination="160.79.106.1", expected=False)
         if artifact in ARTIFACTS:
+            for host in ("claude.ai", "claude.com", "downloads.claude.ai", "assets.claude.com", "support.claude.com"):
+                add("duet-entry:" + host, domain=host, expected=artifact == "anthropic")
+            add("duet-optional:app.link.com", domain="app.link.com")
+            for host in ("duetdisplay.com", "duet.example.org", "link.com", "x.app.link.com", "app.link.com.invalid",
+                         "support.link.com", "shop.app", "help.shop.app"):
+                add("duet-boundary:" + host, domain=host, expected=False)
             for host in ("cdn.plot.ly", "lupk8zyo.messenger.intercom-chat.com"):
                 add("shared-exact:" + host, domain=host)
                 for near in ("probe." + host, host + ".invalid", host.split(".", 1)[1]):
